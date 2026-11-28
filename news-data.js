@@ -4,10 +4,34 @@ window.NEWS = {
   "updated": "28.11.2026",
   "items": [
     {
-      "title": "Обучающихся и сотрудников ГУМРФ наградили за работу в кибердружинах",
+      "title": "«ДэлМар Логистика» поздравляет юридическую фирму «Ремеди» с 30-летием",
+      "src": "SeaNews",
+      "date": "28.11.2026",
+      "url": "https://seanews.ru/2026/11/28/ru-djelmar-logistika-pozdravljaet-juridicheskuju-firmu-remedi-s-30-letiem/"
+    },
+    {
+      "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
+      "src": "gCaptain",
+      "date": "28.11.2026",
+      "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/"
+    },
+    {
+      "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
+      "src": "gCaptain",
+      "date": "28.11.2026",
+      "url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/"
+    },
+    {
+      "title": "ОСК и СПбГМТУ в 2027 году запускают программу «Технолог ОСК»",
       "src": "PortNews",
       "date": "28.11.2026",
-      "url": "https://portnews.ru/news/400235/"
+      "url": "https://portnews.ru/news/400238/"
+    },
+    {
+      "title": "Стартовало совместное военно-морское учение России и Мьянмы «Марумекс-2026»",
+      "src": "PortNews",
+      "date": "28.11.2026",
+      "url": "https://portnews.ru/news/400237/"
     },
     {
       "title": "Китай на вершине, Россия в середине: Kept расставил страны по готовности к беспилотникам",
@@ -20,24 +44,6 @@ window.NEWS = {
       "src": "FreightWaves",
       "date": "27.11.2026",
       "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares"
-    },
-    {
-      "title": "На Севмаше состоялась церемония поднятия флага на АПЛ «Пермь»",
-      "src": "PortNews",
-      "date": "27.11.2026",
-      "url": "https://portnews.ru/news/400234/"
-    },
-    {
-      "title": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills",
-      "src": "gCaptain",
-      "date": "27.11.2026",
-      "url": "https://gcaptain.com/chinese-military-tests-new-taiwan-landing-tactics-in-coastal-drills/"
-    },
-    {
-      "title": "Rio Tinto Ships First Ore From Giant Simandou Mine to Europe",
-      "src": "gCaptain",
-      "date": "27.11.2026",
-      "url": "https://gcaptain.com/rio-tinto-ships-first-ore-from-giant-simandou-mine-to-europe/"
     },
     {
       "title": "Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
@@ -86,12 +92,6 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "27.11.2026",
       "url": "https://seanews.ru/2026/11/27/ru-analiticheskij-dajdzhest-seanews-23-27-nojabrja-2026/"
-    },
-    {
-      "title": "Запрет на экспорт гречихи",
-      "src": "SeaNews",
-      "date": "27.11.2026",
-      "url": "https://seanews.ru/2026/11/27/ru-zapret-na-jeksport-grechihi/"
     },
     {
       "title": "Кубки Приморья в карате и хоккее – спортивные итоги «Восточного Порта» в ноябре",
