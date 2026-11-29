@@ -1,25 +1,25 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "28.11.2026",
+  "updated": "29.11.2026",
   "items": [
+    {
+      "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
+      "src": "gCaptain",
+      "date": "29.11.2026",
+      "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+    },
+    {
+      "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+      "src": "gCaptain",
+      "date": "29.11.2026",
+      "url": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/"
+    },
     {
       "title": "«ДэлМар Логистика» поздравляет юридическую фирму «Ремеди» с 30-летием",
       "src": "SeaNews",
       "date": "28.11.2026",
       "url": "https://seanews.ru/2026/11/28/ru-djelmar-logistika-pozdravljaet-juridicheskuju-firmu-remedi-s-30-letiem/"
-    },
-    {
-      "title": "Armed Individuals Exit Ship Off Yemen With Crew Safe",
-      "src": "gCaptain",
-      "date": "28.11.2026",
-      "url": "https://gcaptain.com/armed-individuals-exit-ship-off-yemen-with-crew-safe/"
-    },
-    {
-      "title": "Argentina’s Bid To Stop UK Oil Activity Near Falklands Rejected By International Court",
-      "src": "gCaptain",
-      "date": "28.11.2026",
-      "url": "https://gcaptain.com/argentinas-bid-to-stop-uk-oil-activity-near-falklands-rejected-by-international-court/"
     },
     {
       "title": "ОСК и СПбГМТУ в 2027 году запускают программу «Технолог ОСК»",
@@ -32,12 +32,6 @@ window.NEWS = {
       "src": "PortNews",
       "date": "28.11.2026",
       "url": "https://portnews.ru/news/400237/"
-    },
-    {
-      "title": "Китай на вершине, Россия в середине: Kept расставил страны по готовности к беспилотникам",
-      "src": "Logirus",
-      "date": "28.11.2026",
-      "url": "https://logirus.ru/news/infrastructure/kitay_na_vershine_rossiya_v_seredine_kept_rasstavil_strany_po_gotovnosti_k_bespilotnikam.html"
     },
     {
       "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
@@ -74,12 +68,6 @@ window.NEWS = {
       "src": "The Loadstar",
       "date": "27.11.2026",
       "url": "https://theloadstar.com/hyundai-glovis-eyes-more-third-party-airfreight-with-new-incheon-hub/"
-    },
-    {
-      "title": "Якутия как полигон: дроны повезут Wildberries, деньги Сбербанка и лекарства",
-      "src": "Logirus",
-      "date": "27.11.2026",
-      "url": "https://logirus.ru/news/transport/yakutiya_kak_poligon_drony_povezut_wildberries_dengi_sberbanka_i_lekarstva.html"
     },
     {
       "title": "Каким будет рынок подвижного состава в 2027 году: перспективы производства и ремонта обсудят на конференции «РЖД-Партнера»",
