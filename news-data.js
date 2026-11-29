@@ -4,16 +4,52 @@ window.NEWS = {
   "updated": "29.11.2026",
   "items": [
     {
-      "title": "US Disables Ship Trying To Leave Iran, As Tehran Vows To Confront Blockade",
-      "src": "gCaptain",
+      "title": "Hengli pours billions more into Chinese shipbuilding capacity",
+      "src": "Splash 247",
       "date": "29.11.2026",
-      "url": "https://gcaptain.com/us-disables-ship-trying-to-leave-iran-as-tehran-vows-to-confront-blockade/"
+      "url": "https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/"
     },
     {
-      "title": "Viettel, Singtel Building Subsea Cable for Data-Hungry Vietnam",
+      "title": "News in Brief Podcast | Week 47 | Pre-CNY contracting and DAWB woes",
+      "src": "The Loadstar",
+      "date": "29.11.2026",
+      "url": "https://theloadstar.com/news-in-brief-podcast-week-47-pre-cny-contracting-and-dawb-woes/"
+    },
+    {
+      "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
       "src": "gCaptain",
       "date": "29.11.2026",
-      "url": "https://gcaptain.com/viettel-singtel-building-subsea-cable-for-data-hungry-vietnam/"
+      "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/"
+    },
+    {
+      "title": "Greece Faces ‘Most Difficult’ Migrant Influx As 1,700 Rescued Or Arrive Near Crete",
+      "src": "gCaptain",
+      "date": "29.11.2026",
+      "url": "https://gcaptain.com/greece-faces-most-difficult-migrant-influx-as-1700-rescued-or-arrive-near-crete/"
+    },
+    {
+      "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+      "src": "FreightWaves",
+      "date": "29.11.2026",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
+    },
+    {
+      "title": "Fincantieri передала первый в мире круизный лайнер на водородных топливных элементах",
+      "src": "PortNews",
+      "date": "29.11.2026",
+      "url": "https://portnews.ru/news/400251/"
+    },
+    {
+      "title": "Губернатор: Минтранс подготовил документ о поддержке пострадавших портов Ростовской области",
+      "src": "PortNews",
+      "date": "29.11.2026",
+      "url": "https://portnews.ru/news/400249/"
+    },
+    {
+      "title": "«Яндекс» выпускает гуманоидов на «последнюю милю»",
+      "src": "Logirus",
+      "date": "29.11.2026",
+      "url": "https://logirus.ru/news/e-commerce/yandeks_vypuskaet_gumanoidov_na_poslednyuyu_milyu.html"
     },
     {
       "title": "«ДэлМар Логистика» поздравляет юридическую фирму «Ремеди» с 30-летием",
@@ -22,16 +58,10 @@ window.NEWS = {
       "url": "https://seanews.ru/2026/11/28/ru-djelmar-logistika-pozdravljaet-juridicheskuju-firmu-remedi-s-30-letiem/"
     },
     {
-      "title": "ОСК и СПбГМТУ в 2027 году запускают программу «Технолог ОСК»",
-      "src": "PortNews",
+      "title": "Китай на вершине, Россия в середине: Kept расставил страны по готовности к беспилотникам",
+      "src": "Logirus",
       "date": "28.11.2026",
-      "url": "https://portnews.ru/news/400238/"
-    },
-    {
-      "title": "Стартовало совместное военно-морское учение России и Мьянмы «Марумекс-2026»",
-      "src": "PortNews",
-      "date": "28.11.2026",
-      "url": "https://portnews.ru/news/400237/"
+      "url": "https://logirus.ru/news/infrastructure/kitay_na_vershine_rossiya_v_seredine_kept_rasstavil_strany_po_gotovnosti_k_bespilotnikam.html"
     },
     {
       "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
@@ -40,10 +70,10 @@ window.NEWS = {
       "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares"
     },
     {
-      "title": "Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
-      "src": "FreightWaves",
+      "title": "Precious Shipping lines up five-ship buying spree",
+      "src": "Splash 247",
       "date": "27.11.2026",
-      "url": "https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3"
+      "url": "https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/"
     },
     {
       "title": "Город Гамбург и MSC консолидировали капитал HHLA",
@@ -64,28 +94,10 @@ window.NEWS = {
       "url": "https://theloadstar.com/container-spot-rates-set-to-rise-as-carriers-launch-peak-season-surcharges/"
     },
     {
-      "title": "Hyundai Glovis eyes more third-party airfreight with new Incheon hub",
-      "src": "The Loadstar",
-      "date": "27.11.2026",
-      "url": "https://theloadstar.com/hyundai-glovis-eyes-more-third-party-airfreight-with-new-incheon-hub/"
-    },
-    {
       "title": "Каким будет рынок подвижного состава в 2027 году: перспективы производства и ремонта обсудят на конференции «РЖД-Партнера»",
       "src": "РЖД-Партнер",
       "date": "27.11.2026",
       "url": "https://www.rzd-partner.ru/zhd-transport/news/kakim-budet-rynok-podvizhnogo-sostava-v-2027-godu-perspektivy-proizvodstva-i-remonta-obsudyat-na-kon/"
-    },
-    {
-      "title": "Аналитический дайджест SeaNews, 23-27 ноября 2026",
-      "src": "SeaNews",
-      "date": "27.11.2026",
-      "url": "https://seanews.ru/2026/11/27/ru-analiticheskij-dajdzhest-seanews-23-27-nojabrja-2026/"
-    },
-    {
-      "title": "Кубки Приморья в карате и хоккее – спортивные итоги «Восточного Порта» в ноябре",
-      "src": "РЖД-Партнер",
-      "date": "27.11.2026",
-      "url": "https://www.rzd-partner.ru/other/news/kubki-primorya-v-karate-i-khokkee-sportivnye-itogi-vostochnogo-porta-v-noyabre-/"
     }
   ]
 };
