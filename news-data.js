@@ -1,103 +1,91 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "30.11.2026",
+  "updated": "01.12.2026",
   "items": [
     {
-      "title": "When governments cannot agree, how do shipowners invest?",
-      "src": "Splash 247",
+      "title": "Cutting the cardboard: VC-backed Paccurate seeks packaging efficiency",
+      "src": "FreightWaves",
       "date": "30.11.2026",
-      "url": "https://splash247.com/when-governments-cannot-agree-how-do-shipowners-invest/"
+      "url": "https://www.freightwaves.com/news/cutting-the-cardboard-vc-backed-paccurate-seeks-packaging-efficiency"
     },
     {
-      "title": "ПОРТСТАТ Грузы",
-      "src": "SeaNews",
-      "date": "30.11.2026",
-      "url": "https://seanews.ru/2026/11/30/ru-portstat-gruzy/"
-    },
-    {
-      "title": "По Амуру пойдут электросуда",
-      "src": "РЖД-Партнер",
-      "date": "30.11.2026",
-      "url": "https://www.rzd-partner.ru/wate-transport/news/po-amuru-poydut-elektrosuda-/"
-    },
-    {
-      "title": "Оманский порт Сухар предложено подключить к регулярному сервису по МТК «Север — Юг»",
-      "src": "PortNews",
-      "date": "30.11.2026",
-      "url": "https://portnews.ru/news/400266/"
-    },
-    {
-      "title": "Объем грузоперевозок по МТК Север – Юг вырос на 70% в 2026 году",
-      "src": "РЖД-Партнер",
-      "date": "30.11.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/obem-gruzoperevozok-po-mtk-sever-yug-vyros-na-70-v-2026-godu/"
-    },
-    {
-      "title": "Погрузка цемента на жд, октябрь 2026",
-      "src": "SeaNews",
-      "date": "30.11.2026",
-      "url": "https://seanews.ru/2026/11/30/ru-pogruzka-cementa-na-zhd-oktjabr-2026/"
-    },
-    {
-      "title": "Навигация-2026 в порту Анадырь (Чукотка) закроется с 1 декабря",
-      "src": "PortNews",
-      "date": "30.11.2026",
-      "url": "https://portnews.ru/news/400264/"
-    },
-    {
-      "title": "Geneva Dry urges delegates to book early as hotel deals go live",
-      "src": "Splash 247",
-      "date": "30.11.2026",
-      "url": "https://splash247.com/geneva-dry-urges-delegates-to-book-early-as-hotel-deals-go-live/"
-    },
-    {
-      "title": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull",
+      "title": "Historic Great Lakes Freighter ‘Michipicoten’ Under Tow to Scrapyard After 2024 Hull Failure",
       "src": "gCaptain",
       "date": "30.11.2026",
-      "url": "https://gcaptain.com/satellites-show-saudi-oil-loadings-in-gulf-pick-up-after-lull/"
+      "url": "https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/"
     },
     {
-      "title": "News in Brief Podcast | Week 47 | Pre-CNY contracting and DAWB woes",
-      "src": "The Loadstar",
-      "date": "29.11.2026",
-      "url": "https://theloadstar.com/news-in-brief-podcast-week-47-pre-cny-contracting-and-dawb-woes/"
+      "title": "Geneva Dry: Star Bulk’s Milena Pappas on dry bulk’s saving grace",
+      "src": "Splash 247",
+      "date": "30.11.2026",
+      "url": "https://splash247.com/geneva-dry-star-bulks-milena-pappas-on-dry-bulks-saving-grace/"
     },
     {
-      "title": "Houthis Threaten Saudi Red Sea Ports As Coalition Mounts ‘Military Response’",
+      "title": "Autonomous Trucks: Why Driverless Tech Isn’t Ubiquitous (Yet)",
+      "src": "FreightWaves",
+      "date": "30.11.2026",
+      "url": "https://www.freightwaves.com/news/autonomous-trucks-why-driverless-tech-isnt-ubiquitous-yet"
+    },
+    {
+      "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
       "src": "gCaptain",
-      "date": "29.11.2026",
-      "url": "https://gcaptain.com/houthis-threaten-saudi-red-sea-ports-as-coalition-mounts-military-response/"
+      "date": "30.11.2026",
+      "url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/"
     },
     {
-      "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-      "src": "FreightWaves",
-      "date": "29.11.2026",
-      "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground"
+      "title": "Участие в VIII международной конференции «ТрансКонт 2026» приняли около 150 человек",
+      "src": "PortNews",
+      "date": "30.11.2026",
+      "url": "https://portnews.ru/news/400295/"
     },
     {
-      "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
-      "src": "FreightWaves",
-      "date": "27.11.2026",
-      "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares"
+      "title": "«Портовый Альянс» получил первый комплексный отчет по итогам экспедиций в Татарском проливе",
+      "src": "PortNews",
+      "date": "30.11.2026",
+      "url": "https://portnews.ru/news/400300/"
     },
     {
-      "title": "Город Гамбург и MSC консолидировали капитал HHLA",
+      "title": "Возможно, смена стратегии Maersk опоздала",
       "src": "InfraNews",
-      "date": "27.11.2026",
-      "url": "https://www.infranews.ru/logistika/72280-gorod-gamburg-i-msc-konsolidirovali-kapital-hhla/"
+      "date": "30.11.2026",
+      "url": "https://www.infranews.ru/novosti/72294-vozmozhno-smena-strategii-maersk-opozdala/"
     },
     {
-      "title": "Доля железнодорожного транспорта в грузоперевозках Швейцарии упала до 35% — новый антирекорд",
-      "src": "InfraNews",
-      "date": "27.11.2026",
-      "url": "https://www.infranews.ru/logistika/72275-dolya-zheleznodorozhnogo-transporta-v-gruzoperevozkah-shvejtsarii-upala-do-35-novyj-antirekord/"
-    },
-    {
-      "title": "Container spot rates set to rise as carriers launch peak season surcharges",
+      "title": "Liner schedule reliability – Gemini leads, but MSC closes in",
       "src": "The Loadstar",
-      "date": "27.11.2026",
-      "url": "https://theloadstar.com/container-spot-rates-set-to-rise-as-carriers-launch-peak-season-surcharges/"
+      "date": "30.11.2026",
+      "url": "https://theloadstar.com/schedule-reliability-figures-gemini-leads-but-msc-closes-in/"
+    },
+    {
+      "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
+      "src": "The Loadstar",
+      "date": "30.11.2026",
+      "url": "https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/"
+    },
+    {
+      "title": "Семинар — Интеграция ЭПД в логистику. Пересборка процессов. 16 декабря 2026",
+      "src": "InfraNews",
+      "date": "30.11.2026",
+      "url": "https://www.infranews.ru/meropriyatiya/72282-seminar-integratsiya-epd-v-logistiku-peresborka-protsessov-16-dekabrya-2026/"
+    },
+    {
+      "title": "Yang Ming sets sights on 24,000 teu club",
+      "src": "Splash 247",
+      "date": "30.11.2026",
+      "url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/"
+    },
+    {
+      "title": "Продлен запрет на вывоз отходов и лома драгметаллов",
+      "src": "SeaNews",
+      "date": "30.11.2026",
+      "url": "https://seanews.ru/2026/11/30/ru-prodlen-zapret-na-vyvoz-othodov-i-loma-dragmetallov/"
+    },
+    {
+      "title": "ММТП ждет 600 тыс. тонн пшеницы",
+      "src": "SeaNews",
+      "date": "30.11.2026",
+      "url": "https://seanews.ru/2026/11/30/ru-mmtp-zhdet-600-tys-tonn-pshenicy/"
     }
   ]
 };
