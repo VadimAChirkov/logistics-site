@@ -1,91 +1,103 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "01.12.2026",
+  "updated": "02.12.2026",
   "items": [
     {
-      "title": "Cutting the cardboard: VC-backed Paccurate seeks packaging efficiency",
-      "src": "FreightWaves",
-      "date": "30.11.2026",
-      "url": "https://www.freightwaves.com/news/cutting-the-cardboard-vc-backed-paccurate-seeks-packaging-efficiency"
-    },
-    {
-      "title": "Historic Great Lakes Freighter ‘Michipicoten’ Under Tow to Scrapyard After 2024 Hull Failure",
+      "title": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
       "src": "gCaptain",
-      "date": "30.11.2026",
-      "url": "https://gcaptain.com/historic-great-lakes-freighter-michipicoten-under-tow-to-scrapyard-after-2024-hull-failure/"
+      "date": "01.12.2026",
+      "url": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/"
     },
     {
-      "title": "Geneva Dry: Star Bulk’s Milena Pappas on dry bulk’s saving grace",
-      "src": "Splash 247",
-      "date": "30.11.2026",
-      "url": "https://splash247.com/geneva-dry-star-bulks-milena-pappas-on-dry-bulks-saving-grace/"
-    },
-    {
-      "title": "Autonomous Trucks: Why Driverless Tech Isn’t Ubiquitous (Yet)",
-      "src": "FreightWaves",
-      "date": "30.11.2026",
-      "url": "https://www.freightwaves.com/news/autonomous-trucks-why-driverless-tech-isnt-ubiquitous-yet"
-    },
-    {
-      "title": "Cheniere Greenlights Major Sabine Pass LNG Export Expansion",
+      "title": "Transocean Closes Valaris Acquisition, Creating $16.5 Billion Offshore Drilling Giant",
       "src": "gCaptain",
-      "date": "30.11.2026",
-      "url": "https://gcaptain.com/cheniere-greenlights-major-sabine-pass-lng-export-expansion/"
+      "date": "01.12.2026",
+      "url": "https://gcaptain.com/transocean-closes-valaris-acquisition-creating-16-5-billion-offshore-drilling-giant/"
     },
     {
-      "title": "Участие в VIII международной конференции «ТрансКонт 2026» приняли около 150 человек",
-      "src": "PortNews",
-      "date": "30.11.2026",
-      "url": "https://portnews.ru/news/400295/"
+      "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+      "src": "FreightWaves",
+      "date": "01.12.2026",
+      "url": "https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in"
     },
     {
-      "title": "«Портовый Альянс» получил первый комплексный отчет по итогам экспедиций в Татарском проливе",
-      "src": "PortNews",
-      "date": "30.11.2026",
-      "url": "https://portnews.ru/news/400300/"
+      "title": "Augment raises $100 million to expand AI agents across freight and distribution",
+      "src": "FreightWaves",
+      "date": "01.12.2026",
+      "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution"
     },
     {
-      "title": "Возможно, смена стратегии Maersk опоздала",
-      "src": "InfraNews",
-      "date": "30.11.2026",
-      "url": "https://www.infranews.ru/novosti/72294-vozmozhno-smena-strategii-maersk-opozdala/"
-    },
-    {
-      "title": "Liner schedule reliability – Gemini leads, but MSC closes in",
-      "src": "The Loadstar",
-      "date": "30.11.2026",
-      "url": "https://theloadstar.com/schedule-reliability-figures-gemini-leads-but-msc-closes-in/"
-    },
-    {
-      "title": "Mumbai airfreight rates soar as freighters divert from airport bottlenecks",
-      "src": "The Loadstar",
-      "date": "30.11.2026",
-      "url": "https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/"
-    },
-    {
-      "title": "Семинар — Интеграция ЭПД в логистику. Пересборка процессов. 16 декабря 2026",
-      "src": "InfraNews",
-      "date": "30.11.2026",
-      "url": "https://www.infranews.ru/meropriyatiya/72282-seminar-integratsiya-epd-v-logistiku-peresborka-protsessov-16-dekabrya-2026/"
-    },
-    {
-      "title": "Yang Ming sets sights on 24,000 teu club",
+      "title": "Norwegian ammonia bunkering network takes shape with triple order",
       "src": "Splash 247",
-      "date": "30.11.2026",
-      "url": "https://splash247.com/yang-ming-sets-sights-on-24000-teu-club/"
+      "date": "01.12.2026",
+      "url": "https://splash247.com/norwegian-ammonia-bunkering-network-takes-shape-with-triple-order/"
     },
     {
-      "title": "Продлен запрет на вывоз отходов и лома драгметаллов",
-      "src": "SeaNews",
-      "date": "30.11.2026",
-      "url": "https://seanews.ru/2026/11/30/ru-prodlen-zapret-na-vyvoz-othodov-i-loma-dragmetallov/"
+      "title": "Pyxis buys out boss’s kamsarmax stake in $6.7m deal",
+      "src": "Splash 247",
+      "date": "01.12.2026",
+      "url": "https://splash247.com/pyxis-buys-out-bosss-kamsarmax-stake-in-6-7m-deal/"
     },
     {
-      "title": "ММТП ждет 600 тыс. тонн пшеницы",
+      "title": "Новые вызовы топливной инфраструктуры обсудили на форуме «Терминалы и нефтебазы» в Москве",
+      "src": "PortNews",
+      "date": "01.12.2026",
+      "url": "https://portnews.ru/news/400363/"
+    },
+    {
+      "title": "В труднодоступные населенные пункты Якутии за навигацию 2026 года завезли 1,6 тыс. тонн продовольствия — 105,58% от плана",
+      "src": "PortNews",
+      "date": "01.12.2026",
+      "url": "https://portnews.ru/news/400370/"
+    },
+    {
+      "title": "Задержки и сбои в линейных расписаниях «съели» профицит вместимости",
+      "src": "InfraNews",
+      "date": "01.12.2026",
+      "url": "https://www.infranews.ru/logistika/72312-zaderzhki-i-sboi-v-linejnyh-raspisaniyah-seli-profitsit-vmestimosti/"
+    },
+    {
+      "title": "Внешнеторговые перевозки формируют более 70% грузопотока по Севморпути",
+      "src": "РЖД-Партнер",
+      "date": "01.12.2026",
+      "url": "https://www.rzd-partner.ru/wate-transport/news/vneshnetorgovye-perevozki-formiruyut-bolee-70-gruzopotoka-po-sevmorputi/"
+    },
+    {
+      "title": "«Евросиб» подписал еще один меморандум — с белорусским терминалом GREATPORT",
+      "src": "InfraNews",
+      "date": "01.12.2026",
+      "url": "https://www.infranews.ru/logistika/72309-evrosib-podpisal-eshhe-odin-memorandum-s-belorusskim-terminalom-greatport/"
+    },
+    {
+      "title": "Киргизия рассчитывает принять около 13 млн туристов в 2026 году",
+      "src": "РЖД-Партнер",
+      "date": "01.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/kirgiziya-rasschityvaet-prinyat-okolo-13-mln-turistov-v-2026-godu/"
+    },
+    {
+      "title": "Shifting trade flows bring airfreight opportunities for East Africa",
+      "src": "The Loadstar",
+      "date": "01.12.2026",
+      "url": "https://theloadstar.com/shifting-trade-flows-bring-airfreight-opportunities-for-east-africa/"
+    },
+    {
+      "title": "Ocean freight shippers brace for bunker price rise next quarter",
+      "src": "The Loadstar",
+      "date": "01.12.2026",
+      "url": "https://theloadstar.com/ocean-freight-shippers-brace-for-bunker-price-rise-next-quarter/"
+    },
+    {
+      "title": "Российская делегация на 85-й сессии Комитета по защите морской среды IMO",
       "src": "SeaNews",
-      "date": "30.11.2026",
-      "url": "https://seanews.ru/2026/11/30/ru-mmtp-zhdet-600-tys-tonn-pshenicy/"
+      "date": "01.12.2026",
+      "url": "https://seanews.ru/2026/12/01/ru-rossijskaja-delegacija-na-85-j-sessii-komiteta-po-zashhite-morskoj-sredy-imo/"
+    },
+    {
+      "title": "Грузы РЖД, 11 месяцев 2026: минус 1,1%",
+      "src": "SeaNews",
+      "date": "01.12.2026",
+      "url": "https://seanews.ru/2026/12/01/ru-gruzy-rzhd-11-mesjacev-2026-minus-1-1/"
     }
   ]
 };
