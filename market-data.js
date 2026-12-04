@@ -1,37 +1,37 @@
 // Рыночные индексы (обновляются вручную еженедельно).
 // SCFI — sse.net.cn (пятница); Drewry WCI — drewry.co.uk (четверг); BDI — balticexchange.com (ежедневно).
 window.MARKET = {
-  updated: "27.11.2026",
+  updated: "04.12.2026",
   indices: [
     {
       name: "SCFI",
       full: "Shanghai Containerized Freight Index",
-      value: "3569.54",
+      value: "3606.44",
       unit: "пункты",
-      change: "+65.76 (+1.88%)",
-      shortChange: "+1.88%",
+      change: "+36.90 (+1.03%)",
+      shortChange: "+1.03%",
       down: false,
-      date: "27.11.2026"
+      date: "04.12.2026"
     },
     {
       name: "Drewry WCI",
       full: "World Container Index",
-      value: "$4 032",
+      value: "$4 308",
       unit: "USD / 40ft",
-      change: "−3% к пред. неделе",
-      shortChange: "−3%",
-      down: true,
-      date: "26.11.2026"
+      change: "+7% к пред. неделе",
+      shortChange: "+7%",
+      down: false,
+      date: "03.12.2026"
     },
     {
       name: "BDI",
       full: "Baltic Exchange Dry Index",
-      value: "3 137",
+      value: "3 229",
       unit: "пункты",
-      change: "−0.48%",
-      shortChange: "−0.48%",
-      down: true,
-      date: "27.11.2026"
+      change: "+2.83%",
+      shortChange: "+2.83%",
+      down: false,
+      date: "03.12.2026"
     }
   ]
 };
