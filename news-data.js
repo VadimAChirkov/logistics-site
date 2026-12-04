@@ -1,103 +1,103 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "03.12.2026",
+  "updated": "04.12.2026",
   "items": [
     {
-      "title": "Scania под арестом: «Альфаскан» просит снять с бизнеса «наручники»",
-      "src": "Logirus",
-      "date": "03.12.2026",
-      "url": "https://logirus.ru/news/transport/scania_pod_arestom_alfaskan_prosit_snyat_s_biznesa_naruchniki.html"
-    },
-    {
-      "title": "Владморрыбпорт планирует к концу года нарастить контейнерооборот до 385 тыс. TEU",
-      "src": "PortNews",
-      "date": "03.12.2026",
-      "url": "https://portnews.ru/news/400426/"
-    },
-    {
-      "title": "Новый плавдок на СРЗ «Красная Кузница»",
+      "title": "ОСК передала заказчику два новых сухогруза RSD59",
       "src": "SeaNews",
-      "date": "03.12.2026",
-      "url": "https://seanews.ru/2026/12/03/ru-novyj-plavdok-na-srz-krasnaja-kuznica/"
+      "date": "04.12.2026",
+      "url": "https://seanews.ru/2026/12/04/ru-osk-peredala-zakazchiku-dva-novyh-suhogruza-rsd59/"
     },
     {
-      "title": "Импорт хурмы на Урал растет",
-      "src": "SeaNews",
-      "date": "03.12.2026",
-      "url": "https://seanews.ru/2026/12/03/ru-import-hurmy-na-ural-rastet/"
+      "title": "Splash Wrap: Another year of uncertainty beckons",
+      "src": "Splash 247",
+      "date": "04.12.2026",
+      "url": "https://splash247.com/splash-wrap-another-year-of-uncertainty-beckons/"
     },
     {
-      "title": "В промышленном порту ЧерМК завершилась навигация 2026 года",
-      "src": "PortNews",
-      "date": "03.12.2026",
-      "url": "https://portnews.ru/news/400423/"
-    },
-    {
-      "title": "Погрузка на сети РЖД в декабре может снизиться на 4%",
+      "title": "Строительство ЦОДов в Кузбассе позволит увеличить внутренний спрос на уголь",
       "src": "РЖД-Партнер",
-      "date": "03.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/pogruzka-na-seti-rzhd-v-dekabre-mozhet-snizitsya-na-4/"
+      "date": "04.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/stroitelstvo-tsodov-v-kuzbasse-pozvolit-uvelichit-vnutrenniy-spros-na-ugol/"
     },
     {
-      "title": "Geneva Dry: Cargill’s Jan Dieleman on taking AI beyond experimentation",
+      "title": "Объем обновления локомотивного парка РЖД в этом году самый низкий за последние годы",
+      "src": "РЖД-Партнер",
+      "date": "04.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/obem-obnovleniya-lokomotivnogo-parka-rzhd-v-etom-godu-samyy-nizkiy-za-poslednie-gody/"
+    },
+    {
+      "title": "IMO climate talks go backwards as petrostates tighten their grip",
       "src": "Splash 247",
-      "date": "03.12.2026",
-      "url": "https://splash247.com/geneva-dry-cargills-jan-dieleman-on-taking-ai-beyond-experimentation/"
+      "date": "04.12.2026",
+      "url": "https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/"
     },
     {
-      "title": "Freightmate puts freight forwarding on autopilot with new AI-native platform",
+      "title": "«Ситроникс КТ» назвала два шага к полностью безэкипажному судоходству",
+      "src": "PortNews",
+      "date": "04.12.2026",
+      "url": "https://portnews.ru/news/400496/"
+    },
+    {
+      "title": "Утверждены тарифы на услуги ледокольной проводки в акватории СМП",
+      "src": "PortNews",
+      "date": "04.12.2026",
+      "url": "https://portnews.ru/news/400494/"
+    },
+    {
+      "title": "FESCO подписала меморандум с ТПП импорта и экспорта Шаньтоу",
+      "src": "SeaNews",
+      "date": "04.12.2026",
+      "url": "https://seanews.ru/2026/12/04/ru-fesco-podpisala-memorandum-s-tpp-importa-i-jeksporta-shantou/"
+    },
+    {
+      "title": "Samsara touts large customer wins; beats FQ3 expectations",
+      "src": "FreightWaves",
+      "date": "04.12.2026",
+      "url": "https://www.freightwaves.com/news/samsara-touts-large-customer-wins-beats-fq3-expectations"
+    },
+    {
+      "title": "ATSG wins contract for air freight charter service to Latin America",
+      "src": "FreightWaves",
+      "date": "03.12.2026",
+      "url": "https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america"
+    },
+    {
+      "title": "Global Shipping Carbon Tax in Jeopardy as London Talks Stall",
+      "src": "gCaptain",
+      "date": "03.12.2026",
+      "url": "https://gcaptain.com/global-shipping-carbon-tax-in-jeopardy-as-london-talks-stall/"
+    },
+    {
+      "title": "Coast Guard Turns to Commercial Shipbuilding Model for 11 New Domestic Icebreakers",
+      "src": "gCaptain",
+      "date": "03.12.2026",
+      "url": "https://gcaptain.com/coast-guard-turns-to-commercial-shipbuilding-model-for-11-new-domestic-icebreakers/"
+    },
+    {
+      "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
       "src": "The Loadstar",
       "date": "03.12.2026",
-      "url": "https://theloadstar.com/freightmate-puts-freight-forwarding-on-autopilot-with-new-ai-native-platform/"
+      "url": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/"
     },
     {
-      "title": "Trade volatility, strategic M&A drive record quarter for Descartes",
-      "src": "FreightWaves",
-      "date": "02.12.2026",
-      "url": "https://www.freightwaves.com/news/trade-volatility-strategic-ma-drive-record-quarter-for-descartes"
-    },
-    {
-      "title": "LNG Carrier Struck by Projectile in Strait of Hormuz",
-      "src": "gCaptain",
-      "date": "02.12.2026",
-      "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/"
-    },
-    {
-      "title": "Werner flags $9.5M insurance hit to Q4",
-      "src": "FreightWaves",
-      "date": "02.12.2026",
-      "url": "https://www.freightwaves.com/news/werner-flags-9-5m-insurance-hit-to-q4"
-    },
-    {
-      "title": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
-      "src": "gCaptain",
-      "date": "02.12.2026",
-      "url": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding/"
-    },
-    {
-      "title": "Tsakos deepens shuttle tanker play with fresh order",
-      "src": "Splash 247",
-      "date": "02.12.2026",
-      "url": "https://splash247.com/tsakos-deepens-shuttle-tanker-play-with-fresh-order/"
-    },
-    {
-      "title": "Фура едет, трекер врет, ФСБ считает: финал схемы с трекерами «Платона»",
-      "src": "Logirus",
-      "date": "02.12.2026",
-      "url": "https://logirus.ru/news/transport/fura_edet_treker_vret_fsb_schitaet_final_skhemy_s_trekerami_platona.html"
-    },
-    {
-      "title": "A queen without heirs: why Moscow’s jumbos are lost to the world",
+      "title": "Amazon plays the surcharge game as parcel delivery costs rise",
       "src": "The Loadstar",
-      "date": "02.12.2026",
-      "url": "https://theloadstar.com/a-queen-without-heirs-why-moscows-jumbos-are-lost-to-the-world/"
+      "date": "03.12.2026",
+      "url": "https://theloadstar.com/amazon-plays-the-surcharge-game-as-parcel-delivery-costs-rise/"
     },
     {
-      "title": "Трафик по СМП резко вырос в этом году после прошлогодней стагнации",
+      "title": "Maersk обозначил пять главных рисков для логистической индустрии в 2027 году",
       "src": "InfraNews",
-      "date": "02.12.2026",
-      "url": "https://www.infranews.ru/novosti/smp/72333-trafik-po-smp-rezko-vyros-v-etom-godu-posle-proshlogodnej-stagnatsii/"
+      "date": "03.12.2026",
+      "url": "https://www.infranews.ru/logistika/72346-maersk-oboznachil-pyat-glavnyh-riskov-dlya-logisticheskoj-industrii-v-2027-godu/"
+    },
+    {
+      "title": "Конкуренция между Maersk и CMA CGM за второе место на контейнерном Олимпе обостряется",
+      "src": "InfraNews",
+      "date": "03.12.2026",
+      "url": "https://www.infranews.ru/novosti/72345-konkurentsiya-mezhdu-maersk-i-cma-cgm-za-vtoroe-mesto-na-kontejnernom-olimpe-obostryaetsya/"
     }
   ]
 };
