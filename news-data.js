@@ -4,40 +4,40 @@ window.NEWS = {
   "updated": "05.12.2026",
   "items": [
     {
-      "title": "Broker transparency rule out of OMB review, heads toward release",
+      "title": "Tanker Struck By Unidentified Projectile Off UAE",
+      "src": "gCaptain",
+      "date": "05.12.2026",
+      "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+    },
+    {
+      "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
+      "src": "gCaptain",
+      "date": "05.12.2026",
+      "url": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/"
+    },
+    {
+      "title": "Владимир Путин: пока другие строят планы освоения Арктики, Россия это делает",
+      "src": "PortNews",
+      "date": "05.12.2026",
+      "url": "https://portnews.ru/news/400561/"
+    },
+    {
+      "title": "ОСК планирует ежегодно строить десятки судов для Арктики",
+      "src": "PortNews",
+      "date": "05.12.2026",
+      "url": "https://portnews.ru/news/400560/"
+    },
+    {
+      "title": "Samsara adds autonomous trucks to its safety and ELD tools",
       "src": "FreightWaves",
       "date": "05.12.2026",
-      "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release"
+      "url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld"
     },
     {
-      "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-      "src": "gCaptain",
-      "date": "04.12.2026",
-      "url": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/"
-    },
-    {
-      "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
-      "src": "gCaptain",
-      "date": "04.12.2026",
-      "url": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/"
-    },
-    {
-      "title": "Amazon prepares to launch drone delivery in Australia",
+      "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
       "src": "FreightWaves",
-      "date": "04.12.2026",
-      "url": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia"
-    },
-    {
-      "title": "ГУМРФ имени адмирала С. О. Макарова представил арктические компетенции в Южной Корее",
-      "src": "PortNews",
-      "date": "04.12.2026",
-      "url": "https://portnews.ru/news/400536/"
-    },
-    {
-      "title": "В Самарской области предприятие оштрафовали за отсутствие навигационных знаков у водозабора на Волге",
-      "src": "PortNews",
-      "date": "04.12.2026",
-      "url": "https://portnews.ru/news/400544/"
+      "date": "05.12.2026",
+      "url": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates"
     },
     {
       "title": "Тарифы на ледокольную проводку по Севморпути вырастут на 4% в 2027 году и на 8,2% в 2028-м",
