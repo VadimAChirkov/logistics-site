@@ -1,31 +1,31 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "04.12.2026",
+  "updated": "05.12.2026",
   "items": [
+    {
+      "title": "Broker transparency rule out of OMB review, heads toward release",
+      "src": "FreightWaves",
+      "date": "05.12.2026",
+      "url": "https://www.freightwaves.com/news/broker-transparency-rule-out-of-omb-review-heads-toward-release"
+    },
+    {
+      "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
+      "src": "gCaptain",
+      "date": "04.12.2026",
+      "url": "https://gcaptain.com/lng-producers-bet-on-floating-export-plants-in-rush-to-market/"
+    },
+    {
+      "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
+      "src": "gCaptain",
+      "date": "04.12.2026",
+      "url": "https://gcaptain.com/climate-advocates-warn-imo-is-watering-down-landmark-shipping-emissions-deal/"
+    },
     {
       "title": "Amazon prepares to launch drone delivery in Australia",
       "src": "FreightWaves",
       "date": "04.12.2026",
       "url": "https://www.freightwaves.com/news/amazon-prepares-to-launch-drone-delivery-in-australia"
-    },
-    {
-      "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
-      "src": "FreightWaves",
-      "date": "04.12.2026",
-      "url": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model"
-    },
-    {
-      "title": "Capsized Tanker Med Emre Enters Spanish Port",
-      "src": "gCaptain",
-      "date": "04.12.2026",
-      "url": "https://gcaptain.com/capsized-tanker-med-emre-enters-spanish-port/"
-    },
-    {
-      "title": "U.S. Destroys Second Iranian Mine-Laying Drone as Hormuz Threat Persists",
-      "src": "gCaptain",
-      "date": "04.12.2026",
-      "url": "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/"
     },
     {
       "title": "ГУМРФ имени адмирала С. О. Макарова представил арктические компетенции в Южной Корее",
@@ -40,12 +40,6 @@ window.NEWS = {
       "url": "https://portnews.ru/news/400544/"
     },
     {
-      "title": "«Зерновой» ноябрь: рекордная погрузка, за которую железная дорога выставила счет",
-      "src": "Logirus",
-      "date": "04.12.2026",
-      "url": "https://logirus.ru/news/transport/zernovoy_noyabr_rekordnaya_pogruzka_za_kotoruyu_zheleznaya_doroga_vystavila_schet.html"
-    },
-    {
       "title": "Тарифы на ледокольную проводку по Севморпути вырастут на 4% в 2027 году и на 8,2% в 2028-м",
       "src": "InfraNews",
       "date": "04.12.2026",
@@ -56,12 +50,6 @@ window.NEWS = {
       "src": "РЖД-Партнер",
       "date": "04.12.2026",
       "url": "https://www.rzd-partner.ru/logistics/news/summarno-logistika-dlya-zerna-kotoroe-edet-s-yuga-rossii-podorozhala-primerno-v-chetyre-raza-/"
-    },
-    {
-      "title": "Эксперт: РЖД подошла к точке, где старая модель больше не работает. Три сценария до 2030 года",
-      "src": "Logirus",
-      "date": "04.12.2026",
-      "url": "https://logirus.ru/news/transport/rzhd_podoshla_k_tochke_gde_staraya_model_bolshe_ne_rabotaet_tri_stsenariya_do_2030_goda.html"
     },
     {
       "title": "Рефрижераторные перевозки в Петербурге подорожали на 53,6% за год",
@@ -98,6 +86,18 @@ window.NEWS = {
       "src": "The Loadstar",
       "date": "04.12.2026",
       "url": "https://theloadstar.com/congestion-bites-but-early-lunar-new-year-boosts-intra-asia-box-rates/"
+    },
+    {
+      "title": "Splash Crew latest: Freezing seafarers, $3.35 hourly wages and a captain turned entrepreneur",
+      "src": "Splash 247",
+      "date": "04.12.2026",
+      "url": "https://splash247.com/splash-crew-latest-freezing-seafarers-3-35-hourly-wages-and-a-captain-turned-entrepreneur/"
+    },
+    {
+      "title": "Germany moves to let developers hand back offshore wind sites",
+      "src": "Splash 247",
+      "date": "04.12.2026",
+      "url": "https://splash247.com/germany-moves-to-let-developers-hand-back-offshore-wind-sites/"
     }
   ]
 };
