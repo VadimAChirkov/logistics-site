@@ -1,19 +1,25 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "05.12.2026",
+  "updated": "06.12.2026",
   "items": [
     {
-      "title": "Tanker Struck By Unidentified Projectile Off UAE",
-      "src": "gCaptain",
-      "date": "05.12.2026",
-      "url": "https://gcaptain.com/tanker-struck-by-unidentified-projectile-off-uae/"
+      "title": "Spot and rejection rate separation suggests shipper strategy shift",
+      "src": "FreightWaves",
+      "date": "06.12.2026",
+      "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift"
     },
     {
-      "title": "Shipwreck Off Cuba Coast Kicks Off ‘Treasure’ Hunt",
+      "title": "Bored Crew On Stranded Odyssey Play Waiting Game Off Singapore",
       "src": "gCaptain",
       "date": "05.12.2026",
-      "url": "https://gcaptain.com/shipwreck-off-cuba-coast-kicks-off-treasure-hunt/"
+      "url": "https://gcaptain.com/bored-crew-on-stranded-odyssey-play-waiting-game-off-singapore/"
+    },
+    {
+      "title": "Hormuz Disruption To Delay Qatar’s North Field Expansion",
+      "src": "gCaptain",
+      "date": "05.12.2026",
+      "url": "https://gcaptain.com/hormuz-disruption-to-delay-qatars-north-field-expansion/"
     },
     {
       "title": "Владимир Путин: пока другие строят планы освоения Арктики, Россия это делает",
@@ -34,28 +40,22 @@ window.NEWS = {
       "url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld"
     },
     {
-      "title": "Nebraska troopers find $119K in stolen copper inside semi with fake plates",
-      "src": "FreightWaves",
+      "title": "Дрон сбил – молодец, жетон забыл – плати: охране банков готовят новые штрафы",
+      "src": "Logirus",
       "date": "05.12.2026",
-      "url": "https://www.freightwaves.com/news/nebraska-troopers-find-119k-in-stolen-copper-inside-semi-with-fake-plates"
+      "url": "https://logirus.ru/news/infrastructure/dron_sbil_molodets_zheton_zabyl_plati_okhrane_bankov_gotovyat_novye_shtrafy.html"
+    },
+    {
+      "title": "«Зерновой» ноябрь: рекордная погрузка, за которую железная дорога выставила счет",
+      "src": "Logirus",
+      "date": "04.12.2026",
+      "url": "https://logirus.ru/news/transport/zernovoy_noyabr_rekordnaya_pogruzka_za_kotoruyu_zheleznaya_doroga_vystavila_schet.html"
     },
     {
       "title": "Тарифы на ледокольную проводку по Севморпути вырастут на 4% в 2027 году и на 8,2% в 2028-м",
       "src": "InfraNews",
       "date": "04.12.2026",
       "url": "https://www.infranews.ru/logistika/72365-tarify-na-ledokolnuyu-provodku-po-sevmorputi-vyrastut-na-4-v-2027-godu-i-na-8-2-v-2028-m/"
-    },
-    {
-      "title": "Суммарно логистика для зерна, которое едет с юга России, подорожала примерно в четыре раза",
-      "src": "РЖД-Партнер",
-      "date": "04.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/summarno-logistika-dlya-zerna-kotoroe-edet-s-yuga-rossii-podorozhala-primerno-v-chetyre-raza-/"
-    },
-    {
-      "title": "Рефрижераторные перевозки в Петербурге подорожали на 53,6% за год",
-      "src": "РЖД-Партнер",
-      "date": "04.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/refrizheratornye-perevozki-v-peterburge-podorozhali-na-53-6-za-god/"
     },
     {
       "title": "Засушливый ноябрь заставляет Панамский канал вновь вводить ограничения по осадке",
