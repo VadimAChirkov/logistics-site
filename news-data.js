@@ -1,19 +1,55 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "06.12.2026",
+  "updated": "07.12.2026",
   "items": [
     {
-      "title": "Grimaldi firms up massive car carrier order in China",
+      "title": "IMO climate deal faces a fundamental rewrite",
       "src": "Splash 247",
-      "date": "06.12.2026",
-      "url": "https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/"
+      "date": "07.12.2026",
+      "url": "https://splash247.com/imo-climate-deal-faces-a-fundamental-rewrite/"
     },
     {
-      "title": "Seacon lines up $30m bulker charter deal",
+      "title": "«Корсар-СПб» не смогло оспорить неустойку за срыв сроков модернизации судна «Алексей Марышев»",
+      "src": "PortNews",
+      "date": "07.12.2026",
+      "url": "https://portnews.ru/news/400570/"
+    },
+    {
+      "title": "Fujairah becomes new flashpoint in Gulf tanker war",
       "src": "Splash 247",
+      "date": "07.12.2026",
+      "url": "https://splash247.com/fujairah-becomes-new-flashpoint-in-gulf-tanker-war/"
+    },
+    {
+      "title": "Пятый для Саратовской области «Валдай 45Р» отправился к месту эксплуатации",
+      "src": "PortNews",
+      "date": "07.12.2026",
+      "url": "https://portnews.ru/news/400569/"
+    },
+    {
+      "title": "Спущен на воду атомный ледокол «Ленинград»",
+      "src": "SeaNews",
+      "date": "07.12.2026",
+      "url": "https://seanews.ru/2026/12/07/ru-spushhen-na-vodu-atomnyj-ledokol-leningrad/"
+    },
+    {
+      "title": "Фрахтовый рынок Дальнего Востока, неделя 49, 2026",
+      "src": "SeaNews",
+      "date": "07.12.2026",
+      "url": "https://seanews.ru/2026/12/07/ru-frahtovyj-rynok-dalnego-vostoka-nedelja-49-2026/"
+    },
+    {
+      "title": "How importers are using stablecoins to pay suppliers on time",
+      "src": "The Loadstar",
+      "date": "07.12.2026",
+      "url": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/"
+    },
+    {
+      "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+      "src": "gCaptain",
       "date": "06.12.2026",
-      "url": "https://splash247.com/seacon-lines-up-30m-bulker-charter-deal/"
+      "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/"
     },
     {
       "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
@@ -28,46 +64,16 @@ window.NEWS = {
       "url": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/"
     },
     {
-      "title": "As Crisis Bites, Cuba`s Endangered Sea Turtles Fend For Themselves",
-      "src": "gCaptain",
-      "date": "06.12.2026",
-      "url": "https://gcaptain.com/as-crisis-bites-cubas-endangered-sea-turtles-fend-for-themselves/"
-    },
-    {
       "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
       "src": "FreightWaves",
       "date": "06.12.2026",
       "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways"
     },
     {
-      "title": "На Чукотке подвели итоги северного завоза 2026 года",
-      "src": "PortNews",
-      "date": "06.12.2026",
-      "url": "https://portnews.ru/news/400565/"
-    },
-    {
-      "title": "PIL получила двухтопливный контейнеровоз в рамках программы обновления флота",
-      "src": "PortNews",
-      "date": "06.12.2026",
-      "url": "https://portnews.ru/news/400564/"
-    },
-    {
       "title": "Spot and rejection rate separation suggests shipper strategy shift",
       "src": "FreightWaves",
       "date": "06.12.2026",
       "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift"
-    },
-    {
-      "title": "Дрон сбил – молодец, жетон забыл – плати: охране банков готовят новые штрафы",
-      "src": "Logirus",
-      "date": "05.12.2026",
-      "url": "https://logirus.ru/news/infrastructure/dron_sbil_molodets_zheton_zabyl_plati_okhrane_bankov_gotovyat_novye_shtrafy.html"
-    },
-    {
-      "title": "«Зерновой» ноябрь: рекордная погрузка, за которую железная дорога выставила счет",
-      "src": "Logirus",
-      "date": "04.12.2026",
-      "url": "https://logirus.ru/news/transport/zernovoy_noyabr_rekordnaya_pogruzka_za_kotoruyu_zheleznaya_doroga_vystavila_schet.html"
     },
     {
       "title": "Тарифы на ледокольную проводку по Севморпути вырастут на 4% в 2027 году и на 8,2% в 2028-м",
@@ -92,12 +98,6 @@ window.NEWS = {
       "src": "InfraNews",
       "date": "04.12.2026",
       "url": "https://www.infranews.ru/novosti/72364-zasushlivyj-noyabr-zastavlyaet-panamskij-kanal-vnov-vvodit-ogranicheniya-po-osadke/"
-    },
-    {
-      "title": "Shippers should brace for spot rate hikes and tighter space pre-Xmas",
-      "src": "The Loadstar",
-      "date": "04.12.2026",
-      "url": "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/"
     }
   ]
 };
