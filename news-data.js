@@ -4,100 +4,100 @@ window.NEWS = {
   "updated": "08.12.2026",
   "items": [
     {
-      "title": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
-      "src": "gCaptain",
-      "date": "07.12.2026",
-      "url": "https://gcaptain.com/congress-votes-to-roll-back-californias-controversial-ship-and-harbor-craft-emissions-rules/"
-    },
-    {
-      "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
-      "src": "gCaptain",
-      "date": "07.12.2026",
-      "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
-    },
-    {
-      "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
+      "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
       "src": "FreightWaves",
-      "date": "07.12.2026",
-      "url": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review"
-    },
-    {
-      "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
-      "src": "FreightWaves",
-      "date": "07.12.2026",
-      "url": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts"
-    },
-    {
-      "title": "Индия, Иран, Малайзия и Шри-Ланка: Минпромторг выкатил новые правила субсидий",
-      "src": "Logirus",
       "date": "08.12.2026",
-      "url": "https://logirus.ru/news/custom_and_ved/indiya_iran_malayziya_i_shri-lanka_minpromtorg_vykatil_novye_pravila_subsidiy.html"
+      "url": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey"
     },
     {
-      "title": "Maritime Events: Show me the delegate list",
-      "src": "Splash 247",
-      "date": "07.12.2026",
-      "url": "https://splash247.com/maritime-events-show-me-the-delegate-list/"
+      "title": "FMCSA data woes cloud picture of US trucking capacity",
+      "src": "FreightWaves",
+      "date": "08.12.2026",
+      "url": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity"
     },
     {
-      "title": "Boxship orderbook swells to 50% of existing fleet",
-      "src": "Splash 247",
-      "date": "07.12.2026",
-      "url": "https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/"
-    },
-    {
-      "title": "Завод имени Бутомы закупает оборудование для двух автономных паромов на 3,17 млрд рублей",
+      "title": "На переправе через Северную Двину в Архангельске скорректировали расписание буксиров",
       "src": "PortNews",
-      "date": "07.12.2026",
-      "url": "https://portnews.ru/news/400620/"
+      "date": "08.12.2026",
+      "url": "https://portnews.ru/news/400670/"
     },
     {
-      "title": "Вредоносное ПО нарушило работу пяти терминалов в Южной Африке",
+      "title": "В Калининградской области прошла тренировка подразделений РЭБ Балтийского флота",
       "src": "PortNews",
-      "date": "07.12.2026",
-      "url": "https://portnews.ru/news/400621/"
+      "date": "08.12.2026",
+      "url": "https://portnews.ru/news/400669/"
     },
     {
-      "title": "Рост мирового рынка контейнерных грузоперевозок ускорился до 10% — CTS",
-      "src": "InfraNews",
-      "date": "07.12.2026",
-      "url": "https://www.infranews.ru/novosti/72379-rost-mirovogo-rynka-kontejnernyh-gruzoperevozok-uskorilsya-do-10-cts/"
-    },
-    {
-      "title": "Грузопоток премий иссяк: страхование грузов впервые за 5 лет в красной зоне",
-      "src": "Logirus",
-      "date": "07.12.2026",
-      "url": "https://logirus.ru/news/transport/gruzopotok_premiy_issyak_strakhovanie_gruzov_vpervye_za_5_let_v_krasnoy_zone.html"
-    },
-    {
-      "title": "Проект развития инфраструктуры станции Белый Раст МЖД вышел на новый этап",
-      "src": "InfraNews",
-      "date": "07.12.2026",
-      "url": "https://www.infranews.ru/novosti/72378-proekt-razvitiya-infrastruktury-stantsii-belyj-rast-mzhd-vyshel-na-novyj-etap/"
-    },
-    {
-      "title": "Global container volumes hit another new high in October",
-      "src": "The Loadstar",
-      "date": "07.12.2026",
-      "url": "https://theloadstar.com/global-container-volumes-hit-another-new-high-in-october/"
-    },
-    {
-      "title": "‘Cyber incident’ creates more cargo chaos for Transnet at Durban",
-      "src": "The Loadstar",
-      "date": "07.12.2026",
-      "url": "https://theloadstar.com/cyber-incident-creates-more-cargo-chaos-for-transnet-at-durban/"
-    },
-    {
-      "title": "Ростовский-на-Дону ЭРЗ расширяет компетенции по видам ремонта локомотивов",
+      "title": "Прохождение грузов через пункты пропуска за 10 минут станет возможным с весны 2028 года",
       "src": "РЖД-Партнер",
-      "date": "07.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/rostovskiy-na-donu-erz-rasshiryaet-kompetentsii-po-vidam-remonta-lokomotivov/"
+      "date": "08.12.2026",
+      "url": "https://www.rzd-partner.ru/auto/news/prokhozhdenie-gruzov-cherez-punkty-propuska-za-10-minut-stanet-vozmozhnym-s-vesny-2028-goda/"
     },
     {
-      "title": "Челябинский ЭРЗ возобновил ремонт грузовых электровозов «Дончак»",
+      "title": "Архангельская область рассчитывает получить первый борт турбовинтового самолета Ил-114-300 в конце декабря",
       "src": "РЖД-Партнер",
-      "date": "07.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/chelyabinskiy-erz-vozobnovil-remont-gruzovyh-elektrovozov-donchak/"
+      "date": "08.12.2026",
+      "url": "https://www.rzd-partner.ru/aviation/news/arkhangelskaya-oblast-rasschityvaet-poluchit-pervyy-bort-turbovintovogo-samoleta-il-114-300-v-kontse/"
+    },
+    {
+      "title": "НТК усиливает работу на железнодорожных подходах к портам Арктики",
+      "src": "InfraNews",
+      "date": "08.12.2026",
+      "url": "https://www.infranews.ru/novosti/72397-ntk-usilivaet-rabotu-na-zheleznodorozhnyh-podhodah-k-portam-arktiki/"
+    },
+    {
+      "title": "A family business now in danger, thanks to the Hormuz closure",
+      "src": "The Loadstar",
+      "date": "08.12.2026",
+      "url": "https://theloadstar.com/a-family-business-now-in-danger-thanks-to-the-hormuz-closure/"
+    },
+    {
+      "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
+      "src": "gCaptain",
+      "date": "08.12.2026",
+      "url": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/"
+    },
+    {
+      "title": "Container freight futures sales a threat to Asia-Europe rates",
+      "src": "The Loadstar",
+      "date": "08.12.2026",
+      "url": "https://theloadstar.com/container-freight-futures-sales-a-threat-to-asia-europe-rates/"
+    },
+    {
+      "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+      "src": "gCaptain",
+      "date": "08.12.2026",
+      "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
+    },
+    {
+      "title": "Новогодний импорт через Санкт-Петербургскую таможню",
+      "src": "SeaNews",
+      "date": "08.12.2026",
+      "url": "https://seanews.ru/2026/12/08/ru-novogodnij-import-cherez-sankt-peterburgskuju-tamozhnju/"
+    },
+    {
+      "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
+      "src": "Splash 247",
+      "date": "08.12.2026",
+      "url": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/"
+    },
+    {
+      "title": "Greece and Bahrain rally nations to defend freedom of navigation",
+      "src": "Splash 247",
+      "date": "08.12.2026",
+      "url": "https://splash247.com/greece-and-bahrain-rally-nations-to-defend-freedom-of-navigation/"
+    },
+    {
+      "title": "«Индекс грузовиков» зафиксировал ухудшение ситуации в отрасли",
+      "src": "InfraNews",
+      "date": "08.12.2026",
+      "url": "https://www.infranews.ru/novosti/72394-indeks-gruzovikov-zafiksiroval-uhudshenie-situatsii-v-otrasli/"
+    },
+    {
+      "title": "Два газовоза для QatarEnergy",
+      "src": "SeaNews",
+      "date": "08.12.2026",
+      "url": "https://seanews.ru/2026/12/08/ru-dva-gazovoza-dlja-qatarenergy/"
     }
   ]
 };
