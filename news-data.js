@@ -1,103 +1,103 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "07.12.2026",
+  "updated": "08.12.2026",
   "items": [
     {
-      "title": "IMO climate deal faces a fundamental rewrite",
+      "title": "Congress Votes to Roll Back California’s Controversial Ship and Harbor Craft Emissions Rules",
+      "src": "gCaptain",
+      "date": "07.12.2026",
+      "url": "https://gcaptain.com/congress-votes-to-roll-back-californias-controversial-ship-and-harbor-craft-emissions-rules/"
+    },
+    {
+      "title": "LNG Tanker Ablaze After Projectile Strike in Strait of Hormuz",
+      "src": "gCaptain",
+      "date": "07.12.2026",
+      "url": "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/"
+    },
+    {
+      "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
+      "src": "FreightWaves",
+      "date": "07.12.2026",
+      "url": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review"
+    },
+    {
+      "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+      "src": "FreightWaves",
+      "date": "07.12.2026",
+      "url": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts"
+    },
+    {
+      "title": "Индия, Иран, Малайзия и Шри-Ланка: Минпромторг выкатил новые правила субсидий",
+      "src": "Logirus",
+      "date": "08.12.2026",
+      "url": "https://logirus.ru/news/custom_and_ved/indiya_iran_malayziya_i_shri-lanka_minpromtorg_vykatil_novye_pravila_subsidiy.html"
+    },
+    {
+      "title": "Maritime Events: Show me the delegate list",
       "src": "Splash 247",
       "date": "07.12.2026",
-      "url": "https://splash247.com/imo-climate-deal-faces-a-fundamental-rewrite/"
+      "url": "https://splash247.com/maritime-events-show-me-the-delegate-list/"
     },
     {
-      "title": "«Корсар-СПб» не смогло оспорить неустойку за срыв сроков модернизации судна «Алексей Марышев»",
-      "src": "PortNews",
-      "date": "07.12.2026",
-      "url": "https://portnews.ru/news/400570/"
-    },
-    {
-      "title": "Fujairah becomes new flashpoint in Gulf tanker war",
+      "title": "Boxship orderbook swells to 50% of existing fleet",
       "src": "Splash 247",
       "date": "07.12.2026",
-      "url": "https://splash247.com/fujairah-becomes-new-flashpoint-in-gulf-tanker-war/"
+      "url": "https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/"
     },
     {
-      "title": "Пятый для Саратовской области «Валдай 45Р» отправился к месту эксплуатации",
+      "title": "Завод имени Бутомы закупает оборудование для двух автономных паромов на 3,17 млрд рублей",
       "src": "PortNews",
       "date": "07.12.2026",
-      "url": "https://portnews.ru/news/400569/"
+      "url": "https://portnews.ru/news/400620/"
     },
     {
-      "title": "Спущен на воду атомный ледокол «Ленинград»",
-      "src": "SeaNews",
+      "title": "Вредоносное ПО нарушило работу пяти терминалов в Южной Африке",
+      "src": "PortNews",
       "date": "07.12.2026",
-      "url": "https://seanews.ru/2026/12/07/ru-spushhen-na-vodu-atomnyj-ledokol-leningrad/"
+      "url": "https://portnews.ru/news/400621/"
     },
     {
-      "title": "Фрахтовый рынок Дальнего Востока, неделя 49, 2026",
-      "src": "SeaNews",
+      "title": "Рост мирового рынка контейнерных грузоперевозок ускорился до 10% — CTS",
+      "src": "InfraNews",
       "date": "07.12.2026",
-      "url": "https://seanews.ru/2026/12/07/ru-frahtovyj-rynok-dalnego-vostoka-nedelja-49-2026/"
+      "url": "https://www.infranews.ru/novosti/72379-rost-mirovogo-rynka-kontejnernyh-gruzoperevozok-uskorilsya-do-10-cts/"
     },
     {
-      "title": "How importers are using stablecoins to pay suppliers on time",
+      "title": "Грузопоток премий иссяк: страхование грузов впервые за 5 лет в красной зоне",
+      "src": "Logirus",
+      "date": "07.12.2026",
+      "url": "https://logirus.ru/news/transport/gruzopotok_premiy_issyak_strakhovanie_gruzov_vpervye_za_5_let_v_krasnoy_zone.html"
+    },
+    {
+      "title": "Проект развития инфраструктуры станции Белый Раст МЖД вышел на новый этап",
+      "src": "InfraNews",
+      "date": "07.12.2026",
+      "url": "https://www.infranews.ru/novosti/72378-proekt-razvitiya-infrastruktury-stantsii-belyj-rast-mzhd-vyshel-na-novyj-etap/"
+    },
+    {
+      "title": "Global container volumes hit another new high in October",
       "src": "The Loadstar",
       "date": "07.12.2026",
-      "url": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/"
+      "url": "https://theloadstar.com/global-container-volumes-hit-another-new-high-in-october/"
     },
     {
-      "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
-      "src": "gCaptain",
-      "date": "06.12.2026",
-      "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/"
-    },
-    {
-      "title": "News in Brief Podcast | Week 48 | MEPC 85, rising BAFs and airfreight predictions",
+      "title": "‘Cyber incident’ creates more cargo chaos for Transnet at Durban",
       "src": "The Loadstar",
-      "date": "06.12.2026",
-      "url": "https://theloadstar.com/news-in-brief-podcast-week-48-mepc-85-rising-bafs-and-airfreight-predictions/"
+      "date": "07.12.2026",
+      "url": "https://theloadstar.com/cyber-incident-creates-more-cargo-chaos-for-transnet-at-durban/"
     },
     {
-      "title": "Adani Ports Wins Approval to Buy Shipping Terminal Near Mumbai",
-      "src": "gCaptain",
-      "date": "06.12.2026",
-      "url": "https://gcaptain.com/adani-ports-wins-approval-to-buy-shipping-terminal-near-mumbai/"
-    },
-    {
-      "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
-      "src": "FreightWaves",
-      "date": "06.12.2026",
-      "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways"
-    },
-    {
-      "title": "Spot and rejection rate separation suggests shipper strategy shift",
-      "src": "FreightWaves",
-      "date": "06.12.2026",
-      "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift"
-    },
-    {
-      "title": "Тарифы на ледокольную проводку по Севморпути вырастут на 4% в 2027 году и на 8,2% в 2028-м",
-      "src": "InfraNews",
-      "date": "04.12.2026",
-      "url": "https://www.infranews.ru/logistika/72365-tarify-na-ledokolnuyu-provodku-po-sevmorputi-vyrastut-na-4-v-2027-godu-i-na-8-2-v-2028-m/"
-    },
-    {
-      "title": "Суммарно логистика для зерна, которое едет с юга России, подорожала примерно в четыре раза",
+      "title": "Ростовский-на-Дону ЭРЗ расширяет компетенции по видам ремонта локомотивов",
       "src": "РЖД-Партнер",
-      "date": "04.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/summarno-logistika-dlya-zerna-kotoroe-edet-s-yuga-rossii-podorozhala-primerno-v-chetyre-raza-/"
+      "date": "07.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/rostovskiy-na-donu-erz-rasshiryaet-kompetentsii-po-vidam-remonta-lokomotivov/"
     },
     {
-      "title": "Рефрижераторные перевозки в Петербурге подорожали на 53,6% за год",
+      "title": "Челябинский ЭРЗ возобновил ремонт грузовых электровозов «Дончак»",
       "src": "РЖД-Партнер",
-      "date": "04.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/refrizheratornye-perevozki-v-peterburge-podorozhali-na-53-6-za-god/"
-    },
-    {
-      "title": "Засушливый ноябрь заставляет Панамский канал вновь вводить ограничения по осадке",
-      "src": "InfraNews",
-      "date": "04.12.2026",
-      "url": "https://www.infranews.ru/novosti/72364-zasushlivyj-noyabr-zastavlyaet-panamskij-kanal-vnov-vvodit-ogranicheniya-po-osadke/"
+      "date": "07.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/chelyabinskiy-erz-vozobnovil-remont-gruzovyh-elektrovozov-donchak/"
     }
   ]
 };
