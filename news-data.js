@@ -4,100 +4,100 @@ window.NEWS = {
   "updated": "09.12.2026",
   "items": [
     {
-      "title": "Early Lunar New Year could flatter rates just as you sign 2027 contracts",
+      "title": "Geodis acquires Deret Group’s core logistics business in France",
+      "src": "FreightWaves",
+      "date": "09.12.2026",
+      "url": "https://www.freightwaves.com/news/geodis-acquires-deret-groups-core-logistics-business-in-france"
+    },
+    {
+      "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
+      "src": "FreightWaves",
+      "date": "09.12.2026",
+      "url": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs"
+    },
+    {
+      "title": "U.S. Terminal Operator Sets Container Throughput Record at Strategic Panama Port",
+      "src": "gCaptain",
+      "date": "09.12.2026",
+      "url": "https://gcaptain.com/u-s-terminal-operator-sets-container-throughput-record-at-strategic-panama-port/"
+    },
+    {
+      "title": "Canada’s LNG Boom Could Bring More Than 1,200 Annual Tanker Transits to Northern BC",
+      "src": "gCaptain",
+      "date": "09.12.2026",
+      "url": "https://gcaptain.com/canadas-lng-boom-could-bring-more-than-1200-annual-tanker-transits-to-northern-bc/"
+    },
+    {
+      "title": "Guarulhos cargo curbs swamp Viracopos as Brazil air freight rates surge",
       "src": "The Loadstar",
       "date": "09.12.2026",
-      "url": "https://theloadstar.com/early-lunar-new-year-could-flatter-rates-just-as-you-sign-2027-contracts/"
+      "url": "https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/"
     },
     {
-      "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
-      "src": "gCaptain",
-      "date": "08.12.2026",
-      "url": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/"
-    },
-    {
-      "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
-      "src": "gCaptain",
-      "date": "08.12.2026",
-      "url": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/"
-    },
-    {
-      "title": "FMCA rejects HOS request, decision awaits on PAMT ask",
-      "src": "FreightWaves",
-      "date": "08.12.2026",
-      "url": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask"
-    },
-    {
-      "title": "Air cargo executive de Bruijn resurfaces at ATSG",
-      "src": "FreightWaves",
-      "date": "08.12.2026",
-      "url": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg"
-    },
-    {
-      "title": "The Suez shortcut that will strand shipping’s empty containers",
-      "src": "Splash 247",
-      "date": "08.12.2026",
-      "url": "https://splash247.com/the-suez-shortcut-that-will-strand-shippings-empty-containers/"
-    },
-    {
-      "title": "На переправе через Северную Двину в Архангельске скорректировали расписание буксиров",
+      "title": "Допустивший столкновение двух теплоходов в акватории Таганрогского залива капитан предстанет перед судом",
       "src": "PortNews",
-      "date": "08.12.2026",
-      "url": "https://portnews.ru/news/400670/"
+      "date": "09.12.2026",
+      "url": "https://portnews.ru/news/400724/"
     },
     {
-      "title": "В Калининградской области прошла тренировка подразделений РЭБ Балтийского флота",
-      "src": "PortNews",
-      "date": "08.12.2026",
-      "url": "https://portnews.ru/news/400669/"
-    },
-    {
-      "title": "Прохождение грузов через пункты пропуска за 10 минут станет возможным с весны 2028 года",
-      "src": "РЖД-Партнер",
-      "date": "08.12.2026",
-      "url": "https://www.rzd-partner.ru/auto/news/prokhozhdenie-gruzov-cherez-punkty-propuska-za-10-minut-stanet-vozmozhnym-s-vesny-2028-goda/"
-    },
-    {
-      "title": "Архангельская область рассчитывает получить первый борт турбовинтового самолета Ил-114-300 в конце декабря",
-      "src": "РЖД-Партнер",
-      "date": "08.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/arkhangelskaya-oblast-rasschityvaet-poluchit-pervyy-bort-turbovintovogo-samoleta-il-114-300-v-kontse/"
-    },
-    {
-      "title": "НТК усиливает работу на железнодорожных подходах к портам Арктики",
+      "title": "Рейтинговое агентство Moody’s повысило прогноз по портовому сектору США с негативного до стабильного",
       "src": "InfraNews",
-      "date": "08.12.2026",
-      "url": "https://www.infranews.ru/novosti/72397-ntk-usilivaet-rabotu-na-zheleznodorozhnyh-podhodah-k-portam-arktiki/"
+      "date": "09.12.2026",
+      "url": "https://www.infranews.ru/novosti/72411-rejtingovoe-agentstvo-moody-s-povysilo-prognoz-po-portovomu-sektoru-ssha-s-negativnogo-do-stabilnogo/"
     },
     {
-      "title": "A family business now in danger, thanks to the Hormuz closure",
+      "title": "211 тысяч заявлений и 11 млрд рублей: как Ozon и Wildberries делят убытки от БПЛА",
+      "src": "Logirus",
+      "date": "09.12.2026",
+      "url": "https://logirus.ru/news/e-commerce/211_tysyach_zayavleniy_i_11_mlrd_rubley_kak_ozon_i_wildberries_delyat_ubytki_ot_bpla.html"
+    },
+    {
+      "title": "Maersk прекращает сотрудничество с CMA CGM на направлении Азия — восточное побережье Южной Америки",
+      "src": "PortNews",
+      "date": "09.12.2026",
+      "url": "https://portnews.ru/news/400723/"
+    },
+    {
+      "title": "Busy US project sector has little room to absorb legislation windfall",
       "src": "The Loadstar",
-      "date": "08.12.2026",
-      "url": "https://theloadstar.com/a-family-business-now-in-danger-thanks-to-the-hormuz-closure/"
+      "date": "09.12.2026",
+      "url": "https://theloadstar.com/busy-project-sector-has-little-room-to-absorb-legislation-windfall/"
     },
     {
-      "title": "Новогодний импорт через Санкт-Петербургскую таможню",
-      "src": "SeaNews",
-      "date": "08.12.2026",
-      "url": "https://seanews.ru/2026/12/08/ru-novogodnij-import-cherez-sankt-peterburgskuju-tamozhnju/"
+      "title": "Логистика – своего рода исключение на рынке труда",
+      "src": "РЖД-Партнер",
+      "date": "09.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/logistika-svoego-roda-isklyuchenie-na-rynke-truda/"
     },
     {
-      "title": "DHT swoops on 10 VLCCs in $1.38bn deal with Eastern Pacific",
-      "src": "Splash 247",
-      "date": "08.12.2026",
-      "url": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/"
+      "title": "Флот не ледового класса, полувагоны навсегда: три узких места, которые тормозят контейнерный рынок в России",
+      "src": "Logirus",
+      "date": "09.12.2026",
+      "url": "https://logirus.ru/news/transport/flot_ne_ledovogo_klassa_poluvagony_navsegda_tri_uzkikh_mesta_kotorye_tormozyat_konteynernyy_rynok.html"
     },
     {
-      "title": "«Индекс грузовиков» зафиксировал ухудшение ситуации в отрасли",
+      "title": "В ноябре трафик по СМП составил 23 рейса — Lloyd’s List",
       "src": "InfraNews",
-      "date": "08.12.2026",
-      "url": "https://www.infranews.ru/novosti/72394-indeks-gruzovikov-zafiksiroval-uhudshenie-situatsii-v-otrasli/"
+      "date": "09.12.2026",
+      "url": "https://www.infranews.ru/novosti/72409-v-noyabre-trafik-po-smp-sostavil-23-rejsa-lloyd-s-list/"
     },
     {
-      "title": "Два газовоза для QatarEnergy",
-      "src": "SeaNews",
-      "date": "08.12.2026",
-      "url": "https://seanews.ru/2026/12/08/ru-dva-gazovoza-dlja-qatarenergy/"
+      "title": "Для экспорта лома черных металлов предлагается открыть два сухопутных направления – в Монголию и Узбекистан",
+      "src": "РЖД-Партнер",
+      "date": "09.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/dlya-eksporta-loma-chernykh-metallov-predlagaetsya-otkryt-dva-sukhoputnykh-napravleniya-v-mongoliyu-/"
+    },
+    {
+      "title": "EnQuest and Ithaca under fire over North Sea well decom failures",
+      "src": "Splash 247",
+      "date": "09.12.2026",
+      "url": "https://splash247.com/enquest-and-ithaca-under-fire-over-north-sea-well-decom-failures/"
+    },
+    {
+      "title": "SAIC Anji picks China Merchants yard for supersized car carrier pair",
+      "src": "Splash 247",
+      "date": "09.12.2026",
+      "url": "https://splash247.com/saic-anji-picks-china-merchants-yard-for-supersized-car-carrier-pair/"
     }
   ]
 };
