@@ -1,19 +1,43 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "08.12.2026",
+  "updated": "09.12.2026",
   "items": [
     {
-      "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
-      "src": "FreightWaves",
-      "date": "08.12.2026",
-      "url": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey"
+      "title": "Early Lunar New Year could flatter rates just as you sign 2027 contracts",
+      "src": "The Loadstar",
+      "date": "09.12.2026",
+      "url": "https://theloadstar.com/early-lunar-new-year-could-flatter-rates-just-as-you-sign-2027-contracts/"
     },
     {
-      "title": "FMCSA data woes cloud picture of US trucking capacity",
+      "title": "Trafigura Posts Record Profit as Hormuz Crisis Reshapes Global Shipping",
+      "src": "gCaptain",
+      "date": "08.12.2026",
+      "url": "https://gcaptain.com/trafigura-posts-record-profit-as-hormuz-crisis-reshapes-global-shipping/"
+    },
+    {
+      "title": "DHT Bets Big on Supertankers With 10 VLCC Newbuilds",
+      "src": "gCaptain",
+      "date": "08.12.2026",
+      "url": "https://gcaptain.com/dht-bets-big-on-supertankers-with-10-vlcc-newbuilds/"
+    },
+    {
+      "title": "FMCA rejects HOS request, decision awaits on PAMT ask",
       "src": "FreightWaves",
       "date": "08.12.2026",
-      "url": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity"
+      "url": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask"
+    },
+    {
+      "title": "Air cargo executive de Bruijn resurfaces at ATSG",
+      "src": "FreightWaves",
+      "date": "08.12.2026",
+      "url": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg"
+    },
+    {
+      "title": "The Suez shortcut that will strand shipping’s empty containers",
+      "src": "Splash 247",
+      "date": "08.12.2026",
+      "url": "https://splash247.com/the-suez-shortcut-that-will-strand-shippings-empty-containers/"
     },
     {
       "title": "На переправе через Северную Двину в Архангельске скорректировали расписание буксиров",
@@ -52,24 +76,6 @@ window.NEWS = {
       "url": "https://theloadstar.com/a-family-business-now-in-danger-thanks-to-the-hormuz-closure/"
     },
     {
-      "title": "Four Cargo Ships Trapped in Ice as Winter Conditions Tighten on Russia’s Northern Sea Route",
-      "src": "gCaptain",
-      "date": "08.12.2026",
-      "url": "https://gcaptain.com/four-cargo-ships-trapped-in-ice-as-winter-conditions-tighten-on-russias-northern-sea-route/"
-    },
-    {
-      "title": "Container freight futures sales a threat to Asia-Europe rates",
-      "src": "The Loadstar",
-      "date": "08.12.2026",
-      "url": "https://theloadstar.com/container-freight-futures-sales-a-threat-to-asia-europe-rates/"
-    },
-    {
-      "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
-      "src": "gCaptain",
-      "date": "08.12.2026",
-      "url": "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/"
-    },
-    {
       "title": "Новогодний импорт через Санкт-Петербургскую таможню",
       "src": "SeaNews",
       "date": "08.12.2026",
@@ -80,12 +86,6 @@ window.NEWS = {
       "src": "Splash 247",
       "date": "08.12.2026",
       "url": "https://splash247.com/dht-swoops-on-10-vlccs-in-1-38bn-deal-with-eastern-pacific/"
-    },
-    {
-      "title": "Greece and Bahrain rally nations to defend freedom of navigation",
-      "src": "Splash 247",
-      "date": "08.12.2026",
-      "url": "https://splash247.com/greece-and-bahrain-rally-nations-to-defend-freedom-of-navigation/"
     },
     {
       "title": "«Индекс грузовиков» зафиксировал ухудшение ситуации в отрасли",
