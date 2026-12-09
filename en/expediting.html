@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expediting's sore spot: automating order status updates</title>
+  <meta name="description" content="Operational expediting and master data quality: why order status updates stall and how the author cut packing-list processing from hours to half an hour.">
+  <link rel="canonical" href="https://chirkov-logistics.ru/en/expediting.html">
+  <link rel="alternate" hreflang="ru" href="https://chirkov-logistics.ru/expediting.html">
+  <link rel="alternate" hreflang="en" href="https://chirkov-logistics.ru/en/expediting.html">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/favicon.png">
+  <meta property="og:site_name" content="International Logistics and Foreign Trade">
+  <meta property="og:title" content="The sore spot of expediting, or how I automated order status updates">
+  <meta property="og:description" content="Operational expediting and master data quality: why order status updates stall and how the author cut packing-list processing from hours to half an hour.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://chirkov-logistics.ru/en/expediting.html">
+  <meta property="og:image" content="https://chirkov-logistics.ru/og-image.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://chirkov-logistics.ru/og-image.png">
+  <meta name="twitter:title" content="The sore spot of expediting, or how I automated order status updates">
+  <meta name="twitter:description" content="Operational expediting and master data quality: why order status updates stall and how the author cut packing-list processing from hours to half an hour.">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+      m[i].l=1*new Date();
+      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114146146', 'ym');
+
+    ym(114146146, 'init', {webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/114146146" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chirkov-logistics.ru/en/index.html"},{"@type":"ListItem","position":2,"name":"Author's articles","item":"https://chirkov-logistics.ru/en/articles.html"},{"@type":"ListItem","position":3,"name":"The sore spot of expediting, or how I automated order status updates","item":"https://chirkov-logistics.ru/en/expediting.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"The sore spot of expediting, or how I automated order status updates","url":"https://chirkov-logistics.ru/en/expediting.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://chirkov-logistics.ru/en/expediting.html"},"author":{"@type":"Person","name":"Vadim Chirkov"},"datePublished":"2026-12-09","inLanguage":"en"}
+</script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo">International Logistics <span>/ knowledge and practice</span></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="incoterms.html">Incoterms</a>
+        <a href="sea-freight.html">Sea freight</a>
+        <a href="rail-freight.html">Rail freight</a>
+        <a href="air-freight.html">Air freight</a>
+        <a href="road-freight.html">Road freight</a>
+        <a href="dangerous-goods.html">Dangerous goods</a>
+        <a href="customs-clearance.html">Customs clearance</a>
+        <a href="ucp600.html">UCP-600</a>
+        <a href="vat-export-import.html">VAT (export/import)</a>
+        <a href="export-support.html">Export support</a>
+        <a href="practice-cases.html">Practice & case studies</a>
+        <a href="articles.html" class="active">Author's articles</a>
+        <a href="glossary.html">Glossary</a>
+        <a href="news.html">News market</a>
+        <a href="admin-news.html">Administrator updates</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="../expediting.html" class="lang-switch" lang="ru" title="Русский">RU</a>
+    </div>
+  </header>
+  <main>
+    <article>
+            <p class="breadcrumb"><a href="index.html">Home</a> &rarr; <a href="articles.html">Author's articles</a> &rarr; The sore spot of expediting, or how I automated order status updates</p>
+
+<h1>The sore spot of expediting, or how I automated order status updates</h1>
+
+<p class="lead">Why order status updates can stall for weeks in expediting, how master data quality affects it — and how the author cut packing-list processing from hours to half an hour.</p>
+<p class="article-meta">ANALYTICS · 09.12.2026 · Vadim Chirkov</p>
+<p>Modern expediting — operational expediting especially — is not just entering milestone points for purchase-order execution into an information system. It is also analytics, working with large volumes of information, and forecasting delivery dates for materials, spare parts and raw materials to the site. And most importantly, it is the basis for replenishing materials whose replenishment is planned regularly based on historical data on their actual turnover.</p>
+<p>Industry professionals understand that for expediting and logistics it is critical that master data — usually maintained by inventory control specialists — be of the highest quality, up to date, and include every item held in warehouses and in orders already placed with suppliers. But for expediting purposes, the most essential part of master data is the availability of correct, current supplier/manufacturer part numbers linked to the customer&#x27;s item codes — in our case, a mining company. Based on my practical experience, I can say that this particular part of inventory control&#x27;s work creates the biggest problems for expediting in performing its main function — keeping the status of orders sent to suppliers up to date.</p>
+<p><strong>The main master data problems I encountered:</strong></p>
+<p>— Typos, extra hyphens and extra spaces when transferring part numbers into master data (here and below this may be either an Excel file or a database in any ERP system, so for consistency I will use the term &#x27;master data&#x27; throughout the article).</p>
+<p>— Duplicated records in master data.</p>
+<p>— Different spellings of item names in master data and in suppliers&#x27; shipping documents.</p>
+<p>— Missing data in master data for new and already committed orders.</p>
+<p>— Untimely updating of part numbers when a manufacturer/supplier changes them to new ones.</p>
+<p>This directly affects status updates in the company&#x27;s information system. In their packing lists and invoices, suppliers typically use their own part numbers and item names, which often differ from the spelling of item names in master data. As a result, unambiguous identification of an item from shipping documents against the data in the company&#x27;s database is difficult or impossible. This is especially true for orders where the number of items runs into the hundreds. In such cases, expediting staff either spend a great deal of time on manual identification, or cannot match the item from the supplier&#x27;s documents to the order data stored in the company&#x27;s information system.</p>
+<p>Of course, the problem can be solved by simple interaction between expediting and inventory control. However, given that — for example, in my experience — an expediting department can simultaneously be working with 6,000+ lines (records), such interaction would distract both expediting and inventory control staff from their core work, which certainly does not add efficiency.</p>
+<p>The importance of master data accuracy and quality is the foundation on which all further work — procurement, logistics and expediting — is built, provided, of course, that the company&#x27;s management is genuinely motivated to have objective data in the information system.</p>
+<p>Now I would like to touch on what I see as the most problematic issue, which becomes a sore spot for every logistician or expediting specialist when entering order status updates into the information system. Yes, if an order consists of a couple of items — or even a couple of dozen — manual updating is not much work. But when the number of items in an order goes beyond a hundred, or even a thousand, updating the status of such orders in the system becomes a real headache for expediting. It becomes especially problematic to update the status of orders in which the same items are shipped by the supplier in separate shipments (in different containers, by different vessels, on different air flights, etc.). In such a case, the logistics/expediting specialist cannot do without advanced Excel skills. Unfortunately — and this is my almost 30 years of experience in the industry — few employees know Excel well enough to process data using multiple sources, and most do not understand the approaches to such processing at all. But that is not the point right now.</p>
+<p>Every logistician, contract administrator and expediting specialist knows what it is like when a supplier sends a packing list in PDF format consisting of 10+ pages, while the item names often do not match the item names in the orders, and, moreover, only the supplier&#x27;s part numbers are given, without the company&#x27;s item code. Such a packing list becomes a nightmare for the expediting specialist, and the time required to enter status updates into the system from just one packing list turns into hours, or even days.</p>
+<p>In my practice, a single container was loaded with items from 7-8 different orders — that is 7-8 packing lists, each ranging from 1 to 32 pages. Just imagine how much time an employee would have to spend to manually enter the status update for this shipment (in the status update we recorded: supplier ship date, bill of lading date, bill of lading number, container number, vessel name and voyage, ETA at port of discharge, ETA at site). That is 8 lists × 7 fields = 56 fields for 8 packing lists, for EACH item. I can already hear the &#x27;smartest&#x27; people in the industry commenting: what&#x27;s the big deal — you open the order and enter just 8 fields, and that&#x27;s it, just 56 times — an hour&#x27;s work. But the problem is that each order is not one shipment but several, and each order item can repeat across several shipments — and this is where it becomes multiple conditions, that is, not an hour&#x27;s work, but even more than a day. Meanwhile, my staff handled not just a couple of orders, but 100+ orders. So, advanced members of the logistics community, before criticising — just switch on the analysis in your head to grasp the scale of the problem.</p>
+<p>I hear the objections again — so ask the supplier for an Excel file for each packing list, use VLOOKUP (or XLOOKUP for the especially gifted) and pull in the item code, then add the supplier ship date, bill of lading date, bill of lading number, container number, vessel name and voyage, ETA at port of discharge, ETA at site — and you&#x27;re done. Yes, that is an option, but only if the supplier has sent you an Excel file, only if the part number exactly matches your master data, and only if the part number does not repeat in each order (which, in my case, happened constantly). In my case, none of these conditions held — the part number did not exactly match our master data and it repeated in each order. And besides, the Excel files we received — from, no less, the largest Caterpillar spare-parts suppliers in Africa — did not identify precisely how many units of the same item from each order were shipped in that particular shipment. For example, the supplier could indicate in the packing list like this: PO1/PO2/PO4.</p>
+<p>Again I hear the opponents&#x27; objection — so make your procurement prepare, for each purchase order/contract, an Excel specification containing both the supplier&#x27;s/manufacturer&#x27;s part numbers and your item code, and that will solve most of your problems. That would be ideal! In my practice it never worked. Many times, in different companies, I asked procurement to prepare such specifications so that part numbers and item codes could be linked unambiguously and clearly, but unfortunately it was never done ANYWHERE. That is the reality. After handing a contract/order over to logistics/expediting, procurement &#x27;forgets&#x27; that they are part of the supply chain — and all the problems then fall on expediting&#x27;s shoulders.</p>
+<h2>What did I do to solve these problems?</h2>
+<p>I developed an HTML solution that:</p>
+<p>— Converts the supplier&#x27;s PDF packing list into Excel (XLSX) format. The question is not simple, since each supplier&#x27;s PDF has its own structure, so a separate converter had to be made for each supplier, and the program automatically recognised which converter to use.</p>
+<p>— After conversion, the master data file was loaded at the click of a button in the interface.</p>
+<p>— The supplier&#x27;s part number and the part number from our master data were unified in format.</p>
+<p>— Using two identifiers (purchase number and part number), the item code was pulled in from master data.</p>
+<p>— Additional columns were created in the generated Excel: supplier ship date, bill of lading date, bill of lading number, container number, vessel name and voyage, ETA at port of discharge, ETA at site.</p>
+<p>— At the click of a button, a ready XLSX was exported containing all the data needed to update the order status for that shipment.</p>
+<p>— All that remained for me to do was to manually enter the supplier ship date, bill of lading date, bill of lading number, container number, vessel name and voyage, ETA at port of discharge, ETA at site, copy the data for updating in the system into a CSV for bulk upload into MS D365, and click the CSV upload button in the report we maintained in MS D365.</p>
+<p>The work shrank from hours and days to half an hour to an hour. But the limiting factor still remained the quality of master data maintenance. Almost always, when my program could not return the item code, the problem was with the quality of master data maintenance (what I wrote about at the beginning of the article).</p>
+<p>Automation took the most labour-intensive part of the routine off expediting — but it only brought the problem to the surface. The limiting factor turned out to be not the number of fields in the packing list, but the quality of master data. A tool can be written in a week, but data that allows it to work without manual fine-tuning takes months to build. So the main takeaway is simple: before automating a process, put your data in order. Then any tool, from VLOOKUP to a custom solution, will work for you — not the other way around.</p>
+<div class="note">The material is based on the author&#x27;s personal experience in operational expediting at a mining company.</div>
+    </article>
+  </main>
+  <footer>
+    © <span id="current-year"></span> International Logistics and Foreign Trade · materials for industry professionals
+    <br><a href="literature.html">Literature and sources</a> · <a href="disclaimer.html">Legal information</a> · <a href="contributors.html">Reviewers</a>
+  </footer>
+  <script src="../script.js"></script>
+
+</body>
+</html>
