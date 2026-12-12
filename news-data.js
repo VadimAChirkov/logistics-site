@@ -1,103 +1,103 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "11.12.2026",
+  "updated": "12.12.2026",
   "items": [
     {
-      "title": "Запущен механизм компенсации ущерба автоперевозчикам, пострадавшим от военных действий и диверсий на новых территориях и в Крыму",
-      "src": "InfraNews",
+      "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+      "src": "gCaptain",
       "date": "11.12.2026",
-      "url": "https://www.infranews.ru/logistika/avtotransport/72428-zapushhen-mehanizm-kompensatsii-ushherba-avtoperevozchikam-postradavshim-ot-voennyh-dejstvij-i-diversij-na-novyh-territoriyah-i-v-krymu/"
+      "url": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/"
     },
     {
-      "title": "Антикоррупционная кампания в транспортной отрасли Казахстана продолжается: новые дела в «ҚазАвтоЖол»",
-      "src": "InfraNews",
+      "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+      "src": "FreightWaves",
       "date": "11.12.2026",
-      "url": "https://www.infranews.ru/logistika/avtotransport/72426-antikorruptsionnaya-kampaniya-v-transportnoj-otrasli-kazahstana-prodolzhaetsya-novye-dela-v-azavtozhol/"
+      "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute"
     },
     {
-      "title": "Объем внешней торговли России за 10 месяцев 2026 года вырос на 14,7% — до $650,2 млрд",
+      "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
+      "src": "FreightWaves",
+      "date": "11.12.2026",
+      "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests"
+    },
+    {
+      "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
+      "src": "gCaptain",
+      "date": "11.12.2026",
+      "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/"
+    },
+    {
+      "title": "ВНИРО провело 177 донных тралений в Беренговом море на судне «Дмитрий Песков»",
       "src": "PortNews",
       "date": "11.12.2026",
-      "url": "https://portnews.ru/news/400801/"
+      "url": "https://portnews.ru/news/400839/"
     },
     {
-      "title": "Китайским автоперевозчикам добавили дозволов",
-      "src": "РЖД-Партнер",
-      "date": "11.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/kitayskim-avtoperevozchikam-dobavili-dozvolov/"
-    },
-    {
-      "title": "Российская делегация обсудила сотрудничество с портом Лаемчабанг (Таиланд)",
+      "title": "JSW Infrastructure получила концессию на развитие индийского порта Рамаяпатнам сроком на 30 лет",
       "src": "PortNews",
       "date": "11.12.2026",
-      "url": "https://portnews.ru/news/400800/"
+      "url": "https://portnews.ru/news/400837/"
     },
     {
-      "title": "Мегаслияние на рынке страхования и перестрахования",
-      "src": "SeaNews",
+      "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+      "src": "The Loadstar",
       "date": "11.12.2026",
-      "url": "https://seanews.ru/2026/12/11/ru-megaslijanie-na-rynke-strahovanija-i-perestrahovanija/"
+      "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/"
     },
     {
-      "title": "РЖД предоставило скидки на ряд грузоперевозок на 2027 год",
+      "title": "Спотовые фрахтовые индексы на Европу продолжили динамично расти на этой неделе",
+      "src": "InfraNews",
+      "date": "11.12.2026",
+      "url": "https://www.infranews.ru/novosti/72445-spotovye-frahtovye-indeksy-na-evropu-prodolzhili-dinamichno-rasti-na-etoj-nedele/"
+    },
+    {
+      "title": "«Полярная звезда» увеличила парк рефконтейнеров на фоне 15% роста объемов перевозок",
+      "src": "InfraNews",
+      "date": "11.12.2026",
+      "url": "https://www.infranews.ru/logistika/72443-polyarnaya-zvezda-uvelichila-park-refkontejnerov-na-fone-15-rosta-obemov-perevozok/"
+    },
+    {
+      "title": "В Балтийском и Арктическом бассейне – рост перевалки грузов",
       "src": "РЖД-Партнер",
       "date": "11.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/rzhd-predostavilo-skidki-na-ryad-gruzoperevozok-na-2027-god/"
+      "url": "https://www.rzd-partner.ru/wate-transport/news/v-baltiyskom-i-arkticheskom-basseyne-rost-perevalki-gruzov/"
     },
     {
-      "title": "Japanese consortium strikes deal to buy BW Epic Kosan",
-      "src": "Splash 247",
+      "title": "Россия до конца весны запретила экспорт лома драгметаллов",
+      "src": "РЖД-Партнер",
       "date": "11.12.2026",
-      "url": "https://splash247.com/japanese-consortium-strikes-deal-to-buy-bw-epic-kosan/"
+      "url": "https://www.rzd-partner.ru/logistics/news/rossiya-do-kontsa-vesny-zapretila-eksport-loma-dragmetallov/"
     },
     {
-      "title": "Фрахтовый рынок Балтийского моря, неделя 50, 2026",
+      "title": "Аналитический дайджест SeaNews, 7-11 декабря 2026",
       "src": "SeaNews",
       "date": "11.12.2026",
-      "url": "https://seanews.ru/2026/12/11/ru-frahtovyj-rynok-baltijskogo-morja-nedelja-50-2026/"
+      "url": "https://seanews.ru/2026/12/11/ru-analiticheskij-dajdzhest-seanews-7-11-dekabrja-2026/"
     },
     {
-      "title": "Putin threatens to take maritime war global",
+      "title": "LCL-сервис из Чэнду в Ворсино",
+      "src": "SeaNews",
+      "date": "11.12.2026",
+      "url": "https://seanews.ru/2026/12/11/ru-lcl-servis-iz-chjendu-v-vorsino/"
+    },
+    {
+      "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
+      "src": "The Loadstar",
+      "date": "11.12.2026",
+      "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/"
+    },
+    {
+      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
       "src": "Splash 247",
       "date": "11.12.2026",
-      "url": "https://splash247.com/putin-threatens-to-take-maritime-war-global/"
+      "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/"
     },
     {
-      "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
-      "src": "FreightWaves",
-      "date": "10.12.2026",
-      "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering"
-    },
-    {
-      "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
-      "src": "FreightWaves",
-      "date": "10.12.2026",
-      "url": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down"
-    },
-    {
-      "title": "Carnival Agrees to $10.1 Million Settlement Over Pollution Violations Across 88 Cruise Ships",
-      "src": "gCaptain",
-      "date": "10.12.2026",
-      "url": "https://gcaptain.com/carnival-agrees-to-10-1-million-settlement-over-pollution-violations-across-88-cruise-ships/"
-    },
-    {
-      "title": "UN Leaders Urge Protection for Seafarers Facing Attacks—and Job Retaliation",
-      "src": "gCaptain",
-      "date": "10.12.2026",
-      "url": "https://gcaptain.com/un-leaders-urge-protection-for-seafarers-facing-attacks-and-job-retaliation/"
-    },
-    {
-      "title": "CMA CGM wins 25-year concession to operate Brazil’s Fortaleza port",
-      "src": "The Loadstar",
-      "date": "10.12.2026",
-      "url": "https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/"
-    },
-    {
-      "title": "Funding squeeze could see forwarders and carriers snap up AI start-ups",
-      "src": "The Loadstar",
-      "date": "10.12.2026",
-      "url": "https://theloadstar.com/funding-squeeze-could-see-forwarders-and-carriers-snap-up-ai-start-ups/"
+      "title": "Splash Ports latest: Europe prepares for military mobilisation",
+      "src": "Splash 247",
+      "date": "11.12.2026",
+      "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/"
     }
   ]
 };
