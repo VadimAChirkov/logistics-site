@@ -4,6 +4,18 @@ window.NEWS = {
   "updated": "12.12.2026",
   "items": [
     {
+      "title": "Охрана танкера вступила в бой с предполагаемыми пиратами в Аденском заливе",
+      "src": "PortNews",
+      "date": "12.12.2026",
+      "url": "https://portnews.ru/news/400843/"
+    },
+    {
+      "title": "Танкер подвергся обстрелу на выходе из Ормузского пролива",
+      "src": "PortNews",
+      "date": "12.12.2026",
+      "url": "https://portnews.ru/news/400842/"
+    },
+    {
       "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
       "src": "gCaptain",
       "date": "11.12.2026",
@@ -28,18 +40,6 @@ window.NEWS = {
       "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/"
     },
     {
-      "title": "ВНИРО провело 177 донных тралений в Беренговом море на судне «Дмитрий Песков»",
-      "src": "PortNews",
-      "date": "11.12.2026",
-      "url": "https://portnews.ru/news/400839/"
-    },
-    {
-      "title": "JSW Infrastructure получила концессию на развитие индийского порта Рамаяпатнам сроком на 30 лет",
-      "src": "PortNews",
-      "date": "11.12.2026",
-      "url": "https://portnews.ru/news/400837/"
-    },
-    {
       "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
       "src": "The Loadstar",
       "date": "11.12.2026",
@@ -56,18 +56,6 @@ window.NEWS = {
       "src": "InfraNews",
       "date": "11.12.2026",
       "url": "https://www.infranews.ru/logistika/72443-polyarnaya-zvezda-uvelichila-park-refkontejnerov-na-fone-15-rosta-obemov-perevozok/"
-    },
-    {
-      "title": "В Балтийском и Арктическом бассейне – рост перевалки грузов",
-      "src": "РЖД-Партнер",
-      "date": "11.12.2026",
-      "url": "https://www.rzd-partner.ru/wate-transport/news/v-baltiyskom-i-arkticheskom-basseyne-rost-perevalki-gruzov/"
-    },
-    {
-      "title": "Россия до конца весны запретила экспорт лома драгметаллов",
-      "src": "РЖД-Партнер",
-      "date": "11.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/rossiya-do-kontsa-vesny-zapretila-eksport-loma-dragmetallov/"
     },
     {
       "title": "Аналитический дайджест SeaNews, 7-11 декабря 2026",
