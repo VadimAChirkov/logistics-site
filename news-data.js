@@ -1,25 +1,37 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "12.12.2026",
+  "updated": "13.12.2026",
   "items": [
     {
-      "title": "Охрана танкера вступила в бой с предполагаемыми пиратами в Аденском заливе",
+      "title": "Компании могут получить субсидию на осуществление скоростных пассажирских перевозок",
       "src": "PortNews",
-      "date": "12.12.2026",
-      "url": "https://portnews.ru/news/400843/"
+      "date": "13.12.2026",
+      "url": "https://portnews.ru/news/400848/"
     },
     {
-      "title": "Танкер подвергся обстрелу на выходе из Ормузского пролива",
+      "title": "Эксплуатация пассажирских судов «Онега» и «Сольвычегодск» в ближайшее время не панируется",
       "src": "PortNews",
-      "date": "12.12.2026",
-      "url": "https://portnews.ru/news/400842/"
+      "date": "13.12.2026",
+      "url": "https://portnews.ru/news/400847/"
     },
     {
-      "title": "At 50, Polar Star Heads South for Record Antarctic Mission as U.S. Awaits New Icebreakers",
+      "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
       "src": "gCaptain",
-      "date": "11.12.2026",
-      "url": "https://gcaptain.com/at-50-polar-star-heads-south-for-record-antarctic-mission-as-u-s-awaits-new-icebreakers/"
+      "date": "13.12.2026",
+      "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/"
+    },
+    {
+      "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
+      "src": "gCaptain",
+      "date": "13.12.2026",
+      "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/"
+    },
+    {
+      "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
+      "src": "FreightWaves",
+      "date": "13.12.2026",
+      "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks"
     },
     {
       "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
@@ -28,16 +40,10 @@ window.NEWS = {
       "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute"
     },
     {
-      "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
-      "src": "FreightWaves",
+      "title": "Один день на допуск: что новый регламент МВД меняет для перевозчиков опасных грузов",
+      "src": "Logirus",
       "date": "11.12.2026",
-      "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests"
-    },
-    {
-      "title": "Oil Loading Resumes at Key Mediterranean Port for Saudi Crude",
-      "src": "gCaptain",
-      "date": "11.12.2026",
-      "url": "https://gcaptain.com/oil-loading-resumes-at-key-mediterranean-port-for-saudi-crude/"
+      "url": "https://logirus.ru/news/transport/odin_den_na_dopusk_chto_novyy_reglament_mvd_menyaet_dlya_perevozchikov_opasnykh_gruzov.html"
     },
     {
       "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
@@ -56,6 +62,12 @@ window.NEWS = {
       "src": "InfraNews",
       "date": "11.12.2026",
       "url": "https://www.infranews.ru/logistika/72443-polyarnaya-zvezda-uvelichila-park-refkontejnerov-na-fone-15-rosta-obemov-perevozok/"
+    },
+    {
+      "title": "Курьер не сотрудник: Минэкономразвития разложило по полочкам, как платформам не превратить самозанятого в штатного",
+      "src": "Logirus",
+      "date": "11.12.2026",
+      "url": "https://logirus.ru/news/e-commerce/kurer_ne_sotrudnik_minekonomrazvitiya_razlozhilo_po_polochkam_kak_platformam_ne_prevratit_samozanya.html"
     },
     {
       "title": "Аналитический дайджест SeaNews, 7-11 декабря 2026",
