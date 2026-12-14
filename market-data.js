@@ -1,7 +1,7 @@
 // Рыночные индексы (обновляются вручную еженедельно).
 // SCFI — sse.net.cn (пятница); Drewry WCI — drewry.co.uk (четверг); BDI — balticexchange.com (ежедневно).
 window.MARKET = {
-  updated: "11.12.2026",
+  updated: "14.12.2026",
   indices: [
     {
       name: "SCFI",
@@ -26,12 +26,12 @@ window.MARKET = {
     {
       name: "BDI",
       full: "Baltic Exchange Dry Index",
-      value: "3 273",
+      value: "3 247",
       unit: "пункты",
-      change: "+1.36%",
-      shortChange: "+1.36%",
-      down: false,
-      date: "11.12.2026"
+      change: "-0.79%",
+      shortChange: "-0.79%",
+      down: true,
+      date: "14.12.2026"
     }
   ]
 };
