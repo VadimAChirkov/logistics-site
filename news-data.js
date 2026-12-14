@@ -1,55 +1,91 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "13.12.2026",
+  "updated": "14.12.2026",
   "items": [
     {
-      "title": "Компании могут получить субсидию на осуществление скоростных пассажирских перевозок",
-      "src": "PortNews",
-      "date": "13.12.2026",
-      "url": "https://portnews.ru/news/400848/"
+      "title": "Сайт «Морстройтехнологии» вошёл в число призёров «Рейтинга Рунета — 2026»",
+      "src": "РЖД-Партнер",
+      "date": "14.12.2026",
+      "url": "https://www.rzd-partner.ru/other/news/sayt-morstroytekhnologii-voshyel-v-chislo-prizyerov-reytinga-runeta-2026/"
     },
     {
-      "title": "Эксплуатация пассажирских судов «Онега» и «Сольвычегодск» в ближайшее время не панируется",
-      "src": "PortNews",
-      "date": "13.12.2026",
-      "url": "https://portnews.ru/news/400847/"
+      "title": "South Korea raises seafarer minimum wage",
+      "src": "Splash 247",
+      "date": "14.12.2026",
+      "url": "https://splash247.com/south-korea-raises-seafarer-minimum-wage/"
     },
     {
-      "title": "Romania’s Portort Buys Four US Drones To Guard Black Sea Port",
+      "title": "Терминал «Остерра» подготовил портовый флот к ледовой навигации",
+      "src": "PortNews",
+      "date": "14.12.2026",
+      "url": "https://portnews.ru/news/400869/"
+    },
+    {
+      "title": "To make nuclear ships pay, we’ll need to build reactors by the dozen",
+      "src": "Splash 247",
+      "date": "14.12.2026",
+      "url": "https://splash247.com/to-make-nuclear-ships-pay-well-need-to-build-reactors-by-the-dozen/"
+    },
+    {
+      "title": "На ремонт Транскавказской автомагистрали дополнительно выделено 200 млн рублей",
+      "src": "РЖД-Партнер",
+      "date": "14.12.2026",
+      "url": "https://www.rzd-partner.ru/auto/news/na-remont-transkavkazskoy-avtomagistrali-dopolnitelno-vydeleno-200-mln-rubley/"
+    },
+    {
+      "title": "В зерновой терминал в Лыскове (Нижегородская область) вложат 140 млн рублей",
+      "src": "PortNews",
+      "date": "14.12.2026",
+      "url": "https://portnews.ru/news/400852/"
+    },
+    {
+      "title": "Жд перевозки между Россией и Казахстаном, 11 месяцев 2026",
+      "src": "SeaNews",
+      "date": "14.12.2026",
+      "url": "https://seanews.ru/2026/12/14/ru-zhd-perevozki-mezhdu-rossiej-i-kazahstanom-11-mesjacev-2026/"
+    },
+    {
+      "title": "Екатеринбургская таможня фиксирует рост поставок бижутерии",
+      "src": "SeaNews",
+      "date": "14.12.2026",
+      "url": "https://seanews.ru/2026/12/14/ru-ekaterinburgskaja-tamozhnja-fiksiruet-rost-postavok-bizhuterii/"
+    },
+    {
+      "title": "What to do when a buyer asks to pay in stablecoins",
+      "src": "The Loadstar",
+      "date": "14.12.2026",
+      "url": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/"
+    },
+    {
+      "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
       "src": "gCaptain",
       "date": "13.12.2026",
-      "url": "https://gcaptain.com/romanias-portort-buys-four-us-drones-to-guard-black-sea-port/"
+      "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/"
     },
     {
-      "title": "US Wants More Oil Tankers Through Strait Of Hormuz",
+      "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
+      "src": "The Loadstar",
+      "date": "13.12.2026",
+      "url": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/"
+    },
+    {
+      "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
       "src": "gCaptain",
       "date": "13.12.2026",
-      "url": "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/"
+      "url": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/"
+    },
+    {
+      "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
+      "src": "FreightWaves",
+      "date": "13.12.2026",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
     },
     {
       "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
       "src": "FreightWaves",
       "date": "13.12.2026",
       "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks"
-    },
-    {
-      "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
-      "src": "FreightWaves",
-      "date": "11.12.2026",
-      "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute"
-    },
-    {
-      "title": "Один день на допуск: что новый регламент МВД меняет для перевозчиков опасных грузов",
-      "src": "Logirus",
-      "date": "11.12.2026",
-      "url": "https://logirus.ru/news/transport/odin_den_na_dopusk_chto_novyy_reglament_mvd_menyaet_dlya_perevozchikov_opasnykh_gruzov.html"
-    },
-    {
-      "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
-      "src": "The Loadstar",
-      "date": "11.12.2026",
-      "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/"
     },
     {
       "title": "Спотовые фрахтовые индексы на Европу продолжили динамично расти на этой неделе",
@@ -62,42 +98,6 @@ window.NEWS = {
       "src": "InfraNews",
       "date": "11.12.2026",
       "url": "https://www.infranews.ru/logistika/72443-polyarnaya-zvezda-uvelichila-park-refkontejnerov-na-fone-15-rosta-obemov-perevozok/"
-    },
-    {
-      "title": "Курьер не сотрудник: Минэкономразвития разложило по полочкам, как платформам не превратить самозанятого в штатного",
-      "src": "Logirus",
-      "date": "11.12.2026",
-      "url": "https://logirus.ru/news/e-commerce/kurer_ne_sotrudnik_minekonomrazvitiya_razlozhilo_po_polochkam_kak_platformam_ne_prevratit_samozanya.html"
-    },
-    {
-      "title": "Аналитический дайджест SeaNews, 7-11 декабря 2026",
-      "src": "SeaNews",
-      "date": "11.12.2026",
-      "url": "https://seanews.ru/2026/12/11/ru-analiticheskij-dajdzhest-seanews-7-11-dekabrja-2026/"
-    },
-    {
-      "title": "LCL-сервис из Чэнду в Ворсино",
-      "src": "SeaNews",
-      "date": "11.12.2026",
-      "url": "https://seanews.ru/2026/12/11/ru-lcl-servis-iz-chjendu-v-vorsino/"
-    },
-    {
-      "title": "Spot rates diverge, but costs set to rise during ‘pre-peak season ramp-up’",
-      "src": "The Loadstar",
-      "date": "11.12.2026",
-      "url": "https://theloadstar.com/spot-rates-diverge-but-costs-set-to-rise-during-pre-peak-season-ramp-up/"
-    },
-    {
-      "title": "Taiwan’s CMT doubles down on newcastlemaxes",
-      "src": "Splash 247",
-      "date": "11.12.2026",
-      "url": "https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/"
-    },
-    {
-      "title": "Splash Ports latest: Europe prepares for military mobilisation",
-      "src": "Splash 247",
-      "date": "11.12.2026",
-      "url": "https://splash247.com/splash-ports-latest-europe-prepares-for-military-mobilisation/"
     }
   ]
 };
