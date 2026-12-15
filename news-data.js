@@ -1,103 +1,103 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "14.12.2026",
+  "updated": "15.12.2026",
   "items": [
     {
-      "title": "Сайт «Морстройтехнологии» вошёл в число призёров «Рейтинга Рунета — 2026»",
-      "src": "РЖД-Партнер",
-      "date": "14.12.2026",
-      "url": "https://www.rzd-partner.ru/other/news/sayt-morstroytekhnologii-voshyel-v-chislo-prizyerov-reytinga-runeta-2026/"
+      "title": "РЖД предоставят скидки до 50% на перевозки по МТК «Север — Юг»",
+      "src": "InfraNews",
+      "date": "15.12.2026",
+      "url": "https://www.infranews.ru/logistika/72472-rzhd-predostavyat-skidki-do-50-na-perevozki-po-mtk-sever-yug/"
     },
     {
-      "title": "South Korea raises seafarer minimum wage",
+      "title": "Fifty shades of ammonia",
       "src": "Splash 247",
-      "date": "14.12.2026",
-      "url": "https://splash247.com/south-korea-raises-seafarer-minimum-wage/"
+      "date": "15.12.2026",
+      "url": "https://splash247.com/fifty-shades-of-ammonia/"
     },
     {
-      "title": "Терминал «Остерра» подготовил портовый флот к ледовой навигации",
+      "title": "Перевозки контейнеров на СКЖД за 11 месяцев 2026 года сохранились на уровне 159,1 тыс. TEU",
       "src": "PortNews",
-      "date": "14.12.2026",
-      "url": "https://portnews.ru/news/400869/"
+      "date": "15.12.2026",
+      "url": "https://portnews.ru/news/400934/"
     },
     {
-      "title": "To make nuclear ships pay, we’ll need to build reactors by the dozen",
-      "src": "Splash 247",
-      "date": "14.12.2026",
-      "url": "https://splash247.com/to-make-nuclear-ships-pay-well-need-to-build-reactors-by-the-dozen/"
-    },
-    {
-      "title": "На ремонт Транскавказской автомагистрали дополнительно выделено 200 млн рублей",
+      "title": "В качестве мер по предупреждению зацепинга актуальны инженерно-технические решения",
       "src": "РЖД-Партнер",
-      "date": "14.12.2026",
-      "url": "https://www.rzd-partner.ru/auto/news/na-remont-transkavkazskoy-avtomagistrali-dopolnitelno-vydeleno-200-mln-rubley/"
+      "date": "15.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/v-kachestve-mer-po-preduprezhdeniyu-zatsepinga-aktualny-inzhenerno-tekhnicheskie-resheniya/"
     },
     {
-      "title": "В зерновой терминал в Лыскове (Нижегородская область) вложат 140 млн рублей",
+      "title": "Ленское пароходство увеличило перевозки грузов на 16%",
+      "src": "SeaNews",
+      "date": "15.12.2026",
+      "url": "https://seanews.ru/2026/12/15/ru-lenskoe-parohodstvo-uvelichilo-perevozki-gruzov-na-16/"
+    },
+    {
+      "title": "Who pays when a ship refuses to enter a war zone?",
+      "src": "Splash 247",
+      "date": "15.12.2026",
+      "url": "https://splash247.com/who-pays-when-a-ship-refuses-to-enter-a-war-zone/"
+    },
+    {
+      "title": "РЖД введет скидки до 50% на перевозку грузов по МТК «Север — Юг»",
       "src": "PortNews",
-      "date": "14.12.2026",
-      "url": "https://portnews.ru/news/400852/"
+      "date": "15.12.2026",
+      "url": "https://portnews.ru/news/400933/"
     },
     {
-      "title": "Жд перевозки между Россией и Казахстаном, 11 месяцев 2026",
+      "title": "Грузооборот и судооборот через Балтийскую таможню",
       "src": "SeaNews",
-      "date": "14.12.2026",
-      "url": "https://seanews.ru/2026/12/14/ru-zhd-perevozki-mezhdu-rossiej-i-kazahstanom-11-mesjacev-2026/"
+      "date": "15.12.2026",
+      "url": "https://seanews.ru/2026/12/15/ru-gruzooborot-i-sudooborot-cherez-baltijskuju-tamozhnju/"
     },
     {
-      "title": "Екатеринбургская таможня фиксирует рост поставок бижутерии",
-      "src": "SeaNews",
-      "date": "14.12.2026",
-      "url": "https://seanews.ru/2026/12/14/ru-ekaterinburgskaja-tamozhnja-fiksiruet-rost-postavok-bizhuterii/"
+      "title": "Контейнерный отчет по итогам 2026 года",
+      "src": "InfraNews",
+      "date": "15.12.2026",
+      "url": "https://www.infranews.ru/issledovaniya/72470-kontejnernyj-otchet-po-itogam-2026-goda/"
     },
     {
-      "title": "What to do when a buyer asks to pay in stablecoins",
+      "title": "«Байкал Сервис» открыл филиал в Бишкеке",
+      "src": "РЖД-Партнер",
+      "date": "15.12.2026",
+      "url": "https://www.rzd-partner.ru/auto/news/baykal-servis-otkryl-filial-v-bishkeke/"
+    },
+    {
+      "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
+      "src": "FreightWaves",
+      "date": "14.12.2026",
+      "url": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel"
+    },
+    {
+      "title": "Kodiak launches first driverless highway service with IKEA",
+      "src": "FreightWaves",
+      "date": "14.12.2026",
+      "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch"
+    },
+    {
+      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+      "src": "gCaptain",
+      "date": "14.12.2026",
+      "url": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/"
+    },
+    {
+      "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
+      "src": "gCaptain",
+      "date": "14.12.2026",
+      "url": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno/"
+    },
+    {
+      "title": "Germany to provide state guarantee to New Zim under Hapag’s revised offer",
       "src": "The Loadstar",
       "date": "14.12.2026",
-      "url": "https://theloadstar.com/what-to-do-when-a-buyer-asks-to-pay-in-stablecoins/"
+      "url": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer/"
     },
     {
-      "title": "SpaceX, Blue Origin Are Tapping Supercooled LNG For Rocket Fuel",
-      "src": "gCaptain",
-      "date": "13.12.2026",
-      "url": "https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/"
-    },
-    {
-      "title": "News in Brief Podcast | Week 49 | AI advantages and air cargo factors",
+      "title": "Box capacity injection next year will likely lead to more blanked sailings",
       "src": "The Loadstar",
-      "date": "13.12.2026",
-      "url": "https://theloadstar.com/news-in-brief-podcast-week-49-ai-advantages-and-air-cargo-factors/"
-    },
-    {
-      "title": "Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa",
-      "src": "gCaptain",
-      "date": "13.12.2026",
-      "url": "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/"
-    },
-    {
-      "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
-      "src": "FreightWaves",
-      "date": "13.12.2026",
-      "url": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth"
-    },
-    {
-      "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
-      "src": "FreightWaves",
-      "date": "13.12.2026",
-      "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks"
-    },
-    {
-      "title": "Спотовые фрахтовые индексы на Европу продолжили динамично расти на этой неделе",
-      "src": "InfraNews",
-      "date": "11.12.2026",
-      "url": "https://www.infranews.ru/novosti/72445-spotovye-frahtovye-indeksy-na-evropu-prodolzhili-dinamichno-rasti-na-etoj-nedele/"
-    },
-    {
-      "title": "«Полярная звезда» увеличила парк рефконтейнеров на фоне 15% роста объемов перевозок",
-      "src": "InfraNews",
-      "date": "11.12.2026",
-      "url": "https://www.infranews.ru/logistika/72443-polyarnaya-zvezda-uvelichila-park-refkontejnerov-na-fone-15-rosta-obemov-perevozok/"
+      "date": "14.12.2026",
+      "url": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/"
     }
   ]
 };
