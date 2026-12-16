@@ -1,103 +1,103 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "15.12.2026",
+  "updated": "16.12.2026",
   "items": [
     {
-      "title": "РЖД предоставят скидки до 50% на перевозки по МТК «Север — Юг»",
-      "src": "InfraNews",
-      "date": "15.12.2026",
-      "url": "https://www.infranews.ru/logistika/72472-rzhd-predostavyat-skidki-do-50-na-perevozki-po-mtk-sever-yug/"
+      "title": "Экспорт подсолнечного масла с Урала вырос в 15 раз",
+      "src": "SeaNews",
+      "date": "16.12.2026",
+      "url": "https://seanews.ru/2026/12/16/ru-jeksport-podsolnechnogo-masla-s-urala-vyros-v-15-raz/"
     },
     {
-      "title": "Fifty shades of ammonia",
+      "title": "МЧС Казахстана пополнило флот морскими судами для обеспечения безопасности на Каспии",
+      "src": "PortNews",
+      "date": "16.12.2026",
+      "url": "https://portnews.ru/news/400977/"
+    },
+    {
+      "title": "ОСК приступила к стыковке блоков плавдока",
+      "src": "SeaNews",
+      "date": "16.12.2026",
+      "url": "https://seanews.ru/2026/12/16/ru-osk-pristupila-k-stykovke-blokov-plavdoka/"
+    },
+    {
+      "title": "«Нефтефлот» передал заказчику первый пассажирский катамаран проекта 04790 «Соммерс-L»",
+      "src": "PortNews",
+      "date": "16.12.2026",
+      "url": "https://portnews.ru/news/400976/"
+    },
+    {
+      "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
+      "src": "FreightWaves",
+      "date": "16.12.2026",
+      "url": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two"
+    },
+    {
+      "title": "Freight tech shake-up: Trimble sells logistics unit for $2.2B",
+      "src": "FreightWaves",
+      "date": "15.12.2026",
+      "url": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b"
+    },
+    {
+      "title": "The Metals Company Says Deep-Sea Mining Bid Clears NOAA Certification",
+      "src": "gCaptain",
+      "date": "15.12.2026",
+      "url": "https://gcaptain.com/the-metals-company-says-deep-sea-mining-bid-clears-noaa-certification/"
+    },
+    {
+      "title": "Exclusive: Panama Canal Sells Out Long-Term Slots Through Early April as Drought Risks Mount",
+      "src": "gCaptain",
+      "date": "15.12.2026",
+      "url": "https://gcaptain.com/exclusive-panama-canal-sells-out-long-term-slots-through-early-april-as-drought-risks-mount/"
+    },
+    {
+      "title": "Women gain ground on pay but lose ground in the boardroom",
       "src": "Splash 247",
       "date": "15.12.2026",
-      "url": "https://splash247.com/fifty-shades-of-ammonia/"
+      "url": "https://splash247.com/women-gain-ground-on-pay-but-lose-ground-in-the-boardroom/"
     },
     {
-      "title": "Перевозки контейнеров на СКЖД за 11 месяцев 2026 года сохранились на уровне 159,1 тыс. TEU",
-      "src": "PortNews",
-      "date": "15.12.2026",
-      "url": "https://portnews.ru/news/400934/"
-    },
-    {
-      "title": "В качестве мер по предупреждению зацепинга актуальны инженерно-технические решения",
-      "src": "РЖД-Партнер",
-      "date": "15.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/v-kachestve-mer-po-preduprezhdeniyu-zatsepinga-aktualny-inzhenerno-tekhnicheskie-resheniya/"
-    },
-    {
-      "title": "Ленское пароходство увеличило перевозки грузов на 16%",
-      "src": "SeaNews",
-      "date": "15.12.2026",
-      "url": "https://seanews.ru/2026/12/15/ru-lenskoe-parohodstvo-uvelichilo-perevozki-gruzov-na-16/"
-    },
-    {
-      "title": "Who pays when a ship refuses to enter a war zone?",
+      "title": "Baltic Exchange defeats Mercuria in landmark tanker index battle",
       "src": "Splash 247",
       "date": "15.12.2026",
-      "url": "https://splash247.com/who-pays-when-a-ship-refuses-to-enter-a-war-zone/"
+      "url": "https://splash247.com/baltic-exchange-defeats-mercuria-in-landmark-tanker-index-battle/"
     },
     {
-      "title": "РЖД введет скидки до 50% на перевозку грузов по МТК «Север — Юг»",
-      "src": "PortNews",
-      "date": "15.12.2026",
-      "url": "https://portnews.ru/news/400933/"
-    },
-    {
-      "title": "Грузооборот и судооборот через Балтийскую таможню",
-      "src": "SeaNews",
-      "date": "15.12.2026",
-      "url": "https://seanews.ru/2026/12/15/ru-gruzooborot-i-sudooborot-cherez-baltijskuju-tamozhnju/"
-    },
-    {
-      "title": "Контейнерный отчет по итогам 2026 года",
-      "src": "InfraNews",
-      "date": "15.12.2026",
-      "url": "https://www.infranews.ru/issledovaniya/72470-kontejnernyj-otchet-po-itogam-2026-goda/"
-    },
-    {
-      "title": "«Байкал Сервис» открыл филиал в Бишкеке",
+      "title": "Новогоднее приключение в Эрмитаже: «Арнест Упаковочные Решения» организовала праздник-квест для юных жителей Всеволожского района",
       "src": "РЖД-Партнер",
       "date": "15.12.2026",
-      "url": "https://www.rzd-partner.ru/auto/news/baykal-servis-otkryl-filial-v-bishkeke/"
+      "url": "https://www.rzd-partner.ru/other/news/novogodnee-priklyuchenie-v-ermitazhe-arnest-upakovochnye-resheniya-organizovala-prazdnik-kvest-dlya-/"
     },
     {
-      "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
-      "src": "FreightWaves",
-      "date": "14.12.2026",
-      "url": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel"
+      "title": "«Северлес» впервые представила отчет об устойчивом развитии всей группы",
+      "src": "РЖД-Партнер",
+      "date": "15.12.2026",
+      "url": "https://www.rzd-partner.ru/other/news/severles-vpervye-predstavila-otchet-ob-ustoychivom-razvitii-vsey-gruppy/"
     },
     {
-      "title": "Kodiak launches first driverless highway service with IKEA",
-      "src": "FreightWaves",
-      "date": "14.12.2026",
-      "url": "https://www.freightwaves.com/news/kodiak-ikea-driverless-highway-launch"
+      "title": "Регионы получат свой «Платон»: право вводить плату за фуры отдадут на места, а управление – «Автодору»",
+      "src": "Logirus",
+      "date": "15.12.2026",
+      "url": "https://logirus.ru/news/transport/regiony_poluchat_svoy_platon_pravo_vvodit_platu_za_fury_otdadut_na_mesta_a_upravlenie_avtodoru.html"
     },
     {
-      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
-      "src": "gCaptain",
-      "date": "14.12.2026",
-      "url": "https://gcaptain.com/britoil-to-take-seacor-marine-private-in-502-million-deal/"
+      "title": "«Приморье-1» через ТЛЦ «Артём»: проект снова обсуждают с китайской стороной",
+      "src": "InfraNews",
+      "date": "15.12.2026",
+      "url": "https://www.infranews.ru/novosti/72479-primore-1-cherez-tlts-artyom-proekt-snova-obsuzhdayut-s-kitajskoj-storonoj/"
     },
     {
-      "title": "Stena Immaculate Crew Receives IMO Bravery Honor for Response to Tanker Inferno",
-      "src": "gCaptain",
-      "date": "14.12.2026",
-      "url": "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno/"
+      "title": "Квоты на визовых работников в 2027 году увеличены, но логистам от этого не станет легче",
+      "src": "Logirus",
+      "date": "15.12.2026",
+      "url": "https://logirus.ru/news/infrastructure/kvoty_na_vizovykh_rabotnikov_v_2027_godu_uvelicheny_no_logistam_ot_etogo_ne_stanet_legche.html"
     },
     {
-      "title": "Germany to provide state guarantee to New Zim under Hapag’s revised offer",
+      "title": "Premier Alliance unveils 2027 network, while Gemini teases changes",
       "src": "The Loadstar",
-      "date": "14.12.2026",
-      "url": "https://theloadstar.com/germany-to-provide-state-guarantee-to-new-zim-under-hapags-revised-offer/"
-    },
-    {
-      "title": "Box capacity injection next year will likely lead to more blanked sailings",
-      "src": "The Loadstar",
-      "date": "14.12.2026",
-      "url": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/"
+      "date": "15.12.2026",
+      "url": "https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/"
     }
   ]
 };
