@@ -4,100 +4,100 @@ window.NEWS = {
   "updated": "17.12.2026",
   "items": [
     {
-      "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
+      "title": "Lytx launches AI suite that lets fleets build custom video safety detections",
       "src": "FreightWaves",
       "date": "17.12.2026",
-      "url": "https://www.freightwaves.com/news/motive-waste-overage-detection-routeware"
+      "url": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections"
     },
     {
-      "title": "MSC port switch ends its direct UK-US box shipping connection",
-      "src": "The Loadstar",
-      "date": "17.12.2026",
-      "url": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/"
-    },
-    {
-      "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
-      "src": "The Loadstar",
-      "date": "17.12.2026",
-      "url": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze/"
-    },
-    {
-      "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
-      "src": "FreightWaves",
-      "date": "17.12.2026",
-      "url": "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally"
-    },
-    {
-      "title": "Краболов «Капитан Ветров» спустили на воду на Окской судоверфи",
-      "src": "PortNews",
-      "date": "17.12.2026",
-      "url": "https://portnews.ru/news/401051/"
-    },
-    {
-      "title": "Wood secures fresh work on three Irish Sea gas fields",
+      "title": "2026: The year shipping monetised mayhem",
       "src": "Splash 247",
       "date": "17.12.2026",
-      "url": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields/"
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/"
     },
     {
-      "title": "Производство судовых дизельных двигателей серии G300 под наблюдением РКО начато в Китае",
+      "title": "Precious Shipping ramps up tanker push",
+      "src": "Splash 247",
+      "date": "17.12.2026",
+      "url": "https://splash247.com/precious-shipping-ramps-up-tanker-push/"
+    },
+    {
+      "title": "Sysco closes $29B deal following 8-month FTC probe",
+      "src": "FreightWaves",
+      "date": "17.12.2026",
+      "url": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe"
+    },
+    {
+      "title": "American Heritage Crew Member Sues Her Employer After New Orleans Tanker Collision",
+      "src": "gCaptain",
+      "date": "17.12.2026",
+      "url": "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/"
+    },
+    {
+      "title": "U.S. Sanctions Bahamas Drug Network Accused of Using Commercial Ships to Move Cocaine",
+      "src": "gCaptain",
+      "date": "17.12.2026",
+      "url": "https://gcaptain.com/u-s-sanctions-bahamas-drug-network-accused-of-using-commercial-ships-to-move-cocaine/"
+    },
+    {
+      "title": "Молодые ученые ГУМРФ удостоены премий и именных стипендий правительства Санкт-Петербурга",
       "src": "PortNews",
       "date": "17.12.2026",
-      "url": "https://portnews.ru/news/401050/"
+      "url": "https://portnews.ru/news/401072/"
     },
     {
-      "title": "В аэропорту Краснодара запустили беспилотную доставку багажа к самолетам",
+      "title": "Объявлены победители и призеры 10-го конкурса СМИ «Национальная система квалификаций»",
+      "src": "PortNews",
+      "date": "17.12.2026",
+      "url": "https://portnews.ru/news/401075/"
+    },
+    {
+      "title": "AD Ports Group прекратил листинг акций после перехода под полный контроль государства",
+      "src": "InfraNews",
+      "date": "17.12.2026",
+      "url": "https://www.infranews.ru/novosti/72515-ad-ports-group-prekratil-listing-aktsij-posle-perehoda-pod-polnyj-kontrol-gosudarstva/"
+    },
+    {
+      "title": "How AI could level the playing field for smaller freight forwarders",
+      "src": "The Loadstar",
+      "date": "17.12.2026",
+      "url": "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders/"
+    },
+    {
+      "title": "Обход Адлера планируется открыть для движения в 2028–2029 годах",
       "src": "РЖД-Партнер",
       "date": "17.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/v-aeroportu-krasnodara-zapustili-bespilotnuyu-dostavku-bagazha-k-samoletam/"
+      "url": "https://www.rzd-partner.ru/auto/news/obkhod-adlera-planiruetsya-otkryt-dlya-dvizheniya-v-2028-2029-godakh/"
+    },
+    {
+      "title": "На дополнительных новогодних рейсах «Ласточек» будет доступна посадка по биометрии",
+      "src": "РЖД-Партнер",
+      "date": "17.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/na-dopolnitelnykh-novogodnikh-reysakh-lastochek-budet-dostupna-posadka-po-biometrii/"
+    },
+    {
+      "title": "ЕС ввел санкции против 74 судов",
+      "src": "SeaNews",
+      "date": "17.12.2026",
+      "url": "https://seanews.ru/2026/12/17/ru-es-vvel-sankcii-protiv-74-sudov/"
+    },
+    {
+      "title": "Сергей Ермолаев: «Операторы теперь просто получают оплату за эксплуатацию»",
+      "src": "InfraNews",
+      "date": "17.12.2026",
+      "url": "https://www.infranews.ru/interview/72512-sergej-ermolaev-operatory-teper-prosto-poluchayut-oplatu-za-ekspluatatsiyu/"
+    },
+    {
+      "title": "Mixed reception to EU green light for heavier and longer trucks",
+      "src": "The Loadstar",
+      "date": "17.12.2026",
+      "url": "https://theloadstar.com/mixed-reception-to-eu-green-light-for-heavier-and-longer-trucks/"
     },
     {
       "title": "10 млрд на 26 электросудов для Москвы",
       "src": "SeaNews",
       "date": "17.12.2026",
       "url": "https://seanews.ru/2026/12/17/ru-10-mlrd-na-26-jelektrosudov-dlja-moskvy/"
-    },
-    {
-      "title": "Finnair запустит прямые рейсы между Хельсинки и Палангой",
-      "src": "РЖД-Партнер",
-      "date": "17.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/finnair-zapustit-pryamye-reysy-mezhdu-khelsinki-i-palangoy/"
-    },
-    {
-      "title": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
-      "src": "Splash 247",
-      "date": "17.12.2026",
-      "url": "https://splash247.com/eastern-pacific-linked-to-wallenius-wilhelmsens-six-ship-deal/"
-    },
-    {
-      "title": "Вторая крупная сделка Kuehne+Nagel в сегменте европейской автомобильной логистики",
-      "src": "InfraNews",
-      "date": "17.12.2026",
-      "url": "https://www.infranews.ru/novosti/72508-vtoraya-krupnaya-sdelka-kuehne-nagel-v-segmente-evropejskoj-avtomobilnoj-logistiki/"
-    },
-    {
-      "title": "Спред в $160 на тонне",
-      "src": "SeaNews",
-      "date": "17.12.2026",
-      "url": "https://seanews.ru/2026/12/17/ru-spred-v-160-na-tonne/"
-    },
-    {
-      "title": "Перевозки по МТК «Север – Юг» выросли на 14% за 11 месяцев 2026 года",
-      "src": "InfraNews",
-      "date": "17.12.2026",
-      "url": "https://www.infranews.ru/logistika/72506-perevozki-po-mtk-sever-yug-vyrosli-na-14-za-11-mesyatsev-2026-goda/"
-    },
-    {
-      "title": "Предприятия вернутся к отложенным закупкам. ВТБ Лизинг прогнозирует рост рынка на 7-8%",
-      "src": "Logirus",
-      "date": "17.12.2026",
-      "url": "https://logirus.ru/news/transport/predpriyatiya_vernutsya_k_otlozhennym_zakupkam_vtb_lizing_prognoziruet_rost_rynka_na_7-8.html"
-    },
-    {
-      "title": "Купили за €1,88 млрд, продали через четыре года: Transporeon меняет хозяев",
-      "src": "Logirus",
-      "date": "17.12.2026",
-      "url": "https://logirus.ru/news/global_logistics/kupili_za_1-88_mlrd_prodali_cherez_chetyre_goda_transporeon_menyaet_khozyaev.html"
     }
   ]
 };
