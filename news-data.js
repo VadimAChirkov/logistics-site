@@ -4,100 +4,100 @@ window.NEWS = {
   "updated": "17.12.2026",
   "items": [
     {
-      "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
-      "src": "gCaptain",
-      "date": "16.12.2026",
-      "url": "https://gcaptain.com/maersk-upgrades-u-s-flag-fleet-with-larger-newer-ships/"
-    },
-    {
-      "title": "LA Import Surge in December Could Stretch Peak Into Q1",
+      "title": "Motive’s AI turns waste truck safety cameras into accurate billing tools",
       "src": "FreightWaves",
-      "date": "16.12.2026",
-      "url": "https://www.freightwaves.com/news/la-import-surge-in-december-could-stretch-peak-into-q1"
+      "date": "17.12.2026",
+      "url": "https://www.freightwaves.com/news/motive-waste-overage-detection-routeware"
     },
     {
-      "title": "Why Daily Weather Forecasts Are Failing Truckers",
+      "title": "MSC port switch ends its direct UK-US box shipping connection",
+      "src": "The Loadstar",
+      "date": "17.12.2026",
+      "url": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/"
+    },
+    {
+      "title": "Triple holiday overlap may spark new year air cargo capacity squeeze",
+      "src": "The Loadstar",
+      "date": "17.12.2026",
+      "url": "https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze/"
+    },
+    {
+      "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
       "src": "FreightWaves",
-      "date": "16.12.2026",
-      "url": "https://www.freightwaves.com/news/why-daily-weather-forecasts-are-failing-truckers"
+      "date": "17.12.2026",
+      "url": "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally"
     },
     {
-      "title": "Georgia Ports Orders Four More Giant Cranes for Savannah’s Ocean Terminal",
-      "src": "gCaptain",
-      "date": "16.12.2026",
-      "url": "https://gcaptain.com/georgia-ports-orders-four-more-giant-cranes-for-savannahs-ocean-terminal/"
-    },
-    {
-      "title": "Мировой объем контейнерных перевозок в 2026 году может впервые превысить 200 млн TEU",
+      "title": "Краболов «Капитан Ветров» спустили на воду на Окской судоверфи",
       "src": "PortNews",
-      "date": "16.12.2026",
-      "url": "https://portnews.ru/news/401020/"
+      "date": "17.12.2026",
+      "url": "https://portnews.ru/news/401051/"
     },
     {
-      "title": "РС завершил разработку документации для системы динамического позиционирования судна «Певек»",
+      "title": "Wood secures fresh work on three Irish Sea gas fields",
+      "src": "Splash 247",
+      "date": "17.12.2026",
+      "url": "https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields/"
+    },
+    {
+      "title": "Производство судовых дизельных двигателей серии G300 под наблюдением РКО начато в Китае",
       "src": "PortNews",
-      "date": "16.12.2026",
-      "url": "https://portnews.ru/news/401035/"
+      "date": "17.12.2026",
+      "url": "https://portnews.ru/news/401050/"
     },
     {
-      "title": "Между Москвой и Улан-Батором планируют возобновить прямое авиасообщение",
+      "title": "В аэропорту Краснодара запустили беспилотную доставку багажа к самолетам",
       "src": "РЖД-Партнер",
-      "date": "16.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/mezhdu-moskvoy-i-ulan-batorom-planiruyut-vozobnovit-pryamoe-aviasoobshchenie/"
+      "date": "17.12.2026",
+      "url": "https://www.rzd-partner.ru/aviation/news/v-aeroportu-krasnodara-zapustili-bespilotnuyu-dostavku-bagazha-k-samoletam/"
     },
     {
-      "title": "В Мурманской области открыли первый подземный туристический маршрут с поездкой на электровозе",
+      "title": "10 млрд на 26 электросудов для Москвы",
+      "src": "SeaNews",
+      "date": "17.12.2026",
+      "url": "https://seanews.ru/2026/12/17/ru-10-mlrd-na-26-jelektrosudov-dlja-moskvy/"
+    },
+    {
+      "title": "Finnair запустит прямые рейсы между Хельсинки и Палангой",
       "src": "РЖД-Партнер",
-      "date": "16.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/v-murmanskoy-oblasti-otkryli-pervyy-podzemnyy-turisticheskiy-marshrut-s-poezdkoy-na-elektrovoze/"
+      "date": "17.12.2026",
+      "url": "https://www.rzd-partner.ru/aviation/news/finnair-zapustit-pryamye-reysy-mezhdu-khelsinki-i-palangoy/"
     },
     {
-      "title": "В рамках комплекса Учалинского элеватора заработал контейнерный терминал",
-      "src": "InfraNews",
-      "date": "16.12.2026",
-      "url": "https://www.infranews.ru/novosti/72502-v-ramkah-kompleksa-uchalinskogo-elevatora-zarabotal-kontejnernyj-terminal/"
-    },
-    {
-      "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
-      "src": "The Loadstar",
-      "date": "16.12.2026",
-      "url": "https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/"
-    },
-    {
-      "title": "BP plots 30-well exploration campaign through 2029",
+      "title": "Eastern Pacific linked to Wallenius Wilhelmsen’s six-ship deal",
       "src": "Splash 247",
-      "date": "16.12.2026",
-      "url": "https://splash247.com/bp-plots-30-well-exploration-campaign-through-2029/"
+      "date": "17.12.2026",
+      "url": "https://splash247.com/eastern-pacific-linked-to-wallenius-wilhelmsens-six-ship-deal/"
     },
     {
-      "title": "Лишний день в счете линии?",
-      "src": "SeaNews",
-      "date": "16.12.2026",
-      "url": "https://seanews.ru/2026/12/16/ru-lishnij-den-v-schete-linii/"
-    },
-    {
-      "title": "Андрей Рыженков: «За пять лет железная дорога потеряла 150 млн тонн грузопредъявления»",
+      "title": "Вторая крупная сделка Kuehne+Nagel в сегменте европейской автомобильной логистики",
       "src": "InfraNews",
-      "date": "16.12.2026",
-      "url": "https://www.infranews.ru/interview/72499-andrej-ryzhenkov-za-pyat-let-zheleznaya-doroga-poteryala-150-mln-tonn-gruzopredyavleniya/"
+      "date": "17.12.2026",
+      "url": "https://www.infranews.ru/novosti/72508-vtoraya-krupnaya-sdelka-kuehne-nagel-v-segmente-evropejskoj-avtomobilnoj-logistiki/"
     },
     {
-      "title": "Новый сервис для наливных грузов в Батайске",
+      "title": "Спред в $160 на тонне",
       "src": "SeaNews",
-      "date": "16.12.2026",
-      "url": "https://seanews.ru/2026/12/16/ru-novyj-servis-dlja-nalivnyh-gruzov-v-batajske/"
+      "date": "17.12.2026",
+      "url": "https://seanews.ru/2026/12/17/ru-spred-v-160-na-tonne/"
     },
     {
-      "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
-      "src": "The Loadstar",
-      "date": "16.12.2026",
-      "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/"
+      "title": "Перевозки по МТК «Север – Юг» выросли на 14% за 11 месяцев 2026 года",
+      "src": "InfraNews",
+      "date": "17.12.2026",
+      "url": "https://www.infranews.ru/logistika/72506-perevozki-po-mtk-sever-yug-vyrosli-na-14-za-11-mesyatsev-2026-goda/"
     },
     {
-      "title": "Paratus taps former Edda Wind executive for top job",
-      "src": "Splash 247",
-      "date": "16.12.2026",
-      "url": "https://splash247.com/paratus-taps-former-edda-wind-executive-for-top-job/"
+      "title": "Предприятия вернутся к отложенным закупкам. ВТБ Лизинг прогнозирует рост рынка на 7-8%",
+      "src": "Logirus",
+      "date": "17.12.2026",
+      "url": "https://logirus.ru/news/transport/predpriyatiya_vernutsya_k_otlozhennym_zakupkam_vtb_lizing_prognoziruet_rost_rynka_na_7-8.html"
+    },
+    {
+      "title": "Купили за €1,88 млрд, продали через четыре года: Transporeon меняет хозяев",
+      "src": "Logirus",
+      "date": "17.12.2026",
+      "url": "https://logirus.ru/news/global_logistics/kupili_za_1-88_mlrd_prodali_cherez_chetyre_goda_transporeon_menyaet_khozyaev.html"
     }
   ]
 };
