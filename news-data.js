@@ -1,7 +1,7 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "16.12.2026",
+  "updated": "17.12.2026",
   "items": [
     {
       "title": "Maersk Upgrades U.S.-Flag Fleet With Larger, Newer Ships",
@@ -40,22 +40,22 @@ window.NEWS = {
       "url": "https://portnews.ru/news/401035/"
     },
     {
-      "title": "«Золотая лихорадка» на выдаче закончилась: 10% ПВЗ могут не пережить 2027–2028 годы",
-      "src": "Logirus",
+      "title": "Между Москвой и Улан-Батором планируют возобновить прямое авиасообщение",
+      "src": "РЖД-Партнер",
       "date": "16.12.2026",
-      "url": "https://logirus.ru/news/e-commerce/zolotaya_likhoradka_na_vydache_zakonchilas_10_pvz_mogut_ne_perezhit_2027-2028_gody.html"
+      "url": "https://www.rzd-partner.ru/aviation/news/mezhdu-moskvoy-i-ulan-batorom-planiruyut-vozobnovit-pryamoe-aviasoobshchenie/"
+    },
+    {
+      "title": "В Мурманской области открыли первый подземный туристический маршрут с поездкой на электровозе",
+      "src": "РЖД-Партнер",
+      "date": "16.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/v-murmanskoy-oblasti-otkryli-pervyy-podzemnyy-turisticheskiy-marshrut-s-poezdkoy-na-elektrovoze/"
     },
     {
       "title": "В рамках комплекса Учалинского элеватора заработал контейнерный терминал",
       "src": "InfraNews",
       "date": "16.12.2026",
       "url": "https://www.infranews.ru/novosti/72502-v-ramkah-kompleksa-uchalinskogo-elevatora-zarabotal-kontejnernyj-terminal/"
-    },
-    {
-      "title": "«Россия – Казахстан» провели первый рейс с двойным цифровым контролем: e-CMR плюс навигационная пломба",
-      "src": "Logirus",
-      "date": "16.12.2026",
-      "url": "https://logirus.ru/news/transport/rossiya_kazakhstan_proveli_pervyy_reys_s_dvoynym_tsifrovym_kontrolem_e-cmr_plyus_navigatsionnaya.html"
     },
     {
       "title": "Gemini 2027 strategy cuts port calls to hit reliability target",
