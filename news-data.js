@@ -4,100 +4,100 @@ window.NEWS = {
   "updated": "18.12.2026",
   "items": [
     {
-      "title": "Авиаперевозки и туристический спрос: Россия сохраняет позиции на турецком направлении",
-      "src": "РЖД-Партнер",
-      "date": "18.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/aviaperevozki-i-turisticheskiy-spros-rossiya-sokhranyaet-pozitsii-na-turetskom-napravlenii/"
-    },
-    {
-      "title": "Как проверить китайского поставщика дистанционно: шесть шагов",
-      "src": "РЖД-Партнер",
-      "date": "18.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/kak-proverit-kitayskogo-postavshchika-distantsionno-shest-shagov/"
-    },
-    {
-      "title": "РЖД не видят массового оттока грузов на автотранспорт",
-      "src": "InfraNews",
-      "date": "18.12.2026",
-      "url": "https://www.infranews.ru/novosti/72532-rzhd-ne-vidyat-massovogo-ottoka-gruzov-na-avtotransport/"
-    },
-    {
-      "title": "Декабрьские ставки контейнерных линий в сервисе FREIGHTMarket",
-      "src": "SeaNews",
-      "date": "18.12.2026",
-      "url": "https://seanews.ru/2026/12/18/ru-stavki-na-morskie-kontejnernye-perevozki-onlajn/"
-    },
-    {
-      "title": "Пленэр на причале",
-      "src": "SeaNews",
-      "date": "18.12.2026",
-      "url": "https://seanews.ru/2026/12/18/ru-plenjer-na-prichale/"
-    },
-    {
-      "title": "Супертраулеры для Дальнего Востока: история проекта СТ-192",
-      "src": "PortNews",
-      "date": "18.12.2026",
-      "url": "https://portnews.ru/portnewstv/409/"
-    },
-    {
-      "title": "Вопросы субсидирования морских перевозок и развития инфраструктуры Калининградской области обсудили на совещании",
-      "src": "PortNews",
-      "date": "18.12.2026",
-      "url": "https://portnews.ru/news/401124/"
-    },
-    {
-      "title": "COFCO наращивает инвестиции в логистические активы в Бразилии",
-      "src": "InfraNews",
-      "date": "18.12.2026",
-      "url": "https://www.infranews.ru/novosti/72530-cofco-narashhivaet-investitsii-v-logisticheskie-aktivy-v-brazilii/"
-    },
-    {
-      "title": "2026: The year shipping monetised mayhem",
-      "src": "Splash 247",
-      "date": "18.12.2026",
-      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/"
-    },
-    {
-      "title": "Avenir LNG returns to China for bunker newbuild brace",
-      "src": "Splash 247",
-      "date": "18.12.2026",
-      "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/"
-    },
-    {
-      "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
+      "title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says",
       "src": "FreightWaves",
       "date": "18.12.2026",
-      "url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road"
+      "url": "https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft"
     },
     {
-      "title": "Port of Los Angeles Tops 10 Million TEUs as Record Cargo Surge Rolls On",
+      "title": "COSCO Approves Construction of Nine Giant Car Carriers",
       "src": "gCaptain",
-      "date": "17.12.2026",
-      "url": "https://gcaptain.com/port-of-los-angeles-tops-10-million-teus-as-record-cargo-surge-rolls-on/"
+      "date": "18.12.2026",
+      "url": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/"
     },
     {
-      "title": "Lytx launches AI suite that lets fleets build custom video safety detections",
+      "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
+      "src": "gCaptain",
+      "date": "18.12.2026",
+      "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/"
+    },
+    {
+      "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
       "src": "FreightWaves",
-      "date": "17.12.2026",
-      "url": "https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections"
+      "date": "18.12.2026",
+      "url": "https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected"
     },
     {
-      "title": "CMA CGM Unveils $1 Billion Plan to Expand Pier 300 at Port of Los Angeles",
-      "src": "gCaptain",
-      "date": "17.12.2026",
-      "url": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/"
+      "title": "В Кольском заливе Баренцева моря состоялась тренировка спасателей Северного флота",
+      "src": "PortNews",
+      "date": "18.12.2026",
+      "url": "https://portnews.ru/news/401139/"
     },
     {
-      "title": "How AI could level the playing field for smaller freight forwarders",
+      "title": "В Москве с 19 по 22 февраля 2027 года состоится XX международная выставка катеров и яхт «Московское Боут Шоу»",
+      "src": "PortNews",
+      "date": "18.12.2026",
+      "url": "https://portnews.ru/news/401140/"
+    },
+    {
+      "title": "Железную дорогу Китай — Кыргызстан — Узбекистан планируют запустить в 2031 году",
+      "src": "InfraNews",
+      "date": "18.12.2026",
+      "url": "https://www.infranews.ru/novosti/72536-zheleznuyu-dorogu-kitaj-kyrgyzstan-uzbekistan-planiruyut-zapustit-v-2031-godu/"
+    },
+    {
+      "title": "Петербург и Шри-Ланка обсудили возобновление прямого авиасообщения",
+      "src": "РЖД-Партнер",
+      "date": "18.12.2026",
+      "url": "https://www.rzd-partner.ru/aviation/news/peterburg-i-shri-lanka-obsudili-vozobnovlenie-pryamogo-aviasoobshcheniya/"
+    },
+    {
+      "title": "Ocean freight rates ex-India set to rise as export volumes grow",
       "src": "The Loadstar",
-      "date": "17.12.2026",
-      "url": "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders/"
+      "date": "18.12.2026",
+      "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
     },
     {
-      "title": "Mixed reception to EU green light for heavier and longer trucks",
+      "title": "Минэнерго предложило сохранить транспортные тарифы для угольщиков на уровне 2026 года",
+      "src": "РЖД-Партнер",
+      "date": "18.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/minenergo-predlozhilo-sokhranit-transportnye-tarify-dlya-ugolshchikov-na-urovne-2026-goda/"
+    },
+    {
+      "title": "Новая железнодорожная госкорпорация в Великобритании совместит функции оператора инфраструктуры, пассажирского перевозчика и регулятора",
+      "src": "InfraNews",
+      "date": "18.12.2026",
+      "url": "https://www.infranews.ru/novosti/72534-novaya-zheleznodorozhnaya-goskorporatsiya-v-velikobritanii-sovmestit-funktsii-operatora-infrastruktury-passazhirskogo-perevozchika-i-regulyatora/"
+    },
+    {
+      "title": "14% третий раз подряд: дешевых денег для отрасли не будет",
+      "src": "Logirus",
+      "date": "18.12.2026",
+      "url": "https://logirus.ru/news/transport/14_tretiy_raz_podryad_deshevykh_deneg_dlya_otrasli_ne_budet.html"
+    },
+    {
+      "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
       "src": "The Loadstar",
-      "date": "17.12.2026",
-      "url": "https://theloadstar.com/mixed-reception-to-eu-green-light-for-heavier-and-longer-trucks/"
+      "date": "18.12.2026",
+      "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
+    },
+    {
+      "title": "Стейблкоин снял с себя 22%: Госдума задним числом исправила налоговую аномалию",
+      "src": "Logirus",
+      "date": "18.12.2026",
+      "url": "https://logirus.ru/news/custom_and_ved/steyblkoin_snyal_s_sebya_22_gosduma_zadnim_chislom_ispravila_nalogovuyu_anomaliyu.html"
+    },
+    {
+      "title": "Аналитический дайджест SeaNews, 14-18 декабря 2026",
+      "src": "SeaNews",
+      "date": "18.12.2026",
+      "url": "https://seanews.ru/2026/12/18/ru-analiticheskij-dajdzhest-seanews-14-18-dekabrja-2026/"
+    },
+    {
+      "title": "Строительство судна атомно-технологического обслуживания перешло в активный стапельный период",
+      "src": "SeaNews",
+      "date": "18.12.2026",
+      "url": "https://seanews.ru/2026/12/18/ru-stroitelstvo-sudna-atomno-tehnologicheskogo-obsluzhivanija-pereshlo-v-aktivnyj-stapelnyj-period/"
     }
   ]
 };
