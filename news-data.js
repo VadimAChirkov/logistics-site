@@ -4,16 +4,64 @@ window.NEWS = {
   "updated": "18.12.2026",
   "items": [
     {
-      "title": "Правительство поддержит судостроителей",
-      "src": "SeaNews",
+      "title": "Авиаперевозки и туристический спрос: Россия сохраняет позиции на турецком направлении",
+      "src": "РЖД-Партнер",
       "date": "18.12.2026",
-      "url": "https://seanews.ru/2026/12/18/ru-pravitelstvo-podderzhit-sudostroitelej/"
+      "url": "https://www.rzd-partner.ru/aviation/news/aviaperevozki-i-turisticheskiy-spros-rossiya-sokhranyaet-pozitsii-na-turetskom-napravlenii/"
     },
     {
-      "title": "Топливо нового поколения для плавучей АТЭС",
+      "title": "Как проверить китайского поставщика дистанционно: шесть шагов",
+      "src": "РЖД-Партнер",
+      "date": "18.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/kak-proverit-kitayskogo-postavshchika-distantsionno-shest-shagov/"
+    },
+    {
+      "title": "РЖД не видят массового оттока грузов на автотранспорт",
+      "src": "InfraNews",
+      "date": "18.12.2026",
+      "url": "https://www.infranews.ru/novosti/72532-rzhd-ne-vidyat-massovogo-ottoka-gruzov-na-avtotransport/"
+    },
+    {
+      "title": "Декабрьские ставки контейнерных линий в сервисе FREIGHTMarket",
       "src": "SeaNews",
       "date": "18.12.2026",
-      "url": "https://seanews.ru/2026/12/18/ru-toplivo-novogo-pokolenija-dlja-plavuchej-atjes/"
+      "url": "https://seanews.ru/2026/12/18/ru-stavki-na-morskie-kontejnernye-perevozki-onlajn/"
+    },
+    {
+      "title": "Пленэр на причале",
+      "src": "SeaNews",
+      "date": "18.12.2026",
+      "url": "https://seanews.ru/2026/12/18/ru-plenjer-na-prichale/"
+    },
+    {
+      "title": "Супертраулеры для Дальнего Востока: история проекта СТ-192",
+      "src": "PortNews",
+      "date": "18.12.2026",
+      "url": "https://portnews.ru/portnewstv/409/"
+    },
+    {
+      "title": "Вопросы субсидирования морских перевозок и развития инфраструктуры Калининградской области обсудили на совещании",
+      "src": "PortNews",
+      "date": "18.12.2026",
+      "url": "https://portnews.ru/news/401124/"
+    },
+    {
+      "title": "COFCO наращивает инвестиции в логистические активы в Бразилии",
+      "src": "InfraNews",
+      "date": "18.12.2026",
+      "url": "https://www.infranews.ru/novosti/72530-cofco-narashhivaet-investitsii-v-logisticheskie-aktivy-v-brazilii/"
+    },
+    {
+      "title": "2026: The year shipping monetised mayhem",
+      "src": "Splash 247",
+      "date": "18.12.2026",
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/"
+    },
+    {
+      "title": "Avenir LNG returns to China for bunker newbuild brace",
+      "src": "Splash 247",
+      "date": "18.12.2026",
+      "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/"
     },
     {
       "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
@@ -40,58 +88,10 @@ window.NEWS = {
       "url": "https://gcaptain.com/cma-cgm-unveils-1-billion-plan-to-expand-pier-300-at-port-of-los-angeles/"
     },
     {
-      "title": "Молодые ученые ГУМРФ удостоены премий и именных стипендий правительства Санкт-Петербурга",
-      "src": "PortNews",
-      "date": "17.12.2026",
-      "url": "https://portnews.ru/news/401072/"
-    },
-    {
-      "title": "Объявлены победители и призеры 10-го конкурса СМИ «Национальная система квалификаций»",
-      "src": "PortNews",
-      "date": "17.12.2026",
-      "url": "https://portnews.ru/news/401075/"
-    },
-    {
-      "title": "AD Ports Group прекратил листинг акций после перехода под полный контроль государства",
-      "src": "InfraNews",
-      "date": "17.12.2026",
-      "url": "https://www.infranews.ru/novosti/72515-ad-ports-group-prekratil-listing-aktsij-posle-perehoda-pod-polnyj-kontrol-gosudarstva/"
-    },
-    {
       "title": "How AI could level the playing field for smaller freight forwarders",
       "src": "The Loadstar",
       "date": "17.12.2026",
       "url": "https://theloadstar.com/how-ai-could-level-the-playing-field-for-smaller-freight-forwarders/"
-    },
-    {
-      "title": "Обход Адлера планируется открыть для движения в 2028–2029 годах",
-      "src": "РЖД-Партнер",
-      "date": "17.12.2026",
-      "url": "https://www.rzd-partner.ru/auto/news/obkhod-adlera-planiruetsya-otkryt-dlya-dvizheniya-v-2028-2029-godakh/"
-    },
-    {
-      "title": "Эксперт: конкуренция со стороны зарубежных МТК растет, и России нужны сквозные тарифы и цифровизация",
-      "src": "Logirus",
-      "date": "17.12.2026",
-      "url": "https://logirus.ru/news/infrastructure/ekspert_konkurentsiya_so_storony_zarubezhnykh_mtk_rastet_i_rossii_nuzhny_skvoznye_tarify_i_tsifrov.html"
-    },
-    {
-      "title": "На дополнительных новогодних рейсах «Ласточек» будет доступна посадка по биометрии",
-      "src": "РЖД-Партнер",
-      "date": "17.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/na-dopolnitelnykh-novogodnikh-reysakh-lastochek-budet-dostupna-posadka-po-biometrii/"
-    },
-    {
-      "title": "Селлеры «голосуют ногами»: минус треть юрлиц в интернет-торговле",
-      "src": "Logirus",
-      "date": "17.12.2026",
-      "url": "https://logirus.ru/news/e-commerce/sellery_golosuyut_nogami_minus_tret_yurlits_v_internet-torgovle.html"
-    },
-    {
-      "title": "Сергей Ермолаев: «Операторы теперь просто получают оплату за эксплуатацию»",
-      "src": "InfraNews",
-      "date": "17.12.2026",
-      "url": "https://www.infranews.ru/interview/72512-sergej-ermolaev-operatory-teper-prosto-poluchayut-oplatu-za-ekspluatatsiyu/"
     },
     {
       "title": "Mixed reception to EU green light for heavier and longer trucks",
