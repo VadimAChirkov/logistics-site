@@ -1,13 +1,19 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "18.12.2026",
+  "updated": "19.12.2026",
   "items": [
     {
-      "title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says",
+      "title": "Changes in EPA ‘27 going through with earlier proposals",
       "src": "FreightWaves",
       "date": "18.12.2026",
-      "url": "https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft"
+      "url": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals"
+    },
+    {
+      "title": "Startup pitches trailer ad revenue to carriers squeezed by higher prices",
+      "src": "FreightWaves",
+      "date": "18.12.2026",
+      "url": "https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers"
     },
     {
       "title": "COSCO Approves Construction of Nine Giant Car Carriers",
@@ -20,12 +26,6 @@ window.NEWS = {
       "src": "gCaptain",
       "date": "18.12.2026",
       "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/"
-    },
-    {
-      "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
-      "src": "FreightWaves",
-      "date": "18.12.2026",
-      "url": "https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected"
     },
     {
       "title": "В Кольском заливе Баренцева моря состоялась тренировка спасателей Северного флота",
