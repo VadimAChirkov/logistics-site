@@ -4,6 +4,24 @@ window.NEWS = {
   "updated": "19.12.2026",
   "items": [
     {
+      "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
+      "src": "gCaptain",
+      "date": "19.12.2026",
+      "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
+    },
+    {
+      "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
+      "src": "FreightWaves",
+      "date": "19.12.2026",
+      "url": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
+    },
+    {
+      "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
+      "src": "gCaptain",
+      "date": "19.12.2026",
+      "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
+    },
+    {
       "title": "Морской транспорт лидирует по вкладу в производительность труда в транспортной отрасли",
       "src": "PortNews",
       "date": "19.12.2026",
@@ -20,24 +38,6 @@ window.NEWS = {
       "src": "FreightWaves",
       "date": "18.12.2026",
       "url": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals"
-    },
-    {
-      "title": "Startup pitches trailer ad revenue to carriers squeezed by higher prices",
-      "src": "FreightWaves",
-      "date": "18.12.2026",
-      "url": "https://www.freightwaves.com/news/big-rig-partners-trailer-advertising-carriers"
-    },
-    {
-      "title": "COSCO Approves Construction of Nine Giant Car Carriers",
-      "src": "gCaptain",
-      "date": "18.12.2026",
-      "url": "https://gcaptain.com/cosco-approves-construction-of-nine-giant-car-carriers/"
-    },
-    {
-      "title": "Greek Tanker Operator Fined $2 Million for Concealing Oily Waste Discharges",
-      "src": "gCaptain",
-      "date": "18.12.2026",
-      "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/"
     },
     {
       "title": "Железную дорогу Китай — Кыргызстан — Узбекистан планируют запустить в 2031 году",
