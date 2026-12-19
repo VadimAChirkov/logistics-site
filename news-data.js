@@ -4,6 +4,18 @@ window.NEWS = {
   "updated": "19.12.2026",
   "items": [
     {
+      "title": "Нападениям в Ормузском проливе, Персидском, Оманском и Аденском заливах за неделю подверглось 13 судов",
+      "src": "PortNews",
+      "date": "19.12.2026",
+      "url": "https://portnews.ru/news/401148/"
+    },
+    {
+      "title": "Команда «Морстройтехнологии» стала финалистом премии «Яхтсмен года Санкт-Петербурга»",
+      "src": "PortNews",
+      "date": "19.12.2026",
+      "url": "https://portnews.ru/news/401146/"
+    },
+    {
       "title": "Changes in EPA ‘27 going through with earlier proposals",
       "src": "FreightWaves",
       "date": "18.12.2026",
@@ -26,18 +38,6 @@ window.NEWS = {
       "src": "gCaptain",
       "date": "18.12.2026",
       "url": "https://gcaptain.com/greek-tanker-operator-fined-2-million-for-concealing-oily-waste-discharges/"
-    },
-    {
-      "title": "В Кольском заливе Баренцева моря состоялась тренировка спасателей Северного флота",
-      "src": "PortNews",
-      "date": "18.12.2026",
-      "url": "https://portnews.ru/news/401139/"
-    },
-    {
-      "title": "В Москве с 19 по 22 февраля 2027 года состоится XX международная выставка катеров и яхт «Московское Боут Шоу»",
-      "src": "PortNews",
-      "date": "18.12.2026",
-      "url": "https://portnews.ru/news/401140/"
     },
     {
       "title": "Железную дорогу Китай — Кыргызстан — Узбекистан планируют запустить в 2031 году",
@@ -70,22 +70,10 @@ window.NEWS = {
       "url": "https://www.infranews.ru/novosti/72534-novaya-zheleznodorozhnaya-goskorporatsiya-v-velikobritanii-sovmestit-funktsii-operatora-infrastruktury-passazhirskogo-perevozchika-i-regulyatora/"
     },
     {
-      "title": "14% третий раз подряд: дешевых денег для отрасли не будет",
-      "src": "Logirus",
-      "date": "18.12.2026",
-      "url": "https://logirus.ru/news/transport/14_tretiy_raz_podryad_deshevykh_deneg_dlya_otrasli_ne_budet.html"
-    },
-    {
       "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
       "src": "The Loadstar",
       "date": "18.12.2026",
       "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
-    },
-    {
-      "title": "Стейблкоин снял с себя 22%: Госдума задним числом исправила налоговую аномалию",
-      "src": "Logirus",
-      "date": "18.12.2026",
-      "url": "https://logirus.ru/news/custom_and_ved/steyblkoin_snyal_s_sebya_22_gosduma_zadnim_chislom_ispravila_nalogovuyu_anomaliyu.html"
     },
     {
       "title": "Аналитический дайджест SeaNews, 14-18 декабря 2026",
@@ -98,6 +86,18 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "18.12.2026",
       "url": "https://seanews.ru/2026/12/18/ru-stroitelstvo-sudna-atomno-tehnologicheskogo-obsluzhivanija-pereshlo-v-aktivnyj-stapelnyj-period/"
+    },
+    {
+      "title": "2026: The year shipping monetised mayhem",
+      "src": "Splash 247",
+      "date": "18.12.2026",
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/"
+    },
+    {
+      "title": "Avenir LNG returns to China for bunker newbuild brace",
+      "src": "Splash 247",
+      "date": "18.12.2026",
+      "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/"
     }
   ]
 };
