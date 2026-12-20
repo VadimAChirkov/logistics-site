@@ -16,10 +16,14 @@
   <meta property="og:description" content="Операционный экспедайтинг и качество master data: почему буксуют обновления статусов заказов и как автор сократил обработку упаковочного листа с часов до получаса.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://chirkov-logistics.ru/expediting.html">
-  <meta property="og:image" content="https://chirkov-logistics.ru/og-image.png">
+  <meta property="og:image" content="https://chirkov-logistics.ru/og-image-ru-v2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="CHIRKOV LOGISTICS — Логистика, ВЭД, Аналитика">
   <meta property="og:locale" content="ru_RU">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://chirkov-logistics.ru/og-image.png">
+  <meta name="twitter:image" content="https://chirkov-logistics.ru/og-image-ru-v2.jpg">
+  <meta name="twitter:image:alt" content="CHIRKOV LOGISTICS — Логистика, ВЭД, Аналитика">
   <meta name="twitter:title" content="Больная мозоль экспедайтинга или как я автоматизировал обновление статусов заказов">
   <meta name="twitter:description" content="Операционный экспедайтинг и качество master data: почему буксуют обновления статусов заказов и как автор сократил обработку упаковочного листа с часов до получаса.">
   <link rel="stylesheet" href="style.css">
@@ -42,12 +46,19 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "Article", "headline": "Больная мозоль экспедайтинга или как я автоматизировал обновление статусов заказов", "url": "https://chirkov-logistics.ru/expediting.html", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://chirkov-logistics.ru/expediting.html"}, "author": {"@type": "Person", "name": "Вадим Чирков"}, "datePublished": "2026-12-09", "inLanguage": "ru"}
 </script>
+  <link rel="stylesheet" href="interior-v2.css">
 </head>
-<body>
-  <header>
-    <div class="header-inner">
-      <div class="logo">Международная логистика <span>/ знания и практика</span></div>
-      <nav>
+<body class="cl-interior" data-page-kind="article">
+  <a class="cl-skip" href="#cl-main">К содержанию</a>
+<header class="cl-header"><div class="cl-shell header-inner">
+ <a class="cl-brand" href="index.html"><span class="cl-brand-mark" aria-hidden="true">CL</span><span>CHIRKOV LOGISTICS<small>Знания и практика</small></span></a>
+ <nav id="navigation" class="cl-nav" aria-label="Главное меню"><a href="index.html#market">Рынок</a><a href="articles.html">Аналитика</a><a href="index.html#knowledge">База знаний</a><a href="practice-cases.html">Практика</a><a href="about.html">Об авторе</a></nav>
+ <div class="cl-toolbar">
+ <button id="cl-open-search" class="cl-button" type="button" aria-haspopup="dialog" aria-label="Поиск" aria-controls="cl-search-dialog"><span aria-hidden="true" class="cl-magnify"></span><span class="cl-search-label">Поиск</span></button>
+ <a href="en/expediting.html" class="lang-switch" lang="en" title="English">EN</a>
+ <button id="cl-theme" class="cl-button cl-theme" type="button" aria-label="Сменить тему" aria-pressed="false">◐</button>
+ <button id="menu-btn" class="cl-button cl-menu" type="button" aria-controls="navigation" aria-expanded="false">Меню</button>
+ <details class="cl-catalog"><summary>Разделы</summary><div class="cl-catalog-grid" role="navigation" aria-label="Все разделы">
         <a href="index.html">Главная</a>
         <a href="incoterms.html">Инкотермс</a>
         <a href="sea-freight.html">Морские перевозки</a>
@@ -66,11 +77,9 @@
         <a href="admin-news.html">Информация от администратора</a>
         <a href="about.html">О себе</a>
         <a href="contact.html">Связаться</a>
-      </nav>
-      <a href="en/expediting.html" class="lang-switch" lang="en" title="English">EN</a>
-    </div>
-  </header>
-  <main>
+      </div></details>
+ </div></div></header>
+  <main id="cl-main" class="cl-main"><div class="cl-content">
     <article>
             <p class="breadcrumb"><a href="index.html">Главная</a> &rarr; <a href="articles.html">Статьи автора</a> &rarr; Больная мозоль экспедайтинга или как я автоматизировал обновление статусов заказов</p>
 
@@ -78,6 +87,7 @@
 
 <p class="lead">Почему у экспедайтинга неделями буксуют обновления статусов заказов, как на это влияет качество master data — и как автор сократил обработку одного упаковочного листа с часов до получаса.</p>
 <p class="article-meta">АНАЛИТИКА · 09.12.2026 · Вадим Чирков</p>
+<figure class="cl-editorial-cover"><picture class="cl-editorial-picture"><source type="image/webp" srcset="assets/articles/expediting-480.webp 480w, assets/articles/expediting.webp 1000w" sizes="(max-width: 680px) calc(100vw - 68px), (max-width: 1284px) calc(100vw - 134px), 1150px"><img class="cl-editorial-cover-image" src="assets/articles/expediting.jpg" width="1000" height="500" alt="Рабочее место специалиста по экспедайтингу в грузовом терминале" decoding="async"></picture><figcaption>Иллюстрация, созданная с помощью ИИ</figcaption></figure>
 <p>Современный экспедайтинг — особенно операционный — это не просто внесение реперных точек исполнения заказов на поставку в информационную систему. Это еще и аналитика, работа с большими массивами информации, прогнозы сроков доставки материалов, запасных частей и сырья на площадку. А самое главное — база для пополнения материалов, пополнение которых планируется регулярно, исходя из исторических данных по их фактическому обороту.</p>
 <p>Профессионалы в отрасли понимают, что для экспедайтинга и логистики крайне важно, чтобы master data, которую, как правило, ведут специалисты inventory control, была максимально качественной, актуальной и включала все позиции, имеющиеся на складах и в уже переданных поставщикам заказах. Но для целей экспедайтинга наиболее существенная часть в master data — это наличие корректных и актуальных part numbers поставщиков/производителей, привязанных к номенклатурным номерам заказчика, в нашем случае — добывающей компании. Опираясь на свой практический опыт, я могу сказать, что именно эта часть работы inventory control создает наибольшие проблемы для выполнения экспедайтингом своей главной функции — поддержания актуальности статусов исполнения заказов, направленных поставщикам в работу.</p>
 <p><strong>Главные проблемы master data, с которыми я столкнулся:</strong></p>
@@ -107,11 +117,19 @@
 <p>Автоматизация сняла с экспедайтинга самую трудоемкую часть рутины — но она лишь вывела проблему на поверхность. Лимитирующим звеном оказалось не количество полей в упаковочном листе, а качество master data. Инструмент можно написать за неделю, а вот данные, которые позволяют ему работать без ручной доводки, выстраиваются месяцами. Поэтому главный вывод простой: прежде чем автоматизировать процесс — наведите порядок в данных. Тогда любой инструмент, от VLOOKUP до собственного решения, будет работать на вас, а не вы на него.</p>
 <div class="note">Материал основан на личном опыте автора в операционном экспедайтинге добывающей компании.</div>
     </article>
-  </main>
-  <footer>
+  </div></main>
+  <footer class="cl-footer"><div class="cl-shell cl-footer-grid">
+ <div><strong>CHIRKOV LOGISTICS</strong><p>Международная логистика и ВЭД — знания и практика.</p></div>
+ <div><strong>Материалы</strong><a href="index.html#knowledge">База знаний</a><a href="articles.html">Статьи автора</a><a href="practice-cases.html">Практика и разборы</a><a href="news.html">Новости рынка</a></div>
+ <div><strong>О ресурсе</strong><a href="about.html">Об авторе</a><a href="contact.html">Связаться</a><a href="admin-news.html">Информация от администратора сайта</a></div>
+ <div class="cl-footer-original">
     © <span id="current-year"></span> Международная логистика и ВЭД · материалы для профессионалов отрасли
     <br><a href="literature.html">Литература и источники</a> · <a href="disclaimer.html">Правовая информация</a> · <a href="contributors.html">Рецензенты</a>
-  </footer>
+  </div>
+ </div></footer>
+
+<dialog id="cl-search-dialog" aria-labelledby="cl-search-title"><div class="cl-search-panel"><div class="cl-dialog-head"><h2 id="cl-search-title">Поиск по материалам</h2><button class="cl-button" id="cl-close-search" type="button" aria-label="Закрыть">×</button></div><div id="cl-search-mount"></div></div></dialog>
   <script src="script.js"></script>
+<script src="interior-v2.js"></script>
 </body>
 </html>

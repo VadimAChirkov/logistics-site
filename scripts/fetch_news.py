@@ -9,8 +9,12 @@ import json
 import re
 import sys
 import urllib.request
+from urllib.parse import urlsplit
+from pathlib import Path
+from tempfile import NamedTemporaryFile
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
+from datetime import datetime, timezone
 
 # Источники: (url RSS, отображаемое имя)
 SOURCES = [
@@ -27,7 +31,7 @@ SOURCES = [
 
 MAX_ITEMS = 16
 PER_SOURCE = 2   # сколько самых свежих записей брать с каждого источника
-OUTPUT = "news-data.js"
+OUTPUT = Path(__file__).resolve().parent.parent / "news-data.js"
 UA = "Mozilla/5.0 (compatible; logistics-news-bot/1.0)"
 
 
@@ -47,6 +51,14 @@ def clean(text):
     return text.strip()
 
 
+def valid_link(link):
+    try:
+        url = urlsplit(link)
+        return url.scheme in ("http", "https") and bool(url.hostname) and not url.username and not url.password
+    except ValueError:
+        return False
+
+
 def parse_feed(data, src_name):
     items = []
     try:
@@ -58,8 +70,8 @@ def parse_feed(data, src_name):
     for item in root.iter("item"):
         title = clean(item.findtext("title"))
         link = (item.findtext("link") or "").strip()
-        pub = item.findtext("pubDate") or item.findtext("dc:date") or ""
-        if not title or not link:
+        pub = item.findtext("pubDate") or item.findtext("{http://purl.org/dc/elements/1.1/}date") or ""
+        if not title or not valid_link(link):
             continue
         # отсев платных/премиум-материалов (например, у The Loadstar категория "Premium")
         cats = [(c.text or "").strip().lower() for c in item.findall("category")]
@@ -71,10 +83,11 @@ def parse_feed(data, src_name):
     ns = {"a": "http://www.w3.org/2005/Atom"}
     for entry in root.iter("{http://www.w3.org/2005/Atom}entry"):
         title = clean(entry.find("a:title", ns).text if entry.find("a:title", ns) is not None else "")
-        link_el = entry.find("a:link", ns)
+        link_el = next((link for link in entry.findall("a:link", ns)
+                        if link.get("rel", "alternate") == "alternate"), None)
         link = link_el.get("href", "") if link_el is not None else ""
-        pub = entry.find("a:updated", ns).text if entry.find("a:updated", ns) is not None else ""
-        if not title or not link:
+        pub = entry.findtext("a:updated", default="", namespaces=ns) or entry.findtext("a:published", default="", namespaces=ns)
+        if not title or not valid_link(link):
             continue
         items.append({"title": title, "url": link, "src": src_name, "date_raw": pub})
 
@@ -85,9 +98,13 @@ def parse_date(raw):
     if not raw:
         return None
     try:
-        return parsedate_to_datetime(raw)
-    except (TypeError, ValueError):
-        return None
+        result = parsedate_to_datetime(raw)
+    except (TypeError, ValueError, OverflowError):
+        try:
+            result = datetime.fromisoformat(raw.strip().replace("Z", "+00:00"))
+        except (TypeError, ValueError):
+            return None
+    return result if result.tzinfo else result.replace(tzinfo=timezone.utc)
 
 
 def main():
@@ -111,7 +128,7 @@ def main():
 
     if not balanced:
         print("Не удалось получить ни одной записи. Выход без записи.", file=sys.stderr)
-        return 0
+        return 1
 
     # 2) сортируем всё вместе по дате (новые сверху), без даты — в конец
     balanced.sort(key=sort_key, reverse=True)
@@ -129,10 +146,9 @@ def main():
 
     if not picked:
         print("Нет записей после дедупликации.", file=sys.stderr)
-        return 0
+        return 1
 
     # дата обновления (сегодня, UTC → но для отображения ок)
-    from datetime import datetime, timezone
     now = datetime.now(timezone.utc)
 
     items_out = []
@@ -155,11 +171,19 @@ def main():
          "// Ручная правка перезапишется при следующем автообновлении.\n" \
          "window.NEWS = " + json.dumps(payload, ensure_ascii=False, indent=2) + ";\n"
 
-    with open(OUTPUT, "w", encoding="utf-8") as f:
+    output = Path(OUTPUT)
+    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=output.parent, delete=False) as f:
         f.write(js)
+        temporary = Path(f.name)
+    try:
+        temporary.chmod(0o644)
+        temporary.replace(output)
+    finally:
+        temporary.unlink(missing_ok=True)
 
     print(f"Записано {len(items_out)} новостей в {OUTPUT}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

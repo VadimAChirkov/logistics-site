@@ -428,3 +428,10 @@ article pre code {
 
 /* Курсы валют ЦБ РФ в строке индексов */
 .fx-strip { display: inline-flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; padding-left: 12px; margin-left: 4px; border-left: 1px solid var(--border); }
+
+/* Search feedback shared across both layouts and languages. */
+.site-search-status{font-size:.82rem;line-height:1.45;color:var(--muted);margin:7px 0 0}
+.site-search-status:empty{display:none}
+.site-search-mic:disabled{cursor:not-allowed;opacity:.5}
+.site-search-mic:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.site-search-mic.listening{animation:none}}

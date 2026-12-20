@@ -3,9 +3,15 @@ window.L10N = (function () {
   var en = (document.documentElement.lang === 'en');
   return en ? {
     searchPlaceholder: 'Search…', searchAria: 'Search',
-    voiceTitle: 'Voice search', empty: 'Nothing found',
+    voiceTitle: 'Voice search', empty: 'Nothing found', searchError: 'Search index could not be loaded. Try again.',
     idxHeaders: ['Index', 'Value', 'Change', 'As of'],
     voiceLang: 'en-US',
+    voiceUnsupported: 'Voice search is unavailable in this browser. Use text search.',
+    voiceListening: 'Listening…', voiceStarting: 'Starting microphone…', voiceStop: 'Stop voice search',
+    voiceFailed: 'Voice search failed. Try again or type your query.',
+    voiceDenied: 'Microphone access denied. Use text search or allow access.',
+    voiceNoSpeech: 'No speech detected. Try again.', searchLoading: 'Loading search index…', searchCount: 'Found: ',
+    voicePrivacy: 'Recognition may use your browser’s online speech service.',
     formThanks: 'Thank you! Your message has been sent.',
     formEmpty: 'Please write a message.',
     formBadEmail: 'Please enter a valid email.',
@@ -14,9 +20,15 @@ window.L10N = (function () {
     formError: 'Sending failed. Please try again.'
   } : {
     searchPlaceholder: 'Поиск по сайту…', searchAria: 'Поиск по сайту',
-    voiceTitle: 'Голосовой поиск', empty: 'Ничего не найдено',
+    voiceTitle: 'Голосовой поиск', empty: 'Ничего не найдено', searchError: 'Не удалось загрузить поисковый индекс. Повторите запрос.',
     idxHeaders: ['Индекс', 'Значение', 'Изменение', 'На дату'],
     voiceLang: 'ru-RU',
+    voiceUnsupported: 'Голосовой поиск недоступен в этом браузере. Используйте текстовый поиск.',
+    voiceListening: 'Слушаю…', voiceStarting: 'Запуск микрофона…', voiceStop: 'Остановить голосовой поиск',
+    voiceFailed: 'Ошибка голосового поиска. Повторите попытку или введите запрос.',
+    voiceDenied: 'Доступ к микрофону запрещён. Введите запрос или разрешите доступ.',
+    voiceNoSpeech: 'Речь не распознана. Попробуйте ещё раз.', searchLoading: 'Загрузка поискового индекса…', searchCount: 'Найдено: ',
+    voicePrivacy: 'Для распознавания браузер может использовать свой онлайн-сервис.',
     formThanks: 'Спасибо! Сообщение отправлено.',
     formEmpty: 'Напишите сообщение.',
     formBadEmail: 'Укажите корректный email.',
@@ -31,7 +43,7 @@ window.L10N = (function () {
   document.documentElement.classList.add('has-js');
   var headerInner = document.querySelector('.header-inner');
   var nav = headerInner ? headerInner.querySelector('nav') : null;
-  if (!headerInner || !nav) return;
+  if (!headerInner || !nav || document.getElementById('menu-btn')) return;
 
   var label = (document.documentElement.lang === 'en') ? 'Menu' : 'Меню';
 
@@ -74,15 +86,17 @@ window.L10N = (function () {
   var pendingCb = null;
 
   function mapIndex() {
-    return (window.SEARCH_INDEX || []).map(function (e) {
-      return { t: e.t, u: e.u, k: e.text };
+    if (!Array.isArray(window.SEARCH_INDEX) || !window.SEARCH_INDEX.length) return null;
+    return window.SEARCH_INDEX.map(function (e) {
+      return { t: e.t, u: e.u, k: e.text, title: norm(e.t), hay: norm(e.t + ' ' + e.text) };
     });
   }
 
   function ensureIndex(cb) {
     if (INDEX) { cb(); return; }
-    if (window.SEARCH_INDEX) { INDEX = mapIndex(); cb(); return; }
-    if (loading) { pendingCb = cb; return; }
+    if (window.SEARCH_INDEX && (INDEX = mapIndex())) { cb(); return; }
+    pendingCb = cb;
+    if (loading) return;
     loading = true;
     var s = document.createElement('script');
     // относительный путь: в корне → search-index.js (RU), в en/ → en/search-index.js (EN)
@@ -112,75 +126,148 @@ window.L10N = (function () {
                    '<input type="search" id="site-search-input" placeholder="' + S.searchPlaceholder + '" autocomplete="off" aria-label="' + S.searchAria + '">' +
                    '<button type="button" id="site-search-mic" class="site-search-mic" title="' + S.voiceTitle + '" aria-label="' + S.voiceTitle + '">🎤</button>' +
                    '</div>' +
+                   '<div id="site-search-status" class="site-search-status" role="status" aria-live="polite"></div>' +
+                   '<div id="site-voice-status" class="site-search-status" role="status" aria-live="polite"></div>' +
                    '<div id="site-search-results" class="site-search-results" hidden></div>';
-  header.appendChild(wrap);
+  (document.getElementById('cl-search-mount') || header).appendChild(wrap);
 
   var input = document.getElementById('site-search-input');
   var results = document.getElementById('site-search-results');
   var mic = document.getElementById('site-search-mic');
   if (!input || !results) return;
 
-  function norm(s) { return (s || '').toLowerCase(); }
+  var status = document.getElementById('site-search-status');
+  var voiceStatus = document.getElementById('site-voice-status');
+  var dialog = wrap.closest('dialog');
+  function norm(s) {
+    return (s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  }
+  function active() { return !dialog || dialog.open; }
 
   function render(q) {
-    q = norm(q).trim();
-    if (!q) { results.hidden = true; results.innerHTML = ''; return; }
+    if (!active()) return;
+    q = norm(q);
+    if (!q) { results.hidden = true; results.replaceChildren(); status.textContent = ''; return; }
+    if (!INDEX) {
+      status.textContent = S.searchError;
+      results.hidden = true;
+      return;
+    }
     var terms = q.split(/\s+/);
     var hits = [];
     for (var i = 0; i < INDEX.length; i++) {
-      var hay = norm(INDEX[i].t + ' ' + INDEX[i].k);
-      var ok = true;
-      for (var j = 0; j < terms.length; j++) {
-        if (hay.indexOf(terms[j]) < 0) { ok = false; break; }
-      }
-      if (ok) hits.push(INDEX[i]);
+      var item = INDEX[i], title = item.title, hay = item.hay;
+      if (!terms.every(function (term) { return hay.includes(term); })) continue;
+      var score = title.includes(q) ? 3 : terms.every(function (term) { return title.includes(term); }) ? 2 : hay.includes(q) ? 1 : 0;
+      try {
+        var url = new URL(item.u, location.href);
+        if (url.origin === location.origin && /^https?:$/.test(url.protocol)) hits.push({item:item, score:score});
+      } catch (err) {}
     }
+    hits.sort(function (a,b) { return b.score - a.score; });
+    results.replaceChildren();
+    status.textContent = S.searchCount + hits.length;
     if (!hits.length) {
-      results.innerHTML = '<div class="site-search-empty">' + S.empty + '</div>';
+      var empty = document.createElement('div');
+      empty.className = 'site-search-empty';
+      empty.textContent = S.empty;
+      results.appendChild(empty);
     } else {
-      var html = '';
-      for (var h = 0; h < Math.min(hits.length, 8); h++) {
-        html += '<a href="' + hits[h].u + '">' + hits[h].t + '</a>';
-      }
-      results.innerHTML = html;
+      hits.forEach(function (hit) {
+        var link = document.createElement('a');
+        link.href = hit.item.u;
+        link.textContent = hit.item.t;
+        results.appendChild(link);
+      });
     }
     results.hidden = false;
   }
 
-  input.addEventListener('input', function () { ensureIndex(function () { render(input.value); }); });
-  input.addEventListener('focus', function () { if (input.value) ensureIndex(function () { render(input.value); }); });
+  function search() {
+    if (!input.value.trim()) { render(''); return; }
+    if (!INDEX) status.textContent = S.searchLoading;
+    ensureIndex(function () { render(input.value); });
+  }
+  input.addEventListener('input', search);
+  input.addEventListener('focus', function () { if (input.value) search(); });
   document.addEventListener('click', function (e) {
-    if (!wrap.contains(e.target)) results.hidden = true;
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') { results.hidden = true; input.value = ''; }
+    if (!dialog && !wrap.contains(e.target)) results.hidden = true;
   });
 
-  // Голосовой поиск (Web Speech API; если браузер не поддерживает — кнопку скрываем)
+  // Native speech API: never start without a user click; report unsupported/error states.
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var rec = null, listening = false, cancelled = false, ending = false;
+  function setListening(on) {
+    listening = on;
+    mic.classList.toggle('listening', on);
+    mic.setAttribute('aria-pressed', String(on));
+    mic.setAttribute('aria-label', on ? S.voiceStop : S.voiceTitle);
+    mic.title = on ? S.voiceStop : S.voiceTitle;
+  }
+  function cancelVoice() {
+    if (rec && listening) {
+      cancelled = true;
+      ending = true;
+      try { rec.abort(); } catch (err) { ending = false; }
+      setListening(false);
+    }
+    voiceStatus.textContent = rec ? S.voicePrivacy : S.voiceUnsupported;
+  }
   if (mic && SR) {
-    var rec = new SR();
+    try { rec = new SR(); } catch (err) {}
+  }
+  if (rec) {
     rec.lang = S.voiceLang || 'ru-RU';
     rec.interimResults = false;
     rec.maxAlternatives = 1;
+    mic.setAttribute('aria-pressed', 'false');
+    voiceStatus.textContent = S.voicePrivacy;
+    rec.onstart = function () { if (!cancelled && active()) voiceStatus.textContent = S.voiceListening; };
     rec.onresult = function (e) {
-      var text = e.results[0][0].transcript;
-      if (text) { input.value = text; ensureIndex(function () { render(text); }); }
+      if (cancelled || !active()) return;
+      var transcript = e.results[e.resultIndex || 0][0].transcript;
+      if (transcript) { input.value = transcript; search(); }
+      voiceStatus.textContent = S.voicePrivacy;
     };
-    rec.onerror = function () { mic.classList.remove('listening'); };
-    rec.onend = function () { mic.classList.remove('listening'); };
+    rec.onerror = function (e) {
+      ending = true;
+      setListening(false);
+      if (cancelled || !active()) return;
+      voiceStatus.textContent = ['not-allowed','service-not-allowed'].includes(e.error) ? S.voiceDenied : e.error === 'no-speech' ? S.voiceNoSpeech : S.voiceFailed;
+    };
+    rec.onend = function () {
+      ending = false;
+      setListening(false);
+      if (voiceStatus.textContent === S.voiceListening || voiceStatus.textContent === S.voiceStarting) voiceStatus.textContent = S.voiceNoSpeech;
+    };
     mic.addEventListener('click', function () {
-      if (mic.classList.contains('listening')) {
-        try { rec.stop(); } catch (err) {}
-        mic.classList.remove('listening');
-      } else {
-        try { rec.start(); } catch (err) {}
-        mic.classList.add('listening');
+      if (listening) { cancelVoice(); return; }
+      if (ending) return;
+      cancelled = false;
+      try {
+        rec.start();
+        setListening(true);
+        voiceStatus.textContent = S.voiceStarting;
+      } catch (err) {
+        setListening(false);
+        voiceStatus.textContent = S.voiceFailed;
       }
     });
   } else if (mic) {
-    mic.style.display = 'none';
+    mic.disabled = true;
+    mic.title = S.voiceUnsupported;
+    voiceStatus.textContent = S.voiceUnsupported;
   }
+  if (dialog) dialog.addEventListener('close', function () {
+    cancelVoice();
+    input.value = '';
+    results.hidden = true;
+    results.replaceChildren();
+    status.textContent = '';
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { cancelVoice(); results.hidden = true; input.value = ''; status.textContent = ''; }
+  });
 })();
 
 // Виджеты главной страницы: рыночные индексы и новости (данные из market-data.js)
@@ -190,7 +277,7 @@ window.L10N = (function () {
 
   // Компактная строка индексов под шапкой (вверху справа)
   var strip = document.getElementById('indices-strip');
-  if (strip && M.indices && M.indices.length) {
+  if (strip && !document.body.classList.contains('cl-home') && M.indices && M.indices.length) {
     var parts = [];
     for (var s = 0; s < M.indices.length; s++) {
       var x = M.indices[s];
@@ -227,7 +314,7 @@ window.L10N = (function () {
 (function () {
   var strip = document.getElementById('indices-strip');
   var C = window.CURRENCY;
-  if (!strip || !C || !C.rates || !C.rates.length) return;
+  if (!strip || document.body.classList.contains('cl-home') || !C || !C.rates || !C.rates.length) return;
   var en = document.documentElement.lang === 'en';
   var parts = [];
   for (var i = 0; i < C.rates.length; i++) {
@@ -247,14 +334,23 @@ window.L10N = (function () {
   var newsBox = document.getElementById('news-widget');
   var newsData = window.NEWS;
   if (newsBox && newsData && newsData.items && newsData.items.length) {
-    var html = '<ul class="news-list">';
+    var list = document.createElement('ul');
+    list.className = 'news-list';
     for (var j = 0; j < newsData.items.length; j++) {
       var n = newsData.items[j];
-      html += '<li><a href="' + n.url + '" target="_blank" rel="noopener noreferrer">' + n.title + '</a>' +
-              '<span class="news-src">' + n.src + ' · ' + n.date + '</span></li>';
+      try {
+        var url = new URL(n.url);
+        if (!/^https?:$/.test(url.protocol)) continue;
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = url.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
+        a.textContent = n.title;
+        var info = document.createElement('span'); info.className = 'news-src';
+        info.textContent = n.src + ' · ' + n.date;
+        li.append(a, info); list.append(li);
+      } catch (err) {}
     }
-    html += '</ul>';
-    newsBox.innerHTML = html;
+    newsBox.replaceChildren(list);
     var newsUpd = document.getElementById('news-updated');
     if (newsUpd && newsData.updated) newsUpd.textContent = newsData.updated;
   }
@@ -320,8 +416,9 @@ window.L10N = (function () {
   var btn = document.createElement('button');
   btn.type = 'button';
   btn.className = 'scroll-top';
-  btn.setAttribute('aria-label', 'Наверх');
-  btn.setAttribute('title', 'Наверх');
+  var topLabel = document.documentElement.lang === 'en' ? 'Back to top' : 'Наверх';
+  btn.setAttribute('aria-label', topLabel);
+  btn.setAttribute('title', topLabel);
   btn.innerHTML = '&#8593;';
   document.body.appendChild(btn);
 
@@ -330,7 +427,7 @@ window.L10N = (function () {
     else { btn.classList.remove('visible'); }
   }
   btn.addEventListener('click', function () {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
   });
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();

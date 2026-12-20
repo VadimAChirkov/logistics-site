@@ -51,6 +51,9 @@ def build_index(html_files, out_path):
     entries = []
     for path in html_files:
         name = os.path.basename(path)
+        # Ownership-verification files are not content pages.
+        if re.fullmatch(r'(?:google[0-9a-f]+|yandex_[0-9a-f]+)\.html', name, re.I):
+            continue
         with open(path, encoding='utf-8') as f:
             html = f.read()
         t = re.search(r'<title[^>]*>(.*?)</title>', html, re.S | re.I)
