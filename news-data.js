@@ -4,6 +4,24 @@ window.NEWS = {
   "updated": "20.12.2026",
   "items": [
     {
+      "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
+      "src": "gCaptain",
+      "date": "20.12.2026",
+      "url": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/"
+    },
+    {
+      "title": "Two Oil Tankers Struck By Drone At Iraq’s Basra Ports",
+      "src": "gCaptain",
+      "date": "20.12.2026",
+      "url": "https://gcaptain.com/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports/"
+    },
+    {
+      "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
+      "src": "FreightWaves",
+      "date": "20.12.2026",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist"
+    },
+    {
       "title": "Судостроительная компания HII передала ВМС США подводную лодку «Арканзас»",
       "src": "PortNews",
       "date": "20.12.2026",
@@ -16,28 +34,10 @@ window.NEWS = {
       "url": "https://portnews.ru/news/401159/"
     },
     {
-      "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
-      "src": "gCaptain",
-      "date": "20.12.2026",
-      "url": "https://gcaptain.com/three-people-survive-us-strike-on-suspected-drug-smuggling-boat/"
-    },
-    {
-      "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
-      "src": "gCaptain",
-      "date": "20.12.2026",
-      "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
-    },
-    {
       "title": "Why truckload capacity didn’t recover in 2026",
       "src": "FreightWaves",
       "date": "20.12.2026",
       "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026"
-    },
-    {
-      "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
-      "src": "FreightWaves",
-      "date": "19.12.2026",
-      "url": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
     },
     {
       "title": "Железную дорогу Китай — Кыргызстан — Узбекистан планируют запустить в 2031 году",
@@ -70,22 +70,10 @@ window.NEWS = {
       "url": "https://www.infranews.ru/novosti/72534-novaya-zheleznodorozhnaya-goskorporatsiya-v-velikobritanii-sovmestit-funktsii-operatora-infrastruktury-passazhirskogo-perevozchika-i-regulyatora/"
     },
     {
-      "title": "14% третий раз подряд: дешевых денег для отрасли не будет",
-      "src": "Logirus",
-      "date": "18.12.2026",
-      "url": "https://logirus.ru/news/transport/14_tretiy_raz_podryad_deshevykh_deneg_dlya_otrasli_ne_budet.html"
-    },
-    {
       "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
       "src": "The Loadstar",
       "date": "18.12.2026",
       "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
-    },
-    {
-      "title": "Стейблкоин снял с себя 22%: Госдума задним числом исправила налоговую аномалию",
-      "src": "Logirus",
-      "date": "18.12.2026",
-      "url": "https://logirus.ru/news/custom_and_ved/steyblkoin_snyal_s_sebya_22_gosduma_zadnim_chislom_ispravila_nalogovuyu_anomaliyu.html"
     },
     {
       "title": "Аналитический дайджест SeaNews, 14-18 декабря 2026",
@@ -98,6 +86,18 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "18.12.2026",
       "url": "https://seanews.ru/2026/12/18/ru-stroitelstvo-sudna-atomno-tehnologicheskogo-obsluzhivanija-pereshlo-v-aktivnyj-stapelnyj-period/"
+    },
+    {
+      "title": "2026: The year shipping monetised mayhem",
+      "src": "Splash 247",
+      "date": "18.12.2026",
+      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/"
+    },
+    {
+      "title": "Avenir LNG returns to China for bunker newbuild brace",
+      "src": "Splash 247",
+      "date": "18.12.2026",
+      "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/"
     }
   ]
 };
