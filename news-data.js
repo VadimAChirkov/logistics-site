@@ -1,8 +1,20 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "19.12.2026",
+  "updated": "20.12.2026",
   "items": [
+    {
+      "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+      "src": "gCaptain",
+      "date": "20.12.2026",
+      "url": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    },
+    {
+      "title": "Why truckload capacity didn’t recover in 2026",
+      "src": "FreightWaves",
+      "date": "20.12.2026",
+      "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026"
+    },
     {
       "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
       "src": "gCaptain",
@@ -16,12 +28,6 @@ window.NEWS = {
       "url": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
     },
     {
-      "title": "Search For Missing Captain Continues After Black Sea Drone Strikes",
-      "src": "gCaptain",
-      "date": "19.12.2026",
-      "url": "https://gcaptain.com/search-for-missing-captain-continues-after-black-sea-drone-strikes/"
-    },
-    {
       "title": "Морской транспорт лидирует по вкладу в производительность труда в транспортной отрасли",
       "src": "PortNews",
       "date": "19.12.2026",
@@ -32,12 +38,6 @@ window.NEWS = {
       "src": "PortNews",
       "date": "19.12.2026",
       "url": "https://portnews.ru/news/401149/"
-    },
-    {
-      "title": "Changes in EPA ‘27 going through with earlier proposals",
-      "src": "FreightWaves",
-      "date": "18.12.2026",
-      "url": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals"
     },
     {
       "title": "Железную дорогу Китай — Кыргызстан — Узбекистан планируют запустить в 2031 году",
