@@ -4,6 +4,24 @@ window.NEWS = {
   "updated": "20.12.2026",
   "items": [
     {
+      "title": "Судостроительная компания HII передала ВМС США подводную лодку «Арканзас»",
+      "src": "PortNews",
+      "date": "20.12.2026",
+      "url": "https://portnews.ru/news/401160/"
+    },
+    {
+      "title": "В проект по обслуживанию и ремонту судов на Ямале вложат около 24 млн рублей",
+      "src": "PortNews",
+      "date": "20.12.2026",
+      "url": "https://portnews.ru/news/401159/"
+    },
+    {
+      "title": "Three People Survive US Strike On Suspected Drug-Smuggling Boat",
+      "src": "gCaptain",
+      "date": "20.12.2026",
+      "url": "https://gcaptain.com/three-people-survive-us-strike-on-suspected-drug-smuggling-boat/"
+    },
+    {
       "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
       "src": "gCaptain",
       "date": "20.12.2026",
@@ -16,28 +34,10 @@ window.NEWS = {
       "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026"
     },
     {
-      "title": "US Treasury Lifts Sanctions On Six Companies And Nine Tankers",
-      "src": "gCaptain",
-      "date": "19.12.2026",
-      "url": "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/"
-    },
-    {
       "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
       "src": "FreightWaves",
       "date": "19.12.2026",
       "url": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers"
-    },
-    {
-      "title": "Морской транспорт лидирует по вкладу в производительность труда в транспортной отрасли",
-      "src": "PortNews",
-      "date": "19.12.2026",
-      "url": "https://portnews.ru/news/401150/"
-    },
-    {
-      "title": "Кадровая потребность транспортной отрасли по оценке Минтранса вырастет на 4,2% к 2033 году",
-      "src": "PortNews",
-      "date": "19.12.2026",
-      "url": "https://portnews.ru/news/401149/"
     },
     {
       "title": "Железную дорогу Китай — Кыргызстан — Узбекистан планируют запустить в 2031 году",
