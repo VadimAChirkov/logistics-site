@@ -4,6 +4,18 @@ window.NEWS = {
   "updated": "20.12.2026",
   "items": [
     {
+      "title": "COSCO moves to pool multipurpose fleets",
+      "src": "Splash 247",
+      "date": "20.12.2026",
+      "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/"
+    },
+    {
+      "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
+      "src": "Splash 247",
+      "date": "20.12.2026",
+      "url": "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/"
+    },
+    {
       "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
       "src": "gCaptain",
       "date": "20.12.2026",
@@ -86,18 +98,6 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "18.12.2026",
       "url": "https://seanews.ru/2026/12/18/ru-stroitelstvo-sudna-atomno-tehnologicheskogo-obsluzhivanija-pereshlo-v-aktivnyj-stapelnyj-period/"
-    },
-    {
-      "title": "2026: The year shipping monetised mayhem",
-      "src": "Splash 247",
-      "date": "18.12.2026",
-      "url": "https://splash247.com/2026-the-year-shipping-monetised-mayhem/"
-    },
-    {
-      "title": "Avenir LNG returns to China for bunker newbuild brace",
-      "src": "Splash 247",
-      "date": "18.12.2026",
-      "url": "https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/"
     }
   ]
 };
