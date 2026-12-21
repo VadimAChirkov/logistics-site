@@ -1,7 +1,7 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "20.12.2026",
+  "updated": "21.12.2026",
   "items": [
     {
       "title": "COSCO moves to pool multipurpose fleets",
@@ -58,22 +58,10 @@ window.NEWS = {
       "url": "https://www.infranews.ru/novosti/72536-zheleznuyu-dorogu-kitaj-kyrgyzstan-uzbekistan-planiruyut-zapustit-v-2031-godu/"
     },
     {
-      "title": "Петербург и Шри-Ланка обсудили возобновление прямого авиасообщения",
-      "src": "РЖД-Партнер",
-      "date": "18.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/peterburg-i-shri-lanka-obsudili-vozobnovlenie-pryamogo-aviasoobshcheniya/"
-    },
-    {
       "title": "Ocean freight rates ex-India set to rise as export volumes grow",
       "src": "The Loadstar",
       "date": "18.12.2026",
       "url": "https://theloadstar.com/ocean-freight-rates-ex-india-set-to-rise-as-export-volumes-grow/"
-    },
-    {
-      "title": "Минэнерго предложило сохранить транспортные тарифы для угольщиков на уровне 2026 года",
-      "src": "РЖД-Партнер",
-      "date": "18.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/minenergo-predlozhilo-sokhranit-transportnye-tarify-dlya-ugolshchikov-na-urovne-2026-goda/"
     },
     {
       "title": "Новая железнодорожная госкорпорация в Великобритании совместит функции оператора инфраструктуры, пассажирского перевозчика и регулятора",
@@ -82,10 +70,22 @@ window.NEWS = {
       "url": "https://www.infranews.ru/novosti/72534-novaya-zheleznodorozhnaya-goskorporatsiya-v-velikobritanii-sovmestit-funktsii-operatora-infrastruktury-passazhirskogo-perevozchika-i-regulyatora/"
     },
     {
+      "title": "14% третий раз подряд: дешевых денег для отрасли не будет",
+      "src": "Logirus",
+      "date": "18.12.2026",
+      "url": "https://logirus.ru/news/transport/14_tretiy_raz_podryad_deshevykh_deneg_dlya_otrasli_ne_budet.html"
+    },
+    {
       "title": "Ocean carriers pile on rate hikes and surcharges as bookings accelerate",
       "src": "The Loadstar",
       "date": "18.12.2026",
       "url": "https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/"
+    },
+    {
+      "title": "Стейблкоин снял с себя 22%: Госдума задним числом исправила налоговую аномалию",
+      "src": "Logirus",
+      "date": "18.12.2026",
+      "url": "https://logirus.ru/news/custom_and_ved/steyblkoin_snyal_s_sebya_22_gosduma_zadnim_chislom_ispravila_nalogovuyu_anomaliyu.html"
     },
     {
       "title": "Аналитический дайджест SeaNews, 14-18 декабря 2026",
