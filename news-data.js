@@ -1,37 +1,73 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "21.12.2026",
+  "updated": "22.12.2026",
   "items": [
     {
-      "title": "«Аэрофлот» предложит туроператорам более 14,1 млн кресел на 336,9 млрд рублей",
+      "title": "Lawmakers Demand Saltchuk End Refusal to Bargain With U.S. Mariners",
+      "src": "gCaptain",
+      "date": "21.12.2026",
+      "url": "https://gcaptain.com/lawmakers-demand-saltchuk-end-refusal-to-bargain-with-u-s-mariners/"
+    },
+    {
+      "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
+      "src": "FreightWaves",
+      "date": "21.12.2026",
+      "url": "https://www.freightwaves.com/news/tow-crew-spots-package-after-illinois-truck-crash-leading-police-to-110-pounds-of-suspected-drugs"
+    },
+    {
+      "title": "NLRB complaint, again, says Amazon is joint employer with its DSPs",
+      "src": "FreightWaves",
+      "date": "21.12.2026",
+      "url": "https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps"
+    },
+    {
+      "title": "Bahrain’s ASRY expands into Oman with shipyard deal",
+      "src": "Splash 247",
+      "date": "21.12.2026",
+      "url": "https://splash247.com/bahrains-asry-expands-into-oman-with-shipyard-deal/"
+    },
+    {
+      "title": "Langh Ship returns to China for MPP trio",
+      "src": "Splash 247",
+      "date": "21.12.2026",
+      "url": "https://splash247.com/langh-ship-returns-to-china-for-mpp-trio/"
+    },
+    {
+      "title": "Court Upholds FMC Enforcement Powers in $18 Million Shipping Retaliation Case",
+      "src": "gCaptain",
+      "date": "21.12.2026",
+      "url": "https://gcaptain.com/court-upholds-fmc-enforcement-powers-in-18-million-shipping-retaliation-case/"
+    },
+    {
+      "title": "Команда MSC Balt победила в четвертом турнире VI Кубка Балтийского моря по мини-футболу сезона 2026–2027",
+      "src": "PortNews",
+      "date": "21.12.2026",
+      "url": "https://portnews.ru/news/401208/"
+    },
+    {
+      "title": "РС считает атомную энергию наиболее перспективным видом альтернативного судового топлива в России",
+      "src": "PortNews",
+      "date": "21.12.2026",
+      "url": "https://portnews.ru/news/401207/"
+    },
+    {
+      "title": "Доставка контейнера из Китая подорожала почти вдвое",
       "src": "РЖД-Партнер",
       "date": "21.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/aeroflot-predlozhit-turoperatoram-bolee-14-1-mln-kresel-na-336-9-mlrd-rubley/"
+      "url": "https://www.rzd-partner.ru/logistics/news/dostavka-konteynera-iz-kitaya-podorozhala-pochti-vdvoe/"
+    },
+    {
+      "title": "Турция исчерпала годовую квоту на автомобильные грузоперевозки в Россию",
+      "src": "РЖД-Партнер",
+      "date": "21.12.2026",
+      "url": "https://www.rzd-partner.ru/auto/news/turtsiya-ischerpala-godovuyu-kvotu-na-avtomobilnye-gruzoperevozki-v-rossiyu/"
     },
     {
       "title": "Автоматизация причальных операций на терминале Luodong – 95%",
       "src": "InfraNews",
       "date": "21.12.2026",
       "url": "https://www.infranews.ru/novosti/72539-avtomatizatsiya-prichalnyh-operatsij-na-terminale-luodong-95/"
-    },
-    {
-      "title": "Ввод в эксплуатацию испытательной лаборатории РС перенесен на конец 2028 года",
-      "src": "PortNews",
-      "date": "21.12.2026",
-      "url": "https://portnews.ru/news/401193/"
-    },
-    {
-      "title": "В Калининградской области определили приоритетные грузы для субсидируемых морских перевозок на 2027 год",
-      "src": "РЖД-Партнер",
-      "date": "21.12.2026",
-      "url": "https://www.rzd-partner.ru/wate-transport/news/v-kaliningradskoy-oblasti-opredelili-prioritetnye-gruzy-dlya-subsidiruemykh-morskikh-perevozok-na-20/"
-    },
-    {
-      "title": "По иску Печорского транспортного прокурора запрещена эксплуатация буксира «Михаил Ардалин» и баржи «МП-1»",
-      "src": "PortNews",
-      "date": "21.12.2026",
-      "url": "https://portnews.ru/news/401191/"
     },
     {
       "title": "Extended box ship charters show carrier confidence for 2027",
@@ -62,42 +98,6 @@ window.NEWS = {
       "src": "InfraNews",
       "date": "21.12.2026",
       "url": "https://www.infranews.ru/logistika/72537-kaliningradskaya-oblast-prorabatyvaet-subsidirovanie-kreditov-na-pokupku-sudov/"
-    },
-    {
-      "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
-      "src": "gCaptain",
-      "date": "21.12.2026",
-      "url": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/"
-    },
-    {
-      "title": "COSCO moves to pool multipurpose fleets",
-      "src": "Splash 247",
-      "date": "20.12.2026",
-      "url": "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/"
-    },
-    {
-      "title": "Ernst Russ triples bulker fleet with Cargill-backed double",
-      "src": "Splash 247",
-      "date": "20.12.2026",
-      "url": "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/"
-    },
-    {
-      "title": "House Panel Urges Criminal Probe Of Coast Guard Shipbuilder",
-      "src": "gCaptain",
-      "date": "20.12.2026",
-      "url": "https://gcaptain.com/house-panel-urges-criminal-probe-of-coast-guard-shipbuilder/"
-    },
-    {
-      "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
-      "src": "FreightWaves",
-      "date": "20.12.2026",
-      "url": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist"
-    },
-    {
-      "title": "Why truckload capacity didn’t recover in 2026",
-      "src": "FreightWaves",
-      "date": "20.12.2026",
-      "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026"
     }
   ]
 };
