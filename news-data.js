@@ -4,22 +4,82 @@ window.NEWS = {
   "updated": "23.12.2026",
   "items": [
     {
-      "title": "НЭС «Академик Федоров» помогло двум китайским судам выйти из припайного льда в Антарктике",
+      "title": "Первый груз доехал. Как экспедитору получить второй",
+      "src": "SeaNews",
+      "date": "23.12.2026",
+      "url": "https://seanews.ru/2026/12/23/ru-pervyj-gruz-doehal-kak-jekspeditoru-poluchit-vtoroj/"
+    },
+    {
+      "title": "ФНС разрешила самостоятельно отменять ошибочные ДОПП",
+      "src": "РЖД-Партнер",
+      "date": "23.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/fns-razreshila-samostoyatelno-otmenyat-oshibochnye-dopp/"
+    },
+    {
+      "title": "На Свердловской железной дороге в 2026 году обновили более 400 км путей",
+      "src": "РЖД-Партнер",
+      "date": "23.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/na-sverdlovskoy-zheleznoy-doroge-v-2026-godu-obnovili-bolee-400-km-putey/"
+    },
+    {
+      "title": "Суд принял к производству иск Минобороны к «Восточной верфи» на 22,16 млрд рублей",
       "src": "PortNews",
       "date": "23.12.2026",
-      "url": "https://portnews.ru/news/401247/"
+      "url": "https://portnews.ru/news/401275/"
     },
     {
-      "title": "275 тысяч иномарок через Владивосток",
+      "title": "Новый кран в Мурманске",
       "src": "SeaNews",
       "date": "23.12.2026",
-      "url": "https://seanews.ru/2026/12/23/ru-275-tysjach-inomarok-cherez-vladivostok/"
+      "url": "https://seanews.ru/2026/12/23/ru-novyj-kran-v-murmanske/"
     },
     {
-      "title": "Первый контейнеровоз ONE на метаноле",
-      "src": "SeaNews",
+      "title": "Резидент СПВ построит в Приморье завод по сжижению природного газа мощностью 60 тыс. тонн в год",
+      "src": "PortNews",
       "date": "23.12.2026",
-      "url": "https://seanews.ru/2026/12/23/ru-pervyj-kontejnerovoz-one-na-metanole/"
+      "url": "https://portnews.ru/news/401274/"
+    },
+    {
+      "title": "Более трети добавленной за 12 месяцев вместимости контейнерного флота встало на маршруты Азия-Северная Америка",
+      "src": "InfraNews",
+      "date": "23.12.2026",
+      "url": "https://www.infranews.ru/novosti/72561-bolee-treti-dobavlennoj-za-12-mesyatsev-vmestimosti-kontejnernogo-flota-vstalo-na-marshruty-aziya-severnaya-amerika/"
+    },
+    {
+      "title": "Ocean carrier schedule reliability at its worst since Covid",
+      "src": "The Loadstar",
+      "date": "23.12.2026",
+      "url": "https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/"
+    },
+    {
+      "title": "Logistics SMEs facing an information gap in freight intelligence",
+      "src": "The Loadstar",
+      "date": "23.12.2026",
+      "url": "https://theloadstar.com/logistics-smes-facing-an-information-gap-in-freight-intelligence/"
+    },
+    {
+      "title": "Новая линия на терминале ВМРП",
+      "src": "InfraNews",
+      "date": "23.12.2026",
+      "url": "https://www.infranews.ru/novosti/72559-novaya-liniya-na-terminale-vmrp/"
+    },
+    {
+      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
+      "src": "Splash 247",
+      "date": "23.12.2026",
+      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/"
+    },
+    {
+      "title": "US slashes offshore decom guarantees by $6.2bn",
+      "src": "Splash 247",
+      "date": "23.12.2026",
+      "url": "https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/"
+    },
+    {
+      "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+      "src": "gCaptain",
+      "date": "23.12.2026",
+      "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/"
     },
     {
       "title": "Trump Rolls Back Biden-Era Financial Safeguards for Offshore Oil and Gas Decommissioning",
@@ -28,76 +88,16 @@ window.NEWS = {
       "url": "https://gcaptain.com/trump-rolls-back-biden-era-financial-safeguards-for-offshore-oil-and-gas-decommissioning/"
     },
     {
-      "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
-      "src": "gCaptain",
-      "date": "22.12.2026",
-      "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/"
-    },
-    {
       "title": "Eight weeks of diesel price declines may be coming to an end",
       "src": "FreightWaves",
       "date": "22.12.2026",
       "url": "https://www.freightwaves.com/news/eight-weeks-of-diesel-price-declines-may-be-coming-to-an-end"
     },
     {
-      "title": "Jiangsu Zhiyuan breaks into chemical tanker market",
-      "src": "Splash 247",
-      "date": "22.12.2026",
-      "url": "https://splash247.com/jiangsu-zhiyuan-breaks-into-chemical-tanker-market/"
-    },
-    {
       "title": "ONE eyes net-zero CO2 with first 13,000 TEU methanol-ready container vessel",
       "src": "FreightWaves",
       "date": "22.12.2026",
       "url": "https://www.freightwaves.com/news/one-eyes-net-zero-co2-with-first-13000-teu-methanol-ready-container-vessel"
-    },
-    {
-      "title": "Yang Ming’s dry bulk arm seals $32m coal shipping deal",
-      "src": "Splash 247",
-      "date": "22.12.2026",
-      "url": "https://splash247.com/yang-mings-dry-bulk-arm-seals-32m-coal-shipping-deal/"
-    },
-    {
-      "title": "Китайские и российские компании расширяют сотрудничество по МТК «Приморье-1»",
-      "src": "InfraNews",
-      "date": "22.12.2026",
-      "url": "https://www.infranews.ru/novosti/72550-kitajskie-i-rossijskie-kompanii-rasshiryayut-sotrudnichestvo-po-mtk-primore-1/"
-    },
-    {
-      "title": "«ПортНьюс» представляет обзор цен на бункерном рынке за неделю",
-      "src": "PortNews",
-      "date": "22.12.2026",
-      "url": "https://portnews.ru/news/401244/"
-    },
-    {
-      "title": "Турция и Армения возобновили торговлю с использованием железнодорожного транспорта",
-      "src": "InfraNews",
-      "date": "22.12.2026",
-      "url": "https://www.infranews.ru/novosti/72549-turtsiya-i-armeniya-vozobnovili-torgovlyu-s-ispolzovaniem-zheleznodorozhnogo-transporta/"
-    },
-    {
-      "title": "С оператора порта Темрюк взыскали более 305 млн руб. за экологический ущерб",
-      "src": "РЖД-Партнер",
-      "date": "22.12.2026",
-      "url": "https://www.rzd-partner.ru/wate-transport/news/s-operatora-porta-temryuk-vzyskali-bolee-305-mln-rub-za-ekologicheskiy-ushcherb/"
-    },
-    {
-      "title": "Ввоз автомобилей для личного пользования через Владивосток сократился на 14,6%",
-      "src": "РЖД-Партнер",
-      "date": "22.12.2026",
-      "url": "https://www.rzd-partner.ru/auto/news/vvoz-avtomobiley-dlya-lichnogo-polzovaniya-cherez-vladivostok-sokratilsya-na-14-6/"
-    },
-    {
-      "title": "MSC’s Zephyr service to become Asia-Europe-West Africa string",
-      "src": "The Loadstar",
-      "date": "22.12.2026",
-      "url": "https://theloadstar.com/mscs-zephyr-service-to-become-asia-europe-west-africa-string/"
-    },
-    {
-      "title": "EXCLUSIVE: Swissport absorbs global cargo chief role as Steven Polmans exits",
-      "src": "The Loadstar",
-      "date": "22.12.2026",
-      "url": "https://theloadstar.com/swissport-absorbs-global-cargo-chief-role-as-steven-polmans-quits/"
     }
   ]
 };
