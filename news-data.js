@@ -1,25 +1,31 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "23.12.2026",
+  "updated": "24.12.2026",
   "items": [
+    {
+      "title": "Общетранспортный канал PRO transport выступает инфопартнером X конгресса «Гидротехнические сооружения и дноуглубление»",
+      "src": "PortNews",
+      "date": "24.12.2026",
+      "url": "https://portnews.ru/news/401291/"
+    },
+    {
+      "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
+      "src": "FreightWaves",
+      "date": "24.12.2026",
+      "url": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
+    },
+    {
+      "title": "US Rail Traffic Up 11.3%: Coal and Intermodal Surprises",
+      "src": "FreightWaves",
+      "date": "23.12.2026",
+      "url": "https://www.freightwaves.com/news/us-rail-traffic-up-11-3-coal-and-intermodal-surprises"
+    },
     {
       "title": "Британский инвестор судится с Tata за цену выхода из Iveco",
       "src": "Logirus",
       "date": "24.12.2026",
       "url": "https://logirus.ru/news/global_logistics/britanskiy_investor_suditsya_s_tata_za_tsenu_vykhoda_iz_iveco.html"
-    },
-    {
-      "title": "Yantian breaks 17m teu barrier amid inland cargo surge",
-      "src": "Splash 247",
-      "date": "23.12.2026",
-      "url": "https://splash247.com/yantian-breaks-17m-teu-barrier-amid-inland-cargo-surge/"
-    },
-    {
-      "title": "Sanctions now cover a fifth of global crude tanker capacity",
-      "src": "Splash 247",
-      "date": "23.12.2026",
-      "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/"
     },
     {
       "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
@@ -28,34 +34,16 @@ window.NEWS = {
       "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/"
     },
     {
-      "title": "Weekly US rail traffic jumps 11.3% as coal and metals surge",
-      "src": "FreightWaves",
-      "date": "23.12.2026",
-      "url": "https://www.freightwaves.com/news/weekly-us-rail-traffic-jumps-11-3-as-coal-and-metals-surge"
-    },
-    {
       "title": "Five Stories That Shook the Maritime World in 2026",
       "src": "gCaptain",
       "date": "23.12.2026",
       "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/"
     },
     {
-      "title": "Freightos shareholders reject founder’s board challenge, though each proposal drew 30%-plus support",
-      "src": "FreightWaves",
-      "date": "23.12.2026",
-      "url": "https://www.freightwaves.com/news/freightos-shareholders-reject-founders-board-challenge-though-each-proposal-drew-30-plus-support"
-    },
-    {
       "title": "Ректор СПбГМТУ Глеб Туричин награжден орденом Почета",
       "src": "PortNews",
       "date": "23.12.2026",
       "url": "https://portnews.ru/news/401287/"
-    },
-    {
-      "title": "На слип Архангельской РЭБ флота подняли самую крупную для предприятия баржу длиной и шириной 28,6 м",
-      "src": "PortNews",
-      "date": "23.12.2026",
-      "url": "https://portnews.ru/news/401289/"
     },
     {
       "title": "РЖД сократили оборот грузовых вагонов более чем на трое суток",
@@ -98,6 +86,18 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "23.12.2026",
       "url": "https://seanews.ru/2026/12/23/ru-pervyj-gruz-doehal-kak-jekspeditoru-poluchit-vtoroj/"
+    },
+    {
+      "title": "Новый кран в Мурманске",
+      "src": "SeaNews",
+      "date": "23.12.2026",
+      "url": "https://seanews.ru/2026/12/23/ru-novyj-kran-v-murmanske/"
+    },
+    {
+      "title": "Более трети добавленной за 12 месяцев вместимости контейнерного флота встало на маршруты Азия-Северная Америка",
+      "src": "InfraNews",
+      "date": "23.12.2026",
+      "url": "https://www.infranews.ru/novosti/72561-bolee-treti-dobavlennoj-za-12-mesyatsev-vmestimosti-kontejnernogo-flota-vstalo-na-marshruty-aziya-severnaya-amerika/"
     }
   ]
 };
