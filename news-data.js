@@ -1,13 +1,37 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "24.12.2026",
+  "updated": "25.12.2026",
   "items": [
+    {
+      "title": "Одна пятая танкерного флота под санкциями",
+      "src": "SeaNews",
+      "date": "25.12.2026",
+      "url": "https://seanews.ru/2026/12/25/ru-odna-pjataja-tankernogo-flota-pod-sankcijami/"
+    },
+    {
+      "title": "Контейнерооборот лидеров, 11 месяцев 2026",
+      "src": "SeaNews",
+      "date": "25.12.2026",
+      "url": "https://seanews.ru/2026/12/25/ru-kontejnerooborot-liderov-11-mesjacev-2026/"
+    },
     {
       "title": "ААНИИ: в Баренцевом море ледообразование идет в основном у Земли Франца-Иосифа",
       "src": "PortNews",
       "date": "24.12.2026",
       "url": "https://portnews.ru/news/401326/"
+    },
+    {
+      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+      "src": "Splash 247",
+      "date": "24.12.2026",
+      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/"
+    },
+    {
+      "title": "Eldorado Drilling strikes deal for SFL semisub",
+      "src": "Splash 247",
+      "date": "24.12.2026",
+      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/"
     },
     {
       "title": "ГТЛК получила 3,7 млрд рублей на строительство водных судов из средств ФНБ",
@@ -74,18 +98,6 @@ window.NEWS = {
       "src": "The Loadstar",
       "date": "24.12.2026",
       "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
-    },
-    {
-      "title": "How to keep freight moving in an outage: lessons from Expeditors",
-      "src": "The Loadstar",
-      "date": "24.12.2026",
-      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
-    },
-    {
-      "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
-      "src": "FreightWaves",
-      "date": "24.12.2026",
-      "url": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
     }
   ]
 };
