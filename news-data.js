@@ -4,22 +4,34 @@ window.NEWS = {
   "updated": "25.12.2026",
   "items": [
     {
-      "title": "Грузоотправители платят за переориентацию: ограничения на морях привели к росту тарифов на перевозки",
-      "src": "РЖД-Партнер",
+      "title": "Отечественных судостроителей приглашают в деловую миссию «Шанхай судостроительный» в КНР",
+      "src": "PortNews",
       "date": "25.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/gruzootpraviteli-platyat-za-pereorientatsiyu-ogranicheniya-na-moryakh-priveli-k-rostu-tarifov-na-per/"
+      "url": "https://portnews.ru/news/401324/"
     },
     {
-      "title": "Эстония намерена увеличить пассажиропоток Таллинского аэропорта до 5 млн человек",
-      "src": "РЖД-Партнер",
+      "title": "Росморречфлот подвел итоги цифрового развития и отраслевого образования за 2026 год",
+      "src": "PortNews",
       "date": "25.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/estoniya-namerena-uvelichit-passazhiropotok-tallinskogo-aeroporta-do-5-mln-chelovek/"
+      "url": "https://portnews.ru/news/401359/"
     },
     {
-      "title": "Верховный суд поставил точку в споре о налоге с иностранного экспедитора",
-      "src": "Logirus",
+      "title": "В России пересмотрят нацпроект по развитию беспилотных авиационных систем",
+      "src": "РЖД-Партнер",
       "date": "25.12.2026",
-      "url": "https://logirus.ru/news/transport/verkhovnyy_sud_postavil_tochku_v_spore_o_naloge_s_inostrannogo_ekspeditora.html"
+      "url": "https://www.rzd-partner.ru/logistics/news/v-rossii-peresmotryat-natsproekt-po-razvitiyu-bespilotnykh-aviatsionnykh-sistem/"
+    },
+    {
+      "title": "Сертификацию самолета МС-21 планируют завершить в июле 2027 года",
+      "src": "РЖД-Партнер",
+      "date": "25.12.2026",
+      "url": "https://www.rzd-partner.ru/aviation/news/sertifikatsiyu-samoleta-ms-21-planiruyut-zavershit-v-iyule-2027-goda/"
+    },
+    {
+      "title": "Аналитический дайджест SeaNews, 21-25 декабря 2026",
+      "src": "SeaNews",
+      "date": "25.12.2026",
+      "url": "https://seanews.ru/2026/12/25/ru-analiticheskij-dajdzhest-seanews-21-25-dekabrja-2026/"
     },
     {
       "title": "Правительство одобрило увеличение льготного финансирования ТЛЦ «Артём» в Приморье",
@@ -28,40 +40,16 @@ window.NEWS = {
       "url": "https://www.infranews.ru/logistika/72594-pravitelstvo-odobrilo-uvelichenie-lgotnogo-finansirovaniya-tlts-artyom-v-primore/"
     },
     {
-      "title": "Сухогруз «Перун» выставлен на торги в Краснодарском крае за 224,4 млн рублей",
-      "src": "PortNews",
-      "date": "25.12.2026",
-      "url": "https://portnews.ru/news/401349/"
-    },
-    {
       "title": "Мурманский балкерный терминал перевалил на экспорт 1,34 млн тонн калийных удобрений за первый год работы с грузом",
       "src": "InfraNews",
       "date": "25.12.2026",
       "url": "https://www.infranews.ru/logistika/72592-murmanskij-balkernyj-terminal-perevalil-na-eksport-1-34-mln-tonn-kalijnyh-udobrenij-za-pervyj-god-raboty-s-gruzom/"
     },
     {
-      "title": "Крымский мост снова едет. 38 дней ожидания для авто закончились",
-      "src": "Logirus",
-      "date": "25.12.2026",
-      "url": "https://logirus.ru/news/infrastructure/krymskiy_most_snova_edet_38_dney_ozhidaniya_dlya_avto_zakonchilis.html"
-    },
-    {
       "title": "Первая партия пшена с Балтики в Китай",
       "src": "SeaNews",
       "date": "25.12.2026",
       "url": "https://seanews.ru/2026/12/25/ru-pervaja-partija-pshena-s-baltiki-v-kitaj/"
-    },
-    {
-      "title": "Денис Мантуров: Нужно обеспечить защищенность всех элементов портового комплекса",
-      "src": "PortNews",
-      "date": "25.12.2026",
-      "url": "https://portnews.ru/news/401348/"
-    },
-    {
-      "title": "Импорт овощей и фруктов в Красноярский край",
-      "src": "SeaNews",
-      "date": "25.12.2026",
-      "url": "https://seanews.ru/2026/12/25/ru-import-ovoshhej-i-fruktov-v-krasnojarskij-kraj/"
     },
     {
       "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
@@ -98,6 +86,18 @@ window.NEWS = {
       "src": "The Loadstar",
       "date": "24.12.2026",
       "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
+    },
+    {
+      "title": "How to keep freight moving in an outage: lessons from Expeditors",
+      "src": "The Loadstar",
+      "date": "24.12.2026",
+      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
+    },
+    {
+      "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
+      "src": "FreightWaves",
+      "date": "24.12.2026",
+      "url": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
     }
   ]
 };
