@@ -4,16 +4,16 @@ window.NEWS = {
   "updated": "26.12.2026",
   "items": [
     {
-      "title": "Отечественных судостроителей приглашают в деловую миссию «Шанхай судостроительный» в КНР",
+      "title": "Опубликован дайджест НТИ «Маринет 5.0» за III квартал 2026 года",
       "src": "PortNews",
-      "date": "25.12.2026",
-      "url": "https://portnews.ru/news/401324/"
+      "date": "26.12.2026",
+      "url": "https://portnews.ru/news/401373/"
     },
     {
-      "title": "Росморречфлот подвел итоги цифрового развития и отраслевого образования за 2026 год",
+      "title": "Опубликован отчет о технологическом суверенитете в сфере морских дронов",
       "src": "PortNews",
-      "date": "25.12.2026",
-      "url": "https://portnews.ru/news/401359/"
+      "date": "26.12.2026",
+      "url": "https://portnews.ru/news/401372/"
     },
     {
       "title": "В России пересмотрят нацпроект по развитию беспилотных авиационных систем",
@@ -26,6 +26,18 @@ window.NEWS = {
       "src": "РЖД-Партнер",
       "date": "25.12.2026",
       "url": "https://www.rzd-partner.ru/aviation/news/sertifikatsiyu-samoleta-ms-21-planiruyut-zavershit-v-iyule-2027-goda/"
+    },
+    {
+      "title": "Обеспечительный платеж: СПОТ блокирует деньги на полугодие",
+      "src": "Logirus",
+      "date": "25.12.2026",
+      "url": "https://logirus.ru/news/custom_and_ved/obespechitelnyy_platezh_spot_blokiruet_dengi_na_polugodie.html"
+    },
+    {
+      "title": "Дивидендная доходность у исторического максимума – но не от щедрости",
+      "src": "Logirus",
+      "date": "25.12.2026",
+      "url": "https://logirus.ru/news/infrastructure/dividendnaya_dokhodnost_u_istoricheskogo_maksimuma_no_ne_ot_shchedrosti.html"
     },
     {
       "title": "Аналитический дайджест SeaNews, 21-25 декабря 2026",
@@ -86,18 +98,6 @@ window.NEWS = {
       "src": "The Loadstar",
       "date": "24.12.2026",
       "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
-    },
-    {
-      "title": "How to keep freight moving in an outage: lessons from Expeditors",
-      "src": "The Loadstar",
-      "date": "24.12.2026",
-      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
-    },
-    {
-      "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
-      "src": "FreightWaves",
-      "date": "24.12.2026",
-      "url": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty"
     }
   ]
 };
