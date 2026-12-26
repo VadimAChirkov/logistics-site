@@ -4,6 +4,12 @@ window.NEWS = {
   "updated": "26.12.2026",
   "items": [
     {
+      "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
+      "src": "FreightWaves",
+      "date": "26.12.2026",
+      "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
+    },
+    {
       "title": "Опубликован дайджест НТИ «Маринет 5.0» за III квартал 2026 года",
       "src": "PortNews",
       "date": "26.12.2026",
@@ -26,18 +32,6 @@ window.NEWS = {
       "src": "РЖД-Партнер",
       "date": "25.12.2026",
       "url": "https://www.rzd-partner.ru/aviation/news/sertifikatsiyu-samoleta-ms-21-planiruyut-zavershit-v-iyule-2027-goda/"
-    },
-    {
-      "title": "Обеспечительный платеж: СПОТ блокирует деньги на полугодие",
-      "src": "Logirus",
-      "date": "25.12.2026",
-      "url": "https://logirus.ru/news/custom_and_ved/obespechitelnyy_platezh_spot_blokiruet_dengi_na_polugodie.html"
-    },
-    {
-      "title": "Дивидендная доходность у исторического максимума – но не от щедрости",
-      "src": "Logirus",
-      "date": "25.12.2026",
-      "url": "https://logirus.ru/news/infrastructure/dividendnaya_dokhodnost_u_istoricheskogo_maksimuma_no_ne_ot_shchedrosti.html"
     },
     {
       "title": "Аналитический дайджест SeaNews, 21-25 декабря 2026",
@@ -98,6 +92,12 @@ window.NEWS = {
       "src": "The Loadstar",
       "date": "24.12.2026",
       "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
+    },
+    {
+      "title": "How to keep freight moving in an outage: lessons from Expeditors",
+      "src": "The Loadstar",
+      "date": "24.12.2026",
+      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
     }
   ]
 };
