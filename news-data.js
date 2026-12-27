@@ -4,6 +4,24 @@ window.NEWS = {
   "updated": "27.12.2026",
   "items": [
     {
+      "title": "Ростовский зерновой терминал хочет взыскать с «Югагрохолдинга» 567 млн рублей неотработанного аванса",
+      "src": "PortNews",
+      "date": "27.12.2026",
+      "url": "https://portnews.ru/news/401377/"
+    },
+    {
+      "title": "Borderlands Mexico: US risks alienating key trade partners",
+      "src": "FreightWaves",
+      "date": "27.12.2026",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners"
+    },
+    {
+      "title": "Рынок морских дронов в России оценили в 8,29 млрд рублей: ИЦ «Маринет 5.0» представил его архитектуру",
+      "src": "PortNews",
+      "date": "27.12.2026",
+      "url": "https://portnews.ru/news/401376/"
+    },
+    {
       "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
       "src": "gCaptain",
       "date": "27.12.2026",
@@ -26,18 +44,6 @@ window.NEWS = {
       "src": "Logirus",
       "date": "26.12.2026",
       "url": "https://logirus.ru/news/transport/kamaz_predrekaet_rynku_tyazhelykh_gruzovikov_rost_kotorogo_pochti_ne_budet.html"
-    },
-    {
-      "title": "Опубликован дайджест НТИ «Маринет 5.0» за III квартал 2026 года",
-      "src": "PortNews",
-      "date": "26.12.2026",
-      "url": "https://portnews.ru/news/401373/"
-    },
-    {
-      "title": "Опубликован отчет о технологическом суверенитете в сфере морских дронов",
-      "src": "PortNews",
-      "date": "26.12.2026",
-      "url": "https://portnews.ru/news/401372/"
     },
     {
       "title": "В России пересмотрят нацпроект по развитию беспилотных авиационных систем",
@@ -82,22 +88,16 @@ window.NEWS = {
       "url": "https://seanews.ru/2026/12/25/ru-pervaja-partija-pshena-s-baltiki-v-kitaj/"
     },
     {
-      "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
-      "src": "FreightWaves",
+      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
+      "src": "Splash 247",
       "date": "24.12.2026",
-      "url": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments"
+      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/"
     },
     {
-      "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
-      "src": "The Loadstar",
+      "title": "Eldorado Drilling strikes deal for SFL semisub",
+      "src": "Splash 247",
       "date": "24.12.2026",
-      "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
-    },
-    {
-      "title": "How to keep freight moving in an outage: lessons from Expeditors",
-      "src": "The Loadstar",
-      "date": "24.12.2026",
-      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
+      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/"
     }
   ]
 };
