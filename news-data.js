@@ -1,13 +1,31 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "26.12.2026",
+  "updated": "27.12.2026",
   "items": [
+    {
+      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+      "src": "gCaptain",
+      "date": "27.12.2026",
+      "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/"
+    },
+    {
+      "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
+      "src": "gCaptain",
+      "date": "26.12.2026",
+      "url": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/"
+    },
     {
       "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
       "src": "FreightWaves",
       "date": "26.12.2026",
       "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
+    },
+    {
+      "title": "КАМАЗ предрекает рынку тяжелых грузовиков рост, которого почти не будет",
+      "src": "Logirus",
+      "date": "26.12.2026",
+      "url": "https://logirus.ru/news/transport/kamaz_predrekaet_rynku_tyazhelykh_gruzovikov_rost_kotorogo_pochti_ne_budet.html"
     },
     {
       "title": "Опубликован дайджест НТИ «Маринет 5.0» за III квартал 2026 года",
@@ -34,6 +52,12 @@ window.NEWS = {
       "url": "https://www.rzd-partner.ru/aviation/news/sertifikatsiyu-samoleta-ms-21-planiruyut-zavershit-v-iyule-2027-goda/"
     },
     {
+      "title": "Обеспечительный платеж: СПОТ блокирует деньги на полугодие",
+      "src": "Logirus",
+      "date": "25.12.2026",
+      "url": "https://logirus.ru/news/custom_and_ved/obespechitelnyy_platezh_spot_blokiruet_dengi_na_polugodie.html"
+    },
+    {
       "title": "Аналитический дайджест SeaNews, 21-25 декабря 2026",
       "src": "SeaNews",
       "date": "25.12.2026",
@@ -56,30 +80,6 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "25.12.2026",
       "url": "https://seanews.ru/2026/12/25/ru-pervaja-partija-pshena-s-baltiki-v-kitaj/"
-    },
-    {
-      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-      "src": "Splash 247",
-      "date": "24.12.2026",
-      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/"
-    },
-    {
-      "title": "Eldorado Drilling strikes deal for SFL semisub",
-      "src": "Splash 247",
-      "date": "24.12.2026",
-      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/"
-    },
-    {
-      "title": "Two Tankers Attacked Off Oman, UKMTO Says",
-      "src": "gCaptain",
-      "date": "24.12.2026",
-      "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/"
-    },
-    {
-      "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
-      "src": "gCaptain",
-      "date": "24.12.2026",
-      "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/"
     },
     {
       "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
