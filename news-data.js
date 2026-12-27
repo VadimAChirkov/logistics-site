@@ -4,6 +4,24 @@ window.NEWS = {
   "updated": "27.12.2026",
   "items": [
     {
+      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+      "src": "gCaptain",
+      "date": "27.12.2026",
+      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
+    },
+    {
+      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
+      "src": "gCaptain",
+      "date": "27.12.2026",
+      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
+    },
+    {
+      "title": "Автопарк буксует, зерно съезжает с асфальта",
+      "src": "Logirus",
+      "date": "27.12.2026",
+      "url": "https://logirus.ru/news/transport/avtopark_buksuet_zerno_sezzhaet_s_asfalta.html"
+    },
+    {
       "title": "Ростовский зерновой терминал хочет взыскать с «Югагрохолдинга» 567 млн рублей неотработанного аванса",
       "src": "PortNews",
       "date": "27.12.2026",
@@ -20,18 +38,6 @@ window.NEWS = {
       "src": "PortNews",
       "date": "27.12.2026",
       "url": "https://portnews.ru/news/401376/"
-    },
-    {
-      "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
-      "src": "gCaptain",
-      "date": "27.12.2026",
-      "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/"
-    },
-    {
-      "title": "Russian LNG Rushes To Make It To EU Before Looming Import Ban",
-      "src": "gCaptain",
-      "date": "26.12.2026",
-      "url": "https://gcaptain.com/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban/"
     },
     {
       "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
@@ -56,12 +62,6 @@ window.NEWS = {
       "src": "РЖД-Партнер",
       "date": "25.12.2026",
       "url": "https://www.rzd-partner.ru/aviation/news/sertifikatsiyu-samoleta-ms-21-planiruyut-zavershit-v-iyule-2027-goda/"
-    },
-    {
-      "title": "Обеспечительный платеж: СПОТ блокирует деньги на полугодие",
-      "src": "Logirus",
-      "date": "25.12.2026",
-      "url": "https://logirus.ru/news/custom_and_ved/obespechitelnyy_platezh_spot_blokiruet_dengi_na_polugodie.html"
     },
     {
       "title": "Аналитический дайджест SeaNews, 21-25 декабря 2026",
