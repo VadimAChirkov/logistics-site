@@ -1,19 +1,37 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "27.12.2026",
+  "updated": "28.12.2026",
   "items": [
+    {
+      "title": "Египетская клубника через Пулково",
+      "src": "SeaNews",
+      "date": "28.12.2026",
+      "url": "https://seanews.ru/2026/12/28/ru-egipetskaja-klubnika-cherez-pulkovo/"
+    },
+    {
+      "title": "МГТУ им. Баумана займется разработкой судовых пропульсивных комплексов на базе дизельных двигателей",
+      "src": "PortNews",
+      "date": "28.12.2026",
+      "url": "https://portnews.ru/news/401378/"
+    },
+    {
+      "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
+      "src": "gCaptain",
+      "date": "28.12.2026",
+      "url": "https://gcaptain.com/australia-sees-nuclear-sub-spending-surging-over-46-billion/"
+    },
+    {
+      "title": "Коробка вместо елки: 58% россиян встретят Новый год с курьером на пороге",
+      "src": "Logirus",
+      "date": "28.12.2026",
+      "url": "https://logirus.ru/news/e-commerce/korobka_vmesto_elki_58_rossiyan_vstretyat_novyy_god_s_kurerom_na_poroge.html"
+    },
     {
       "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
       "src": "gCaptain",
       "date": "27.12.2026",
       "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
-    },
-    {
-      "title": "Deadly Christmas Attacks on Shipping Push Gulf Maritime Crisis Past 250 Incidents",
-      "src": "gCaptain",
-      "date": "27.12.2026",
-      "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/"
     },
     {
       "title": "Автопарк буксует, зерно съезжает с асфальта",
@@ -34,34 +52,10 @@ window.NEWS = {
       "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners"
     },
     {
-      "title": "Рынок морских дронов в России оценили в 8,29 млрд рублей: ИЦ «Маринет 5.0» представил его архитектуру",
-      "src": "PortNews",
-      "date": "27.12.2026",
-      "url": "https://portnews.ru/news/401376/"
-    },
-    {
       "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
       "src": "FreightWaves",
       "date": "26.12.2026",
       "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
-    },
-    {
-      "title": "КАМАЗ предрекает рынку тяжелых грузовиков рост, которого почти не будет",
-      "src": "Logirus",
-      "date": "26.12.2026",
-      "url": "https://logirus.ru/news/transport/kamaz_predrekaet_rynku_tyazhelykh_gruzovikov_rost_kotorogo_pochti_ne_budet.html"
-    },
-    {
-      "title": "В России пересмотрят нацпроект по развитию беспилотных авиационных систем",
-      "src": "РЖД-Партнер",
-      "date": "25.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/v-rossii-peresmotryat-natsproekt-po-razvitiyu-bespilotnykh-aviatsionnykh-sistem/"
-    },
-    {
-      "title": "Сертификацию самолета МС-21 планируют завершить в июле 2027 года",
-      "src": "РЖД-Партнер",
-      "date": "25.12.2026",
-      "url": "https://www.rzd-partner.ru/aviation/news/sertifikatsiyu-samoleta-ms-21-planiruyut-zavershit-v-iyule-2027-goda/"
     },
     {
       "title": "Аналитический дайджест SeaNews, 21-25 декабря 2026",
@@ -82,12 +76,6 @@ window.NEWS = {
       "url": "https://www.infranews.ru/logistika/72592-murmanskij-balkernyj-terminal-perevalil-na-eksport-1-34-mln-tonn-kalijnyh-udobrenij-za-pervyj-god-raboty-s-gruzom/"
     },
     {
-      "title": "Первая партия пшена с Балтики в Китай",
-      "src": "SeaNews",
-      "date": "25.12.2026",
-      "url": "https://seanews.ru/2026/12/25/ru-pervaja-partija-pshena-s-baltiki-v-kitaj/"
-    },
-    {
       "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
       "src": "Splash 247",
       "date": "24.12.2026",
@@ -98,6 +86,18 @@ window.NEWS = {
       "src": "Splash 247",
       "date": "24.12.2026",
       "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/"
+    },
+    {
+      "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
+      "src": "The Loadstar",
+      "date": "24.12.2026",
+      "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
+    },
+    {
+      "title": "How to keep freight moving in an outage: lessons from Expeditors",
+      "src": "The Loadstar",
+      "date": "24.12.2026",
+      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
     }
   ]
 };
