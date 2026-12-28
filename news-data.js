@@ -4,88 +4,76 @@ window.NEWS = {
   "updated": "28.12.2026",
   "items": [
     {
-      "title": "Египетская клубника через Пулково",
-      "src": "SeaNews",
-      "date": "28.12.2026",
-      "url": "https://seanews.ru/2026/12/28/ru-egipetskaja-klubnika-cherez-pulkovo/"
-    },
-    {
-      "title": "МГТУ им. Баумана займется разработкой судовых пропульсивных комплексов на базе дизельных двигателей",
+      "title": "Росрыболовство примет участие в создании международной рабочей группы по сохранению богатств Каспия",
       "src": "PortNews",
       "date": "28.12.2026",
-      "url": "https://portnews.ru/news/401378/"
+      "url": "https://portnews.ru/news/401399/"
     },
     {
-      "title": "Australia Sees Nuclear Sub Spending Surging Over $46 Billion",
-      "src": "gCaptain",
+      "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
+      "src": "FreightWaves",
       "date": "28.12.2026",
-      "url": "https://gcaptain.com/australia-sees-nuclear-sub-spending-surging-over-46-billion/"
+      "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims"
     },
     {
-      "title": "Коробка вместо елки: 58% россиян встретят Новый год с курьером на пороге",
-      "src": "Logirus",
+      "title": "В Южно-Сахалинске отменят плату за парковку на новогодние праздники",
+      "src": "РЖД-Партнер",
       "date": "28.12.2026",
-      "url": "https://logirus.ru/news/e-commerce/korobka_vmesto_elki_58_rossiyan_vstretyat_novyy_god_s_kurerom_na_poroge.html"
+      "url": "https://www.rzd-partner.ru/auto/news/v-yuzhno-sakhalinske-otmenyat-platu-za-parkovku-na-novogodnie-prazdniki/"
     },
     {
-      "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
-      "src": "gCaptain",
-      "date": "27.12.2026",
-      "url": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/"
+      "title": "Перевозки грузов по сети РЖД в сообщении с Китаем достигли рекордных 178 млн тонн",
+      "src": "РЖД-Партнер",
+      "date": "28.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/perevozki-gruzov-po-seti-rzhd-v-soobshchenii-s-kitaem-dostigli-rekordnykh-178-mln-tonn/"
     },
     {
-      "title": "Автопарк буксует, зерно съезжает с асфальта",
-      "src": "Logirus",
-      "date": "27.12.2026",
-      "url": "https://logirus.ru/news/transport/avtopark_buksuet_zerno_sezzhaet_s_asfalta.html"
+      "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
+      "src": "FreightWaves",
+      "date": "28.12.2026",
+      "url": "https://www.freightwaves.com/news/13m-cargo-theft-case-reveals-how-crews-targeted-trucks-with-drivers-behind-the-wheel"
     },
     {
-      "title": "Ростовский зерновой терминал хочет взыскать с «Югагрохолдинга» 567 млн рублей неотработанного аванса",
+      "title": "Эффект интеграции национальных логистических платформ КНР и РК в цифрах",
+      "src": "InfraNews",
+      "date": "28.12.2026",
+      "url": "https://www.infranews.ru/novosti/72605-effekt-integratsii-natsionalnyh-logisticheskih-platform-knr-i-rk-v-tsifrah/"
+    },
+    {
+      "title": "В порту Дудинка (Красноярский край) с 31 декабря 2026 года ужесточаются ограничения по ледовому плаванию",
       "src": "PortNews",
-      "date": "27.12.2026",
-      "url": "https://portnews.ru/news/401377/"
+      "date": "28.12.2026",
+      "url": "https://portnews.ru/news/401398/"
     },
     {
-      "title": "Borderlands Mexico: US risks alienating key trade partners",
-      "src": "FreightWaves",
-      "date": "27.12.2026",
-      "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners"
+      "title": "Масштабная реформа железнодорожных тарифов в Казахстане. Дорожная карта",
+      "src": "InfraNews",
+      "date": "28.12.2026",
+      "url": "https://www.infranews.ru/novosti/72604-masshtabnaya-reforma-zheleznodorozhnyh-tarifov-v-kazahstane-dorozhnaya-karta/"
     },
     {
-      "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
-      "src": "FreightWaves",
-      "date": "26.12.2026",
-      "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse"
-    },
-    {
-      "title": "Аналитический дайджест SeaNews, 21-25 декабря 2026",
+      "title": "Назначения в ФТС",
       "src": "SeaNews",
-      "date": "25.12.2026",
-      "url": "https://seanews.ru/2026/12/25/ru-analiticheskij-dajdzhest-seanews-21-25-dekabrja-2026/"
+      "date": "28.12.2026",
+      "url": "https://seanews.ru/2026/12/28/ru-naznachenija-v-fts-12/"
     },
     {
-      "title": "Правительство одобрило увеличение льготного финансирования ТЛЦ «Артём» в Приморье",
-      "src": "InfraNews",
-      "date": "25.12.2026",
-      "url": "https://www.infranews.ru/logistika/72594-pravitelstvo-odobrilo-uvelichenie-lgotnogo-finansirovaniya-tlts-artyom-v-primore/"
+      "title": "42% складов build-to-suit будут за пределами двух столиц",
+      "src": "SeaNews",
+      "date": "28.12.2026",
+      "url": "https://seanews.ru/2026/12/28/ru-42-skladov-build-to-suit-budut-za-predelami-dvuh-stolic/"
     },
     {
-      "title": "Мурманский балкерный терминал перевалил на экспорт 1,34 млн тонн калийных удобрений за первый год работы с грузом",
-      "src": "InfraNews",
-      "date": "25.12.2026",
-      "url": "https://www.infranews.ru/logistika/72592-murmanskij-balkernyj-terminal-perevalil-na-eksport-1-34-mln-tonn-kalijnyh-udobrenij-za-pervyj-god-raboty-s-gruzom/"
+      "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
+      "src": "gCaptain",
+      "date": "28.12.2026",
+      "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
     },
     {
-      "title": "Yinson adds fourth Brazilian FPSO project with $3.6bn win",
-      "src": "Splash 247",
-      "date": "24.12.2026",
-      "url": "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/"
-    },
-    {
-      "title": "Eldorado Drilling strikes deal for SFL semisub",
-      "src": "Splash 247",
-      "date": "24.12.2026",
-      "url": "https://splash247.com/eldorado-drilling-strikes-deal-for-sfl-semisub/"
+      "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
+      "src": "gCaptain",
+      "date": "28.12.2026",
+      "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/"
     },
     {
       "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
