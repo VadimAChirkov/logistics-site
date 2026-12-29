@@ -4,28 +4,64 @@ window.NEWS = {
   "updated": "29.12.2026",
   "items": [
     {
-      "title": "SONAR PPI Falls to 71 as Holiday Shutdown Pushes Spot Rates to Record High",
+      "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
       "src": "FreightWaves",
       "date": "29.12.2026",
-      "url": "https://www.freightwaves.com/news/ppi-drops-to-71"
+      "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard"
     },
     {
-      "title": "Стоимость услуг ледовых советников Северо-Западного филиала «Росморпорта» изменятся с 1 января 2027 года",
-      "src": "PortNews",
+      "title": "Two LNG Tankers Divert Away From Florida Straits After U.S. Strikes on Cuba",
+      "src": "gCaptain",
       "date": "29.12.2026",
-      "url": "https://portnews.ru/news/401436/"
+      "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/"
     },
     {
-      "title": "CDL crackdowns target truckers from Texas to Ontario",
+      "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+      "src": "gCaptain",
+      "date": "29.12.2026",
+      "url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/"
+    },
+    {
+      "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
       "src": "FreightWaves",
       "date": "29.12.2026",
-      "url": "https://www.freightwaves.com/news/cdl-crackdowns-target-truckers-from-texas-to-ontario"
+      "url": "https://www.freightwaves.com/news/faa-fines-freighter-operator-21-air-for-lax-drug-and-alcohol-testing"
     },
     {
-      "title": "Тарифы на разъездные и буксирные услуги Росморпорта в портах Ванино и Советская Гавань изменятся с 5 января 2027 года",
+      "title": "PIL adds to Hudong-Zhonghua newbuild series",
+      "src": "Splash 247",
+      "date": "29.12.2026",
+      "url": "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/"
+    },
+    {
+      "title": "Samudera extends newbuild push with Japanese boxship deal",
+      "src": "Splash 247",
+      "date": "29.12.2026",
+      "url": "https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/"
+    },
+    {
+      "title": "Тариф на бункеровку судов питьевой водой в порту Усть-Луга изменится с 1 января 2027 года",
       "src": "PortNews",
       "date": "29.12.2026",
-      "url": "https://portnews.ru/news/401434/"
+      "url": "https://portnews.ru/news/401439/"
+    },
+    {
+      "title": "На Камчатке после вмешательства прокуратуры 69 работникам порта проиндексировали зарплату на 5,5%",
+      "src": "PortNews",
+      "date": "29.12.2026",
+      "url": "https://portnews.ru/news/401438/"
+    },
+    {
+      "title": "В Москве на новогодние праздники отменят плату за уличные парковки",
+      "src": "РЖД-Партнер",
+      "date": "29.12.2026",
+      "url": "https://www.rzd-partner.ru/auto/news/v-moskve-na-novogodnie-prazdniki-otmenyat-platu-za-ulichnye-parkovki/"
+    },
+    {
+      "title": "В Петербурге продлили навигацию маломерных судов до апреля 2027 года",
+      "src": "РЖД-Партнер",
+      "date": "29.12.2026",
+      "url": "https://www.rzd-partner.ru/wate-transport/news/v-peterburge-prodlili-navigatsiyu-malomernykh-sudov-do-aprelya-2027-goda/"
     },
     {
       "title": "В Таджикистане построят новые железнодорожные грузовые терминалы в Душанбе, Худжане и Бохтаре",
@@ -58,34 +94,10 @@ window.NEWS = {
       "url": "https://seanews.ru/2026/12/29/ru-tovarooborot-rossija-gruzija-v-janvare-nojabre-2026-goda/"
     },
     {
-      "title": "Russia Sends LNG Tanker on Risky Midwinter Arctic Crossing as EU Import Ban Looms",
-      "src": "gCaptain",
-      "date": "29.12.2026",
-      "url": "https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/"
-    },
-    {
       "title": "How shipping lines turned global disruption into pricing power",
       "src": "The Loadstar",
       "date": "29.12.2026",
       "url": "https://theloadstar.com/how-shipping-lines-turned-global-disruption-into-pricing-power/"
-    },
-    {
-      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-      "src": "gCaptain",
-      "date": "29.12.2026",
-      "url": "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/"
-    },
-    {
-      "title": "Norway’s Eitzen hands shipping reins to next generation",
-      "src": "Splash 247",
-      "date": "28.12.2026",
-      "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/"
-    },
-    {
-      "title": "Top Ships cashes in on sole suezmax",
-      "src": "Splash 247",
-      "date": "28.12.2026",
-      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
     }
   ]
 };
