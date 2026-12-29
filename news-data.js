@@ -1,19 +1,61 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "28.12.2026",
+  "updated": "29.12.2026",
   "items": [
+    {
+      "title": "U.S. Destroys Another Iranian Mine-Laying Drone Days After Trump Administration Dismisses Hormuz Mine Threat",
+      "src": "gCaptain",
+      "date": "28.12.2026",
+      "url": "https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/"
+    },
+    {
+      "title": "TIA asks for more time on broker transparency comments",
+      "src": "FreightWaves",
+      "date": "28.12.2026",
+      "url": "https://www.freightwaves.com/news/tia-asks-for-more-time-on-broker-transparency-comments"
+    },
+    {
+      "title": "Склады уходят в глубинку: регионы забирают 42% build-to-suit",
+      "src": "Logirus",
+      "date": "29.12.2026",
+      "url": "https://logirus.ru/news/infrastructure/sklady_ukhodyat_v_glubinku_regiony_zabirayut_42_build-to-suit.html"
+    },
+    {
+      "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes",
+      "src": "gCaptain",
+      "date": "28.12.2026",
+      "url": "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/"
+    },
+    {
+      "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
+      "src": "FreightWaves",
+      "date": "28.12.2026",
+      "url": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states"
+    },
+    {
+      "title": "Norway’s Eitzen hands shipping reins to next generation",
+      "src": "Splash 247",
+      "date": "28.12.2026",
+      "url": "https://splash247.com/norways-eitzen-hands-shipping-reins-to-next-generation/"
+    },
+    {
+      "title": "Top Ships cashes in on sole suezmax",
+      "src": "Splash 247",
+      "date": "28.12.2026",
+      "url": "https://splash247.com/top-ships-cashes-in-on-sole-suezmax/"
+    },
+    {
+      "title": "В порту Астрахань с 1 января 2027 года ограничат ледовое плавание для судов без ледовых усилений",
+      "src": "PortNews",
+      "date": "28.12.2026",
+      "url": "https://portnews.ru/news/401400/"
+    },
     {
       "title": "Росрыболовство примет участие в создании международной рабочей группы по сохранению богатств Каспия",
       "src": "PortNews",
       "date": "28.12.2026",
       "url": "https://portnews.ru/news/401399/"
-    },
-    {
-      "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
-      "src": "FreightWaves",
-      "date": "28.12.2026",
-      "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims"
     },
     {
       "title": "В Южно-Сахалинске отменят плату за парковку на новогодние праздники",
@@ -28,22 +70,16 @@ window.NEWS = {
       "url": "https://www.rzd-partner.ru/zhd-transport/news/perevozki-gruzov-po-seti-rzhd-v-soobshchenii-s-kitaem-dostigli-rekordnykh-178-mln-tonn/"
     },
     {
-      "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
-      "src": "FreightWaves",
+      "title": "Продавец работает на площадку: 43-90% чека уходит на комиссии, доставку и возвраты",
+      "src": "Logirus",
       "date": "28.12.2026",
-      "url": "https://www.freightwaves.com/news/13m-cargo-theft-case-reveals-how-crews-targeted-trucks-with-drivers-behind-the-wheel"
+      "url": "https://logirus.ru/news/e-commerce/prodavets_rabotaet_na_ploshchadku_43-90_cheka_ukhodit_na_komissii_dostavku_i_vozvraty.html"
     },
     {
       "title": "Эффект интеграции национальных логистических платформ КНР и РК в цифрах",
       "src": "InfraNews",
       "date": "28.12.2026",
       "url": "https://www.infranews.ru/novosti/72605-effekt-integratsii-natsionalnyh-logisticheskih-platform-knr-i-rk-v-tsifrah/"
-    },
-    {
-      "title": "В порту Дудинка (Красноярский край) с 31 декабря 2026 года ужесточаются ограничения по ледовому плаванию",
-      "src": "PortNews",
-      "date": "28.12.2026",
-      "url": "https://portnews.ru/news/401398/"
     },
     {
       "title": "Масштабная реформа железнодорожных тарифов в Казахстане. Дорожная карта",
@@ -62,30 +98,6 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "28.12.2026",
       "url": "https://seanews.ru/2026/12/28/ru-42-skladov-build-to-suit-budut-za-predelami-dvuh-stolic/"
-    },
-    {
-      "title": "Russian LNG Tankers Race to Beat EU Ban as Yamal Fleet Faces Insurance Disruption",
-      "src": "gCaptain",
-      "date": "28.12.2026",
-      "url": "https://gcaptain.com/russian-lng-tankers-race-to-beat-eu-ban-as-yamal-fleet-faces-insurance-disruption/"
-    },
-    {
-      "title": "US Launches ‘Precision Strike’ On Cuba in Dramatic Escalation",
-      "src": "gCaptain",
-      "date": "28.12.2026",
-      "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/"
-    },
-    {
-      "title": "Year in Brief | The Good, The Bad and The Ugly of 2026",
-      "src": "The Loadstar",
-      "date": "24.12.2026",
-      "url": "https://theloadstar.com/year-in-brief-the-good-the-bad-and-the-ugly-of-2026/"
-    },
-    {
-      "title": "How to keep freight moving in an outage: lessons from Expeditors",
-      "src": "The Loadstar",
-      "date": "24.12.2026",
-      "url": "https://theloadstar.com/how-to-keep-freight-moving-in-an-outage-lessons-from-expeditors/"
     }
   ]
 };
