@@ -7,6 +7,10 @@ import datetime as dt
 from decimal import Decimal, ROUND_HALF_UP
 import json
 import urllib.request
+import urllib.error
+from urllib.parse import urlsplit
+import ipaddress
+import socket
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from tempfile import NamedTemporaryFile
@@ -15,13 +19,55 @@ SITE = Path(__file__).resolve().parent
 CODES = ["USD", "EUR", "CNY", "AED"]
 EN_NAMES = {"USD": "US Dollar", "EUR": "Euro", "CNY": "Chinese Yuan", "AED": "UAE Dirham"}
 URL_DAILY = "https://www.cbr.ru/scripts/XML_daily.asp"
+MAX_BYTES = 1 * 1024 * 1024   # максимум на ответ ЦБ (1 МБ)
+
+
+
+
+def _host_blocked(host):
+    """True, если host — loopback/private/link-local/reserved или резолвится только в такие адреса."""
+    if not host:
+        return True
+    h = str(host).strip().lower().rstrip(".")
+    if h in ("localhost", "localhost.localdomain", "ip6-localhost", "ip6-loopback"):
+        return True
+    try:
+        ip = ipaddress.ip_address(h)
+        return (ip.is_loopback or ip.is_private or ip.is_link_local
+                or ip.is_reserved or ip.is_unspecified or ip.is_multicast)
+    except ValueError:
+        pass
+    try:
+        for info in socket.getaddrinfo(h, None, proto=socket.IPPROTO_TCP):
+            ip = ipaddress.ip_address(info[4][0])
+            if (ip.is_loopback or ip.is_private or ip.is_link_local
+                    or ip.is_reserved or ip.is_unspecified or ip.is_multicast):
+                return True
+    except socket.gaierror:
+        return True  # не резолвится — не доверяем
+    return False
+
+
+class _SafeRedirect(urllib.request.HTTPRedirectHandler):
+    """Валидирует каждый редирект ДО перехода: только http(s), не на локальные/приватные хосты."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        u = urlsplit(newurl)
+        if u.scheme not in ("http", "https"):
+            raise urllib.error.URLError("Blocked redirect to non-http(s) scheme")
+        if _host_blocked(u.hostname):
+            raise urllib.error.URLError("Blocked redirect to local/private host")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
 def fetch(date_str=None):
     url = URL_DAILY + (("?date_req=" + date_str) if date_str else "")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (currency-fetch)"})
-    with urllib.request.urlopen(req, timeout=25) as resp:
-        return resp.read()  # XML declaration supplies the encoding.
+    opener = urllib.request.build_opener(_SafeRedirect)
+    with opener.open(req, timeout=25) as resp:
+        data = resp.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            raise ValueError("CBR XML too large")
+        return data  # XML declaration supplies the encoding.
 
 
 def parse(xml_text):

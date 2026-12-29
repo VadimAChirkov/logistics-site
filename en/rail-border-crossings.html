@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' https://mc.yandex.ru; font-src 'self'; connect-src 'self' https://mc.yandex.ru https://yastatic.net https://formspree.io; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Three tracks from China: rail border crossings</title>
   <meta name="description" content="A breakdown of China's three rail corridors into Russia: Zabaikalsk (28 to 39 Mt), Dostyk & Altynkol (18 and 11 Mt), Naushki. Times, rates and delay factors.">
@@ -27,20 +29,7 @@
   <link rel="alternate" hreflang="ru" href="https://chirkov-logistics.ru/rail-border-crossings.html">
   <link rel="alternate" hreflang="en" href="https://chirkov-logistics.ru/en/rail-border-crossings.html">
   <link rel="stylesheet" href="../style.css">
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-      m[i].l=1*new Date();
-      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114146146', 'ym');
-
-    ym(114146146, 'init', {webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/114146146" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://chirkov-logistics.ru/en/index.html"},{"@type":"ListItem","position":2,"name":"Author's articles","item":"https://chirkov-logistics.ru/en/articles.html"},{"@type":"ListItem","position":3,"name":"Three tracks from China, or where China enters","item":"https://chirkov-logistics.ru/en/rail-border-crossings.html"}]}
 </script>
 <script type="application/ld+json">
@@ -146,7 +135,7 @@
 <li><a href="https://bizmedia.kz/2026-11-19-na-8-vyrosli-kontejnernye-perevozki-kazahstana-za-10-mesyaczev/" target="_blank" rel="noopener noreferrer">Bizmedia.kz &#x2014; &#x201C;Kazakhstan container traffic up 8% over 10 months&#x201D;, 19.11.2026</a></li>
 <li><a href="https://news.rambler.ru/world/57269649-mongoliya-gotova-rasshiryat-tranzit-v-ramkah-koridora-rossiya-mongoliya-kitay/" target="_blank" rel="noopener noreferrer">Rambler/News &#x2014; &#x201C;Mongolia ready to expand transit within the Russia&#x2013;Mongolia&#x2013;China corridor&#x201D;, 2026</a></li>
 <li><a href="https://rusholdlogistic.ru/blog/alashankou-ili-horgos-kakoy-perehod-vybrat" target="_blank" rel="noopener noreferrer">RushHold Logistic &#x2014; &#x201C;Alashankou or Khorgos: which rail crossing to choose&#x201D;, 2026</a></li>
-<li><a href="http://eastlogistics.ru/stati/zhd-dostavka-iz-kitaya-v-rossiyu-v-2026-godu-marshruty-sroki-i-osobennosti-perevozki/" target="_blank" rel="noopener noreferrer">EastLogistics &#x2014; &#x201C;Rail delivery from China to Russia in 2026: routes and times&#x201D;, 2026</a></li>
+<li><a href="https://eastlogistics.ru/stati/zhd-dostavka-iz-kitaya-v-rossiyu-v-2026-godu-marshruty-sroki-i-osobennosti-perevozki/" target="_blank" rel="noopener noreferrer">EastLogistics &#x2014; &#x201C;Rail delivery from China to Russia in 2026: routes and times&#x201D;, 2026</a></li>
 <li><a href="https://whiteroute.ru/blog/dostavka-gruzov-iz-kitaya-v-rossiyu-konteynerami/" target="_blank" rel="noopener noreferrer">WhiteRoute &#x2014; &#x201C;Container delivery from China to Russia: times 2026&#x201D;, 2026</a></li>
 </ul>
     </article>
@@ -157,12 +146,15 @@
  <div><strong>About the site</strong><a href="about.html">About the author</a><a href="contact.html">Contact</a><a href="admin-news.html">Information from the site administrator</a></div>
  <div class="cl-footer-original">
     © <span id="current-year"></span> International Logistics and Foreign Trade · materials for industry professionals
-    <br><a href="literature.html">References and sources</a> · <a href="disclaimer.html">Legal information</a> · <a href="contributors.html">Contributors</a>
+    <br><a href="literature.html">References and sources</a> · <a href="disclaimer.html">Legal information</a> · <a href="privacy.html">Privacy policy</a> · <a href="#" class="cl-consent-settings">Privacy settings</a> · <a href="contributors.html">Contributors</a>
   </div>
  </div></footer>
 
 <dialog id="cl-search-dialog" aria-labelledby="cl-search-title"><div class="cl-search-panel"><div class="cl-dialog-head"><h2 id="cl-search-title">Search the site</h2><button class="cl-button" id="cl-close-search" type="button" aria-label="Close">×</button></div><div id="cl-search-mount"></div></div></dialog>
   <script src="../script.js"></script>
 <script src="../interior-v2.js"></script>
+
+<script src="../analytics.js"></script>
+<script src="../consent.js"></script>
 </body>
 </html>

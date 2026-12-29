@@ -2,6 +2,8 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' https://mc.yandex.ru; font-src 'self'; connect-src 'self' https://mc.yandex.ru https://yastatic.net https://formspree.io; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Нетарифное регулирование в ЕАЭС — Международная логистика</title>
   <meta name="description" content="Нетарифное регулирование в ЕАЭС: запреты и ограничения, лицензирование, технические регламенты ТС/ЕАЭС, знак ЕАС, санитарно-ветеринарно-фитосанитарные меры.">
@@ -27,20 +29,7 @@
   <meta name="twitter:title" content="Нетарифное регулирование в ЕАЭС — Международная логистика">
   <meta name="twitter:description" content="Нетарифное регулирование внешней торговли в ЕАЭС: запреты и ограничения, лицензирование, технические регламенты ТС/ЕАЭС (полный список), знак ЕАС.">
   <link rel="stylesheet" href="style.css">
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-      m[i].l=1*new Date();
-      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114146146', 'ym');
-
-    ym(114146146, 'init', {webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/114146146" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://chirkov-logistics.ru/index.html"}, {"@type": "ListItem", "position": 2, "name": "Таможенное оформление", "item": "https://chirkov-logistics.ru/customs-clearance.html"}, {"@type": "ListItem", "position": 3, "name": "Нетарифное регулирование", "item": "https://chirkov-logistics.ru/non-tariff-regulation.html"}]}
 </script>
 <script type="application/ld+json">
@@ -211,12 +200,15 @@
  <div><strong>О ресурсе</strong><a href="about.html">Об авторе</a><a href="contact.html">Связаться</a><a href="admin-news.html">Информация от администратора сайта</a></div>
  <div class="cl-footer-original">
     © <span id="current-year"></span> Международная логистика и ВЭД · материалы для профессионалов отрасли
-    <br><a href="literature.html">Литература и источники</a> · <a href="disclaimer.html">Правовая информация</a> · <a href="contributors.html">Рецензенты</a>
+    <br><a href="literature.html">Литература и источники</a> · <a href="disclaimer.html">Правовая информация</a> · <a href="privacy.html">Политика конфиденциальности</a> · <a href="#" class="cl-consent-settings">Настройки конфиденциальности</a> · <a href="contributors.html">Рецензенты</a>
   </div>
  </div></footer>
 
 <dialog id="cl-search-dialog" aria-labelledby="cl-search-title"><div class="cl-search-panel"><div class="cl-dialog-head"><h2 id="cl-search-title">Поиск по материалам</h2><button class="cl-button" id="cl-close-search" type="button" aria-label="Закрыть">×</button></div><div id="cl-search-mount"></div></div></dialog>
   <script src="script.js"></script>
 <script src="interior-v2.js"></script>
+
+<script src="analytics.js"></script>
+<script src="consent.js"></script>
 </body>
 </html>

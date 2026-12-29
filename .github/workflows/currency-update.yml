@@ -6,30 +6,46 @@ on:
     - cron: '30 14 * * *'
   workflow_dispatch: {}
 
+# Минимальные разрешения: contents (push) + issues (уведомление о сбое).
 permissions:
   contents: write
+  issues: write
+
+# Сериализация запусков — защита от гонок.
+concurrency:
+  group: auto-commit
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - name: Setup Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: '3.12'
 
       - name: Fetch CBR rates and regenerate currency-data.js
         run: python3 currency_fetch.py
 
-      - name: Commit & push
+      - name: Verify only expected files changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          if ! git diff --quiet currency-data.js; then
-            git add currency-data.js
-            git commit -m "Автообновление курсов валют ЦБ РФ"
-            git push
-          else
-            echo "No change — nothing to commit"
+          UNEXPECTED=$(git status --porcelain | cut -c4- | grep -vE '^(currency-data\.js)$' || true)
+          if [ -n "$UNEXPECTED" ]; then
+            echo "::error::Изменены неожиданные файлы: $UNEXPECTED"
+            exit 1
           fi
+
+      - name: Commit & push (retry on conflict)
+        run: bash .github/scripts/commit_and_push.sh currency-data.js "Автообновление курсов валют ЦБ РФ" currency
+
+      - name: Notify failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/notify_failure.py

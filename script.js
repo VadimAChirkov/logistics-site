@@ -11,7 +11,7 @@ window.L10N = (function () {
     voiceFailed: 'Voice search failed. Try again or type your query.',
     voiceDenied: 'Microphone access denied. Use text search or allow access.',
     voiceNoSpeech: 'No speech detected. Try again.', searchLoading: 'Loading search index…', searchCount: 'Found: ',
-    voicePrivacy: 'Recognition may use your browser’s online speech service.',
+    voicePrivacy: 'Voice search uses your browser’s speech recognition capabilities. Depending on your browser, audio data may be transmitted to its speech recognition service. This website does not record or store audio files.',
     formThanks: 'Thank you! Your message has been sent.',
     formEmpty: 'Please write a message.',
     formBadEmail: 'Please enter a valid email.',
@@ -28,7 +28,7 @@ window.L10N = (function () {
     voiceFailed: 'Ошибка голосового поиска. Повторите попытку или введите запрос.',
     voiceDenied: 'Доступ к микрофону запрещён. Введите запрос или разрешите доступ.',
     voiceNoSpeech: 'Речь не распознана. Попробуйте ещё раз.', searchLoading: 'Загрузка поискового индекса…', searchCount: 'Найдено: ',
-    voicePrivacy: 'Для распознавания браузер может использовать свой онлайн-сервис.',
+    voicePrivacy: 'Голосовой поиск использует возможности вашего браузера. В зависимости от браузера аудиоданные могут передаваться его сервису распознавания речи. Сам сайт не записывает и не хранит аудиофайлы.',
     formThanks: 'Спасибо! Сообщение отправлено.',
     formEmpty: 'Напишите сообщение.',
     formBadEmail: 'Укажите корректный email.',
@@ -52,7 +52,7 @@ window.L10N = (function () {
   btn.className = 'nav-toggle';
   btn.setAttribute('aria-label', label);
   btn.setAttribute('aria-expanded', 'false');
-  btn.innerHTML = '<span></span><span></span><span></span>';
+  for (var i = 0; i < 3; i++) { btn.appendChild(document.createElement('span')); }
   headerInner.insertBefore(btn, nav);
 
   btn.addEventListener('click', function () {
@@ -122,22 +122,54 @@ window.L10N = (function () {
 
   var wrap = document.createElement('div');
   wrap.className = 'site-search';
-  wrap.innerHTML = '<div class="site-search-box">' +
-                   '<input type="search" id="site-search-input" placeholder="' + S.searchPlaceholder + '" autocomplete="off" aria-label="' + S.searchAria + '">' +
-                   '<button type="button" id="site-search-mic" class="site-search-mic" title="' + S.voiceTitle + '" aria-label="' + S.voiceTitle + '">🎤</button>' +
-                   '</div>' +
-                   '<div id="site-search-status" class="site-search-status" role="status" aria-live="polite"></div>' +
-                   '<div id="site-voice-status" class="site-search-status" role="status" aria-live="polite"></div>' +
-                   '<div id="site-search-results" class="site-search-results" hidden></div>';
+
+  var box = document.createElement('div');
+  box.className = 'site-search-box';
+
+  var input = document.createElement('input');
+  input.type = 'search';
+  input.id = 'site-search-input';
+  input.className = 'ym-disable-keys';
+  input.placeholder = S.searchPlaceholder;
+  input.autocomplete = 'off';
+  input.maxLength = 200;
+  input.setAttribute('aria-label', S.searchAria);
+
+  var mic = document.createElement('button');
+  mic.type = 'button';
+  mic.id = 'site-search-mic';
+  mic.className = 'site-search-mic';
+  mic.title = S.voiceTitle;
+  mic.setAttribute('aria-label', S.voiceTitle);
+  mic.textContent = '🎤';
+
+  box.appendChild(input);
+  box.appendChild(mic);
+
+  var status = document.createElement('div');
+  status.id = 'site-search-status';
+  status.className = 'site-search-status';
+  status.setAttribute('role', 'status');
+  status.setAttribute('aria-live', 'polite');
+
+  var voiceStatus = document.createElement('div');
+  voiceStatus.id = 'site-voice-status';
+  voiceStatus.className = 'site-search-status';
+  voiceStatus.setAttribute('role', 'status');
+  voiceStatus.setAttribute('aria-live', 'polite');
+
+  var results = document.createElement('div');
+  results.id = 'site-search-results';
+  results.className = 'site-search-results ym-hide-content';
+  results.hidden = true;
+
+  wrap.appendChild(box);
+  wrap.appendChild(status);
+  wrap.appendChild(voiceStatus);
+  wrap.appendChild(results);
   (document.getElementById('cl-search-mount') || header).appendChild(wrap);
 
-  var input = document.getElementById('site-search-input');
-  var results = document.getElementById('site-search-results');
-  var mic = document.getElementById('site-search-mic');
   if (!input || !results) return;
-
-  var status = document.getElementById('site-search-status');
-  var voiceStatus = document.getElementById('site-voice-status');
   var dialog = wrap.closest('dialog');
   function norm(s) {
     return (s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
@@ -157,7 +189,18 @@ window.L10N = (function () {
     var hits = [];
     for (var i = 0; i < INDEX.length; i++) {
       var item = INDEX[i], title = item.title, hay = item.hay;
-      if (!terms.every(function (term) { return hay.includes(term); })) continue;
+      if (!terms.every(function (term) {
+      if (hay.includes(term)) return true;
+      if (term.length < 5) return false;
+      var ws = hay.split(' ');
+      for (var wi = 0; wi < ws.length; wi++) {
+        var w = ws[wi];
+        if (w.length < 5) continue;
+        var n = Math.min(w.length, term.length);
+        if (Math.abs(w.length - term.length) <= 2 && w.slice(0, n - 1) === term.slice(0, n - 1)) return true;
+      }
+      return false;
+    })) continue;
       var score = title.includes(q) ? 3 : terms.every(function (term) { return title.includes(term); }) ? 2 : hay.includes(q) ? 1 : 0;
       try {
         var url = new URL(item.u, location.href);
@@ -278,14 +321,28 @@ window.L10N = (function () {
   // Компактная строка индексов под шапкой (вверху справа)
   var strip = document.getElementById('indices-strip');
   if (strip && !document.body.classList.contains('cl-home') && M.indices && M.indices.length) {
-    var parts = [];
+    var frag = document.createDocumentFragment();
     for (var s = 0; s < M.indices.length; s++) {
       var x = M.indices[s];
-      var xc = x.down ? 'scfi-delta-down' : 'scfi-delta-up';
-      parts.push('<span class="idx-item"><strong>' + x.name + '</strong> ' + x.value +
-        ' <span class="' + xc + '">' + x.shortChange + '</span></span>');
+      if (s > 0) {
+        var sep = document.createElement('span');
+        sep.className = 'idx-sep';
+        sep.textContent = '·';
+        frag.appendChild(sep);
+      }
+      var item = document.createElement('span');
+      item.className = 'idx-item';
+      var strong = document.createElement('strong');
+      strong.textContent = x.name;
+      item.appendChild(strong);
+      item.appendChild(document.createTextNode(' ' + x.value + ' '));
+      var delta = document.createElement('span');
+      delta.className = x.down ? 'scfi-delta-down' : 'scfi-delta-up';
+      delta.textContent = x.shortChange;
+      item.appendChild(delta);
+      frag.appendChild(item);
     }
-    strip.innerHTML = parts.join('<span class="idx-sep">·</span>');
+    strip.replaceChildren(frag);
   }
 
   // Рыночные индексы (таблица)
@@ -293,18 +350,49 @@ window.L10N = (function () {
   if (idxBox && M.indices && M.indices.length) {
     var S = window.L10N || {};
     var hd = S.idxHeaders || ['Индекс', 'Значение', 'Изменение', 'На дату'];
-    var rows = '';
+    var table = document.createElement('table');
+    var thead = document.createElement('thead');
+    var htr = document.createElement('tr');
+    for (var hi = 0; hi < hd.length; hi++) {
+      var th = document.createElement('th');
+      th.textContent = hd[hi];
+      htr.appendChild(th);
+    }
+    thead.appendChild(htr);
+    table.appendChild(thead);
+    var tbody = document.createElement('tbody');
     for (var i = 0; i < M.indices.length; i++) {
       var d = M.indices[i];
-      var cls = d.down ? 'scfi-delta-down' : 'scfi-delta-up';
-      rows += '<tr>' +
-        '<td><strong>' + d.name + '</strong><br><span class="scfi-meta">' + d.full + '</span></td>' +
-        '<td><strong>' + d.value + '</strong> <span class="scfi-meta">' + d.unit + '</span></td>' +
-        '<td class="' + cls + '">' + d.change + '</td>' +
-        '<td class="scfi-meta">' + d.date + '</td>' +
-        '</tr>';
+      var tr = document.createElement('tr');
+      var td1 = document.createElement('td');
+      var strongName = document.createElement('strong');
+      strongName.textContent = d.name;
+      td1.appendChild(strongName);
+      td1.appendChild(document.createElement('br'));
+      var metaFull = document.createElement('span');
+      metaFull.className = 'scfi-meta';
+      metaFull.textContent = d.full;
+      td1.appendChild(metaFull);
+      var td2 = document.createElement('td');
+      var strongValue = document.createElement('strong');
+      strongValue.textContent = d.value;
+      td2.appendChild(strongValue);
+      td2.appendChild(document.createTextNode(' '));
+      var metaUnit = document.createElement('span');
+      metaUnit.className = 'scfi-meta';
+      metaUnit.textContent = d.unit;
+      td2.appendChild(metaUnit);
+      var td3 = document.createElement('td');
+      td3.className = d.down ? 'scfi-delta-down' : 'scfi-delta-up';
+      td3.textContent = d.change;
+      var td4 = document.createElement('td');
+      td4.className = 'scfi-meta';
+      td4.textContent = d.date;
+      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); tr.appendChild(td4);
+      tbody.appendChild(tr);
     }
-    idxBox.innerHTML = '<table><thead><tr><th>' + hd[0] + '</th><th>' + hd[1] + '</th><th>' + hd[2] + '</th><th>' + hd[3] + '</th></tr></thead><tbody>' + rows + '</tbody></table>';
+    table.appendChild(tbody);
+    idxBox.replaceChildren(table);
   }
   var updEl = document.getElementById('market-updated');
   if (updEl) updEl.textContent = M.updated;
@@ -316,16 +404,29 @@ window.L10N = (function () {
   var C = window.CURRENCY;
   if (!strip || document.body.classList.contains('cl-home') || !C || !C.rates || !C.rates.length) return;
   var en = document.documentElement.lang === 'en';
-  var parts = [];
-  for (var i = 0; i < C.rates.length; i++) {
-    var r = C.rates[i];
-    var cls = r.up ? 'scfi-delta-up' : 'scfi-delta-down';
-    var nm = en ? r.nameEn : r.nameRu;
-    parts.push('<span class="idx-item" title="' + nm + '"><strong>' + r.code + '</strong> ' + r.value + ' &#8381; <span class="' + cls + '">' + r.change + '</span></span>');
-  }
   var fx = document.createElement('span');
   fx.className = 'fx-strip';
-  fx.innerHTML = parts.join('<span class="idx-sep">·</span>');
+  for (var i = 0; i < C.rates.length; i++) {
+    var r = C.rates[i];
+    if (i > 0) {
+      var sep = document.createElement('span');
+      sep.className = 'idx-sep';
+      sep.textContent = '·';
+      fx.appendChild(sep);
+    }
+    var item = document.createElement('span');
+    item.className = 'idx-item';
+    item.title = en ? r.nameEn : r.nameRu;
+    var strong = document.createElement('strong');
+    strong.textContent = r.code;
+    item.appendChild(strong);
+    item.appendChild(document.createTextNode(' ' + r.value + ' ₽ '));
+    var delta = document.createElement('span');
+    delta.className = r.up ? 'scfi-delta-up' : 'scfi-delta-down';
+    delta.textContent = r.change;
+    item.appendChild(delta);
+    fx.appendChild(item);
+  }
   strip.appendChild(fx);
 })();
 
@@ -340,7 +441,7 @@ window.L10N = (function () {
       var n = newsData.items[j];
       try {
         var url = new URL(n.url);
-        if (!/^https?:$/.test(url.protocol)) continue;
+        if (!/^https?:$/.test(url.protocol) || !url.hostname) continue;
         var li = document.createElement('li');
         var a = document.createElement('a');
         a.href = url.href; a.target = '_blank'; a.rel = 'noopener noreferrer';
@@ -419,7 +520,7 @@ window.L10N = (function () {
   var topLabel = document.documentElement.lang === 'en' ? 'Back to top' : 'Наверх';
   btn.setAttribute('aria-label', topLabel);
   btn.setAttribute('title', topLabel);
-  btn.innerHTML = '&#8593;';
+  btn.textContent = '↑';
   document.body.appendChild(btn);
 
   function onScroll() {

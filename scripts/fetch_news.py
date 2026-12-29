@@ -9,7 +9,10 @@ import json
 import re
 import sys
 import urllib.request
+import urllib.error
 from urllib.parse import urlsplit
+import ipaddress
+import socket
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 import xml.etree.ElementTree as ET
@@ -31,14 +34,58 @@ SOURCES = [
 
 MAX_ITEMS = 16
 PER_SOURCE = 2   # сколько самых свежих записей брать с каждого источника
+MAX_BYTES = 2 * 1024 * 1024   # максимум на одну RSS-ленту (2 МБ) — защита от перераздутых ответов
+MAX_TITLE = 200               # обрезка заголовков
+MAX_URL = 2048                # обрезка/проверка ссылок
 OUTPUT = Path(__file__).resolve().parent.parent / "news-data.js"
 UA = "Mozilla/5.0 (compatible; logistics-news-bot/1.0)"
 
 
+
+
+def _host_blocked(host):
+    """True, если host — loopback/private/link-local/reserved или резолвится только в такие адреса."""
+    if not host:
+        return True
+    h = str(host).strip().lower().rstrip(".")
+    if h in ("localhost", "localhost.localdomain", "ip6-localhost", "ip6-loopback"):
+        return True
+    try:
+        ip = ipaddress.ip_address(h)
+        return (ip.is_loopback or ip.is_private or ip.is_link_local
+                or ip.is_reserved or ip.is_unspecified or ip.is_multicast)
+    except ValueError:
+        pass
+    try:
+        for info in socket.getaddrinfo(h, None, proto=socket.IPPROTO_TCP):
+            ip = ipaddress.ip_address(info[4][0])
+            if (ip.is_loopback or ip.is_private or ip.is_link_local
+                    or ip.is_reserved or ip.is_unspecified or ip.is_multicast):
+                return True
+    except socket.gaierror:
+        return True  # не резолвится — не доверяем
+    return False
+
+
+class _SafeRedirect(urllib.request.HTTPRedirectHandler):
+    """Валидирует каждый редирект ДО перехода: только http(s), не на локальные/приватные хосты."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        u = urlsplit(newurl)
+        if u.scheme not in ("http", "https"):
+            raise urllib.error.URLError("Blocked redirect to non-http(s) scheme")
+        if _host_blocked(u.hostname):
+            raise urllib.error.URLError("Blocked redirect to local/private host")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return r.read()
+    opener = urllib.request.build_opener(_SafeRedirect)
+    with opener.open(req, timeout=20) as r:
+        data = r.read(MAX_BYTES + 1)
+        if len(data) > MAX_BYTES:
+            raise ValueError("Feed too large (>{:.1f} MB)".format(MAX_BYTES / 1048576))
+        return data
 
 
 def strip_tags(text):
@@ -48,10 +95,12 @@ def strip_tags(text):
 def clean(text):
     text = strip_tags(text)
     text = re.sub(r"\s+", " ", text)
-    return text.strip()
+    return text.strip()[:MAX_TITLE]
 
 
 def valid_link(link):
+    if not link or len(link) > MAX_URL:
+        return False
     try:
         url = urlsplit(link)
         return url.scheme in ("http", "https") and bool(url.hostname) and not url.username and not url.password

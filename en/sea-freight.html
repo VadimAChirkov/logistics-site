@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' https://mc.yandex.ru; font-src 'self'; connect-src 'self' https://mc.yandex.ru https://yastatic.net https://formspree.io; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sea freight — International Logistics</title>
   <meta name="description" content="International sea freight: liner and tramp shipping, bill of lading, ship chartering, types of carriage contracts, ports and terminals.">
@@ -27,20 +29,7 @@
   <link rel="alternate" hreflang="ru" href="https://chirkov-logistics.ru/sea-freight.html">
   <link rel="alternate" hreflang="en" href="https://chirkov-logistics.ru/en/sea-freight.html">
   <link rel="stylesheet" href="../style.css">
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-      m[i].l=1*new Date();
-      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114146146', 'ym');
-
-    ym(114146146, 'init', {webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/114146146" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://chirkov-logistics.ru/en/index.html"}, {"@type": "ListItem", "position": 2, "name": "Sea freight", "item": "https://chirkov-logistics.ru/en/sea-freight.html"}]}
 </script>
 <script type="application/ld+json">
@@ -230,12 +219,15 @@
  <div><strong>About the site</strong><a href="about.html">About the author</a><a href="contact.html">Contact</a><a href="admin-news.html">Information from the site administrator</a></div>
  <div class="cl-footer-original">
     © <span id="current-year"></span> International Logistics and Foreign Trade · materials for industry professionals
-    <br><a href="literature.html">References and sources</a> · <a href="disclaimer.html">Legal information</a> · <a href="contributors.html">Contributors</a>
+    <br><a href="literature.html">References and sources</a> · <a href="disclaimer.html">Legal information</a> · <a href="privacy.html">Privacy policy</a> · <a href="#" class="cl-consent-settings">Privacy settings</a> · <a href="contributors.html">Contributors</a>
   </div>
  </div></footer>
 
 <dialog id="cl-search-dialog" aria-labelledby="cl-search-title"><div class="cl-search-panel"><div class="cl-dialog-head"><h2 id="cl-search-title">Search the site</h2><button class="cl-button" id="cl-close-search" type="button" aria-label="Close">×</button></div><div id="cl-search-mount"></div></div></dialog>
   <script src="../script.js"></script>
 <script src="../interior-v2.js"></script>
+
+<script src="../analytics.js"></script>
+<script src="../consent.js"></script>
 </body>
 </html>

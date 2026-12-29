@@ -2,6 +2,8 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' https://mc.yandex.ru; font-src 'self'; connect-src 'self' https://mc.yandex.ru https://yastatic.net https://formspree.io; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Связаться — Международная логистика</title>
   <meta name="description" content="Связаться со специалистом по международной логистике: форма обратной связи для вопросов и предложений о сотрудничестве.">
@@ -27,20 +29,7 @@
   <meta name="twitter:title" content="Связаться — Международная логистика">
   <meta name="twitter:description" content="Связаться со специалистом по международной логистике: форма обратной связи для вопросов и предложений о сотрудничестве.">
   <link rel="stylesheet" href="style.css">
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-      m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-      m[i].l=1*new Date();
-      for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-      k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=114146146', 'ym');
-
-    ym(114146146, 'init', {webvisor:true, clickmap:true, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/114146146" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://chirkov-logistics.ru/index.html"}, {"@type": "ListItem", "position": 2, "name": "Связаться", "item": "https://chirkov-logistics.ru/contact.html"}]}
 </script>
 <script type="application/ld+json">
@@ -85,21 +74,22 @@
       <h1>Связаться со мной</h1>
       <p>Есть вопрос по международной логистике, ВЭД или предложение о сотрудничестве? Напишите — отвечу лично.</p>
 
-      <form id="contact-form">
-        <input type="text" id="cf-company" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <form id="contact-form" class="ym-disable-submit">
+        <input type="text" id="cf-company" name="_gotcha" class="ym-disable-keys" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="form-group">
           <label for="cf-name">Ваше имя (необязательно)</label>
-          <input type="text" id="cf-name" placeholder="Как к вам обращаться">
+          <input type="text" id="cf-name" class="ym-disable-keys" maxlength="100" placeholder="Как к вам обращаться">
         </div>
         <div class="form-group">
           <label for="cf-email">Ваш email (для ответа)</label>
-          <input type="email" id="cf-email" placeholder="you@example.com" required>
+          <input type="email" id="cf-email" class="ym-disable-keys" maxlength="254" placeholder="you@example.com" required>
         </div>
-        <div class="form-group">
+        <div class="form-group ym-hide-content">
           <label for="cf-message">Сообщение</label>
-          <textarea id="cf-message" placeholder="Ваш вопрос или предложение…" required></textarea>
+          <textarea id="cf-message" class="ym-disable-keys" maxlength="5000" placeholder="Ваш вопрос или предложение…" required></textarea>
         </div>
-        <button type="submit" class="btn-submit">Отправить</button>
+                <p class="form-note">Пожалуйста, не отправляйте конфиденциальную коммерческую информацию. Об обработке данных — в <a href="privacy.html">политике конфиденциальности</a>.</p>
+<button type="submit" class="btn-submit">Отправить</button>
         <p id="contact-status"></p>
       </form>
     </article>
@@ -110,12 +100,15 @@
  <div><strong>О ресурсе</strong><a href="about.html">Об авторе</a><a href="contact.html">Связаться</a><a href="admin-news.html">Информация от администратора сайта</a></div>
  <div class="cl-footer-original">
     © <span id="current-year"></span> Международная логистика и ВЭД · материалы для профессионалов отрасли
-    <br><a href="literature.html">Литература и источники</a> · <a href="disclaimer.html">Правовая информация</a> · <a href="contributors.html">Рецензенты</a>
+    <br><a href="literature.html">Литература и источники</a> · <a href="disclaimer.html">Правовая информация</a> · <a href="privacy.html">Политика конфиденциальности</a> · <a href="#" class="cl-consent-settings">Настройки конфиденциальности</a> · <a href="contributors.html">Рецензенты</a>
   </div>
  </div></footer>
 
 <dialog id="cl-search-dialog" aria-labelledby="cl-search-title"><div class="cl-search-panel"><div class="cl-dialog-head"><h2 id="cl-search-title">Поиск по материалам</h2><button class="cl-button" id="cl-close-search" type="button" aria-label="Закрыть">×</button></div><div id="cl-search-mount"></div></div></dialog>
   <script src="script.js"></script>
 <script src="interior-v2.js"></script>
+
+<script src="analytics.js"></script>
+<script src="consent.js"></script>
 </body>
 </html>
