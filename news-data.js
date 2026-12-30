@@ -1,8 +1,32 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "29.12.2026",
+  "updated": "30.12.2026",
   "items": [
+    {
+      "title": "Сухой порт в Танзании за $3 млн: почему деньги не главное",
+      "src": "SeaNews",
+      "date": "30.12.2026",
+      "url": "https://seanews.ru/2026/12/30/ru-suhoj-port-v-tanzanii-za-3-mln-pochemu-dengi-ne-glavnoe/"
+    },
+    {
+      "title": "Новый Панамский канал зовут Александрия",
+      "src": "SeaNews",
+      "date": "30.12.2026",
+      "url": "https://seanews.ru/2026/12/30/ru-novyj-panamskij-kanal-zovut-aleksandrija/"
+    },
+    {
+      "title": "На верфи «Паритет» началось строительство серии скоростных судов проекта L390",
+      "src": "PortNews",
+      "date": "30.12.2026",
+      "url": "https://portnews.ru/news/401442/"
+    },
+    {
+      "title": "Trump Administration Increasingly Invokes Shipping Security to Justify Cuba Strikes, but Where Was the Threat?",
+      "src": "gCaptain",
+      "date": "29.12.2026",
+      "url": "https://gcaptain.com/trump-administration-increasingly-invokes-shipping-security-to-justify-cuba-strikes-but-where-was-the-threat/"
+    },
     {
       "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
       "src": "FreightWaves",
@@ -14,12 +38,6 @@ window.NEWS = {
       "src": "gCaptain",
       "date": "29.12.2026",
       "url": "https://gcaptain.com/two-lng-tankers-divert-away-from-florida-straits-after-u-s-strikes-on-cuba/"
-    },
-    {
-      "title": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
-      "src": "gCaptain",
-      "date": "29.12.2026",
-      "url": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/"
     },
     {
       "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
@@ -44,12 +62,6 @@ window.NEWS = {
       "src": "PortNews",
       "date": "29.12.2026",
       "url": "https://portnews.ru/news/401439/"
-    },
-    {
-      "title": "На Камчатке после вмешательства прокуратуры 69 работникам порта проиндексировали зарплату на 5,5%",
-      "src": "PortNews",
-      "date": "29.12.2026",
-      "url": "https://portnews.ru/news/401438/"
     },
     {
       "title": "В Москве на новогодние праздники отменят плату за уличные парковки",
@@ -80,18 +92,6 @@ window.NEWS = {
       "src": "The Loadstar",
       "date": "29.12.2026",
       "url": "https://theloadstar.com/rising-costs-drive-opposing-trends-in-the-us-parcel-market/"
-    },
-    {
-      "title": "Общая авария. Чему нас научил уходящий год?",
-      "src": "SeaNews",
-      "date": "29.12.2026",
-      "url": "https://seanews.ru/2026/12/29/ru-obshhaja-avarija-chemu-nas-nauchil-uhodjashhij-god/"
-    },
-    {
-      "title": "Товарооборот Россия – Грузия в январе-ноябре 2026 года",
-      "src": "SeaNews",
-      "date": "29.12.2026",
-      "url": "https://seanews.ru/2026/12/29/ru-tovarooborot-rossija-gruzija-v-janvare-nojabre-2026-goda/"
     },
     {
       "title": "How shipping lines turned global disruption into pricing power",
