@@ -4,28 +4,64 @@ window.NEWS = {
   "updated": "30.12.2026",
   "items": [
     {
-      "title": "В Архангельске механизатор порта предстанет перед судом за наезд на сотрудника",
-      "src": "PortNews",
+      "title": "10 Things We’re Watching in Maritime Heading Into 2027",
+      "src": "gCaptain",
       "date": "30.12.2026",
-      "url": "https://portnews.ru/news/401469/"
+      "url": "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/"
     },
     {
-      "title": "Владимир Путин подписал закон об автофиксации нарушений на водном транспорте",
+      "title": "China Deploys World’s First Methanol Dual-Fuel Car Carrier Equipped With Wind Sails",
+      "src": "gCaptain",
+      "date": "30.12.2026",
+      "url": "https://gcaptain.com/china-deploys-worlds-first-methanol-dual-fuel-car-carrier-equipped-with-wind-sails/"
+    },
+    {
+      "title": "Weekly rail traffic climbs 6.1%, led by intermodal and metals",
+      "src": "FreightWaves",
+      "date": "30.12.2026",
+      "url": "https://www.freightwaves.com/news/weekly-rail-traffic-climbs-6-1-led-by-intermodal-and-metals"
+    },
+    {
+      "title": "Over 1,700 transportation, logistics-related workers laid off as 2027 looms",
+      "src": "FreightWaves",
+      "date": "30.12.2026",
+      "url": "https://www.freightwaves.com/news/over-1700-transportation-logistics-related-workers-laid-off-as-2027-looms"
+    },
+    {
+      "title": "Обновлен сервис FREIGHTMarket",
+      "src": "SeaNews",
+      "date": "30.12.2026",
+      "url": "https://seanews.ru/2026/12/30/ru-obnovlen-servis-freightmarket-45/"
+    },
+    {
+      "title": "Транспортное судно «Капитан Якубович» доставило на Камчатку партию новых бетонных понтонов",
       "src": "PortNews",
       "date": "30.12.2026",
-      "url": "https://portnews.ru/news/401468/"
+      "url": "https://portnews.ru/news/401474/"
+    },
+    {
+      "title": "Правительство выделило Минпромторгу 5 млрд рублей на субсидию РФТР",
+      "src": "PortNews",
+      "date": "30.12.2026",
+      "url": "https://portnews.ru/news/401472/"
+    },
+    {
+      "title": "Китай сворачивает масштабную программу инфраструктурных расходов — Financial Times",
+      "src": "InfraNews",
+      "date": "30.12.2026",
+      "url": "https://www.infranews.ru/novosti/72622-kitaj-svorachivaet-masshtabnuyu-programmu-infrastrukturnyh-rashodov-financial-times/"
+    },
+    {
+      "title": "DB Cargo требует от работников поработать за бесплатно, профсоюз обвиняет компанию в шантаже",
+      "src": "InfraNews",
+      "date": "30.12.2026",
+      "url": "https://www.infranews.ru/novosti/72621-db-cargo-trebuet-ot-rabotnikov-porabotat-za-besplatno-profsoyuz-obvinyaet-kompaniyu-v-shantazhe/"
     },
     {
       "title": "В декабре 2026 года индекс грузовиков выполз из ямы, но до нормы не дотянул",
       "src": "Logirus",
       "date": "30.12.2026",
       "url": "https://logirus.ru/news/transport/v_dekabre_2026_goda_indeks_gruzovikov_vypolz_iz_yamy_no_do_normy_ne_dotyanul.html"
-    },
-    {
-      "title": "Brokers in 2026: a year that will long be remembered",
-      "src": "FreightWaves",
-      "date": "30.12.2026",
-      "url": "https://www.freightwaves.com/news/brokers-in-2026-a-year-that-will-long-be-remembered"
     },
     {
       "title": "Взносы или ничего: Минфин назначил модернизацию на 2027 год",
@@ -46,24 +82,6 @@ window.NEWS = {
       "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/"
     },
     {
-      "title": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports",
-      "src": "gCaptain",
-      "date": "30.12.2026",
-      "url": "https://gcaptain.com/russian-lng-tankers-pile-up-off-norway-as-sanctions-threaten-moscows-arctic-gas-exports/"
-    },
-    {
-      "title": "Iraq Tests Hormuz Bypass With Second Oil Cargo Through Syria",
-      "src": "gCaptain",
-      "date": "30.12.2026",
-      "url": "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/"
-    },
-    {
-      "title": "Команда проекта etran1c.ru поздравляет с Новым годом",
-      "src": "РЖД-Партнер",
-      "date": "30.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/komanda-proekta-etran1c-ru-pozdravlyaet-s-novym-godom/"
-    },
-    {
       "title": "New US importer rules heap more liability on customs brokers",
       "src": "The Loadstar",
       "date": "30.12.2026",
@@ -80,24 +98,6 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "30.12.2026",
       "url": "https://seanews.ru/2026/12/30/ru-s-novym-godom-i-rozhdestvom-hristovym-6/"
-    },
-    {
-      "title": "Поздравление «ПАНДИ ТРАНС»",
-      "src": "SeaNews",
-      "date": "30.12.2026",
-      "url": "https://seanews.ru/2026/12/30/ru-pozdravlenie-pandi-trans-2/"
-    },
-    {
-      "title": "Колеса скоростного и высокоскоростного подвижного состава испытывают экстремальные нагрузки",
-      "src": "РЖД-Партнер",
-      "date": "30.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/kolesa-skorostnogo-i-vysokoskorostnogo-podvizhnogo-sostava-ispytyvayut-ekstremalnye-nagruzki/"
-    },
-    {
-      "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
-      "src": "FreightWaves",
-      "date": "29.12.2026",
-      "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard"
     }
   ]
 };
