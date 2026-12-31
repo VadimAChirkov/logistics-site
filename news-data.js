@@ -4,28 +4,28 @@ window.NEWS = {
   "updated": "31.12.2026",
   "items": [
     {
-      "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
+      "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
       "src": "FreightWaves",
       "date": "31.12.2026",
-      "url": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings"
+      "url": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks"
+    },
+    {
+      "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+      "src": "FreightWaves",
+      "date": "31.12.2026",
+      "url": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers"
+    },
+    {
+      "title": "Arctic LNG Tanker Heads to Africa for Unprecedented Cargo Transfer Hours Before EU Ban",
+      "src": "gCaptain",
+      "date": "31.12.2026",
+      "url": "https://gcaptain.com/arctic-lng-tanker-heads-to-africa-for-unprecedented-cargo-transfer-hours-before-eu-ban/"
     },
     {
       "title": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
       "src": "gCaptain",
       "date": "31.12.2026",
       "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
-    },
-    {
-      "title": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-      "src": "gCaptain",
-      "date": "31.12.2026",
-      "url": "https://gcaptain.com/chinas-lng-imports-set-for-eight-year-low-as-war-curbs-demand/"
-    },
-    {
-      "title": "Trucking company owner collected $4.75 million for shipments that never happened",
-      "src": "FreightWaves",
-      "date": "31.12.2026",
-      "url": "https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened"
     },
     {
       "title": "«РЖД-Партнер» поздравляет с Новым годом!",
