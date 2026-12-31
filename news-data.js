@@ -1,7 +1,7 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "30.12.2026",
+  "updated": "31.12.2026",
   "items": [
     {
       "title": "10 Things We’re Watching in Maritime Heading Into 2027",
@@ -58,18 +58,6 @@ window.NEWS = {
       "url": "https://www.infranews.ru/novosti/72621-db-cargo-trebuet-ot-rabotnikov-porabotat-za-besplatno-profsoyuz-obvinyaet-kompaniyu-v-shantazhe/"
     },
     {
-      "title": "В декабре 2026 года индекс грузовиков выполз из ямы, но до нормы не дотянул",
-      "src": "Logirus",
-      "date": "30.12.2026",
-      "url": "https://logirus.ru/news/transport/v_dekabre_2026_goda_indeks_gruzovikov_vypolz_iz_yamy_no_do_normy_ne_dotyanul.html"
-    },
-    {
-      "title": "Взносы или ничего: Минфин назначил модернизацию на 2027 год",
-      "src": "Logirus",
-      "date": "30.12.2026",
-      "url": "https://logirus.ru/news/infrastructure/vznosy_ili_nichego_minfin_naznachil_modernizatsiyu_na_2027_god.html"
-    },
-    {
       "title": "Evergreen promotes company veteran to president",
       "src": "Splash 247",
       "date": "30.12.2026",
@@ -80,6 +68,12 @@ window.NEWS = {
       "src": "Splash 247",
       "date": "30.12.2026",
       "url": "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/"
+    },
+    {
+      "title": "Команда проекта etran1c.ru поздравляет с Новым годом",
+      "src": "РЖД-Партнер",
+      "date": "30.12.2026",
+      "url": "https://www.rzd-partner.ru/logistics/news/komanda-proekta-etran1c-ru-pozdravlyaet-s-novym-godom/"
     },
     {
       "title": "New US importer rules heap more liability on customs brokers",
@@ -98,6 +92,12 @@ window.NEWS = {
       "src": "SeaNews",
       "date": "30.12.2026",
       "url": "https://seanews.ru/2026/12/30/ru-s-novym-godom-i-rozhdestvom-hristovym-6/"
+    },
+    {
+      "title": "Колеса скоростного и высокоскоростного подвижного состава испытывают экстремальные нагрузки",
+      "src": "РЖД-Партнер",
+      "date": "30.12.2026",
+      "url": "https://www.rzd-partner.ru/zhd-transport/news/kolesa-skorostnogo-i-vysokoskorostnogo-podvizhnogo-sostava-ispytyvayut-ekstremalnye-nagruzki/"
     }
   ]
 };
