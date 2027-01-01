@@ -1,7 +1,7 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "31.12.2026",
+  "updated": "01.01.2027",
   "items": [
     {
       "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
