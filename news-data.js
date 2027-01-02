@@ -4,6 +4,24 @@ window.NEWS = {
   "updated": "02.01.2027",
   "items": [
     {
+      "title": "Северный флот в 2026 году выполнил более 20 походов и пополнился тремя кораблями",
+      "src": "PortNews",
+      "date": "02.01.2027",
+      "url": "https://portnews.ru/news/401488/"
+    },
+    {
+      "title": "В Йемене призвали к эвакуации из ряда морских портов Саудовской Аравии",
+      "src": "PortNews",
+      "date": "02.01.2027",
+      "url": "https://portnews.ru/news/401487/"
+    },
+    {
+      "title": "Ормузский пролив вошел в новый год с бомбой. КСИР запретил заход танкеров",
+      "src": "Logirus",
+      "date": "02.01.2027",
+      "url": "https://logirus.ru/news/global_logistics/ormuzskiy_proliv_voshel_v_novyy_god_s_bomboy_ksir_zapretil_zakhod_tankerov.html"
+    },
+    {
       "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
       "src": "FreightWaves",
       "date": "31.12.2026",
@@ -46,18 +64,6 @@ window.NEWS = {
       "url": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/"
     },
     {
-      "title": "Ряд изменений в правилах и руководствах Регистра вступает в силу с 1 января 2027 года",
-      "src": "PortNews",
-      "date": "31.12.2026",
-      "url": "https://portnews.ru/news/401476/"
-    },
-    {
-      "title": "В новогоднюю ночь более 1 тыс. работников «Росморпорта» будут нести вахту на ледоколах и буксирах",
-      "src": "PortNews",
-      "date": "31.12.2026",
-      "url": "https://portnews.ru/news/401475/"
-    },
-    {
       "title": "Обновлен сервис FREIGHTMarket",
       "src": "SeaNews",
       "date": "30.12.2026",
@@ -80,12 +86,6 @@ window.NEWS = {
       "src": "Logirus",
       "date": "30.12.2026",
       "url": "https://logirus.ru/news/transport/v_dekabre_2026_goda_indeks_gruzovikov_vypolz_iz_yamy_no_do_normy_ne_dotyanul.html"
-    },
-    {
-      "title": "Взносы или ничего: Минфин назначил модернизацию на 2027 год",
-      "src": "Logirus",
-      "date": "30.12.2026",
-      "url": "https://logirus.ru/news/infrastructure/vznosy_ili_nichego_minfin_naznachil_modernizatsiyu_na_2027_god.html"
     },
     {
       "title": "New US importer rules heap more liability on customs brokers",
