@@ -1,7 +1,7 @@
 // Новости рынка логистики и перевозок (автообновление GitHub Actions из RSS).
 // Ручная правка перезапишется при следующем автообновлении.
 window.NEWS = {
-  "updated": "01.01.2027",
+  "updated": "02.01.2027",
   "items": [
     {
       "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
@@ -26,12 +26,6 @@ window.NEWS = {
       "src": "gCaptain",
       "date": "31.12.2026",
       "url": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
-    },
-    {
-      "title": "«РЖД-Партнер» поздравляет с Новым годом!",
-      "src": "РЖД-Партнер",
-      "date": "31.12.2026",
-      "url": "https://www.rzd-partner.ru/zhd-transport/news/rzhd-partner-pozdravlyaet-s-novym-godom/"
     },
     {
       "title": "COSCO rounds off year with $1bn boxship order",
@@ -94,10 +88,16 @@ window.NEWS = {
       "url": "https://logirus.ru/news/infrastructure/vznosy_ili_nichego_minfin_naznachil_modernizatsiyu_na_2027_god.html"
     },
     {
-      "title": "Команда проекта etran1c.ru поздравляет с Новым годом",
-      "src": "РЖД-Партнер",
+      "title": "New US importer rules heap more liability on customs brokers",
+      "src": "The Loadstar",
       "date": "30.12.2026",
-      "url": "https://www.rzd-partner.ru/logistics/news/komanda-proekta-etran1c-ru-pozdravlyaet-s-novym-godom/"
+      "url": "https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/"
+    },
+    {
+      "title": "С Новым годом и Рождеством Христовым!",
+      "src": "SeaNews",
+      "date": "30.12.2026",
+      "url": "https://seanews.ru/2026/12/30/ru-s-novym-godom-i-rozhdestvom-hristovym-6/"
     }
   ]
 };
